@@ -4,5 +4,9 @@
   "html_url": "https://github.com/nibaplay/scnn_experiments",
   "fork": true,
   "upstream": "pilancilab/scnn_experiments",
-  "status": "fork_ready_pending_reproduction_push"
+  "status": "published",
+  "branch": "main",
+  "verified_at": "2026-11-26",
+  "verified_reproduction_commit": "d987758150681097f1faf6958c5a0623f0f01970",
+  "remote_tree_checked": true
 }
