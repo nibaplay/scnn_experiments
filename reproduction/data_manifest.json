@@ -1,0 +1,67 @@
+{
+  "dataset": "breast-cancer",
+  "source_repository": "jamesrogers93/linear-perceptron",
+  "source_commit": "1e8688588da108f217c7886af5a093172e7bb172",
+  "retrieved_at": "2026-11-26",
+  "note": "Mirrored preprocessed UCI collection, matching the required fich1= file format. Exact provenance to the SCNN authors training copy has not been verified.",
+  "files": [
+    {
+      "name": "breast-cancer.txt",
+      "url": "https://raw.githubusercontent.com/jamesrogers93/linear-perceptron/1e8688588da108f217c7886af5a093172e7bb172/data/breast-cancer/breast-cancer.txt",
+      "bytes": 143,
+      "sha256": "e2e2a8a8e35934ed1368b3f47ea4809cae6207f82dd23689a30811d4d6e56c38"
+    },
+    {
+      "name": "breast-cancer_R.dat",
+      "url": "https://raw.githubusercontent.com/jamesrogers93/linear-perceptron/1e8688588da108f217c7886af5a093172e7bb172/data/breast-cancer/breast-cancer_R.dat",
+      "bytes": 25333,
+      "sha256": "b66f0ff064502ba899ec6c77733f3af72884521aba134ec9b3453f144255fe1a"
+    },
+    {
+      "name": "breast-cancer.names",
+      "url": "https://raw.githubusercontent.com/jamesrogers93/linear-perceptron/1e8688588da108f217c7886af5a093172e7bb172/data/breast-cancer/breast-cancer.names",
+      "bytes": 3173,
+      "sha256": "6ea6a465c68d6cdc5d33d0dbc447029b396ff8095a4cc27528af3c490934a493"
+    },
+    {
+      "name": "le_datos.m",
+      "url": "https://raw.githubusercontent.com/jamesrogers93/linear-perceptron/1e8688588da108f217c7886af5a093172e7bb172/data/breast-cancer/le_datos.m",
+      "bytes": 1547,
+      "sha256": "45267bac600951218369f701c2e78ba6152e1129b9df1b5f42aacab26448c83b"
+    }
+  ],
+  "cross_checks": [
+    {
+      "repository": "SinaAlemohammad/RNTK_UCI",
+      "commit": "bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff",
+      "files": [
+        {
+          "name": "breast-cancer.txt",
+          "sha256": "e2e2a8a8e35934ed1368b3f47ea4809cae6207f82dd23689a30811d4d6e56c38",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/breast-cancer/breast-cancer.txt"
+        },
+        {
+          "name": "breast-cancer_R.dat",
+          "sha256": "b66f0ff064502ba899ec6c77733f3af72884521aba134ec9b3453f144255fe1a",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/breast-cancer/breast-cancer_R.dat"
+        }
+      ]
+    },
+    {
+      "repository": "paezha/Non-Orthogonal-and-Non-Linear-Partitions-in-Decision-Trees-via-Interactive-Basis-Functions",
+      "commit": "180b2c0fa5016e423570d1785d496bc9e7e6b041",
+      "files": [
+        {
+          "name": "breast-cancer.txt",
+          "sha256": "e2e2a8a8e35934ed1368b3f47ea4809cae6207f82dd23689a30811d4d6e56c38",
+          "url": "https://raw.githubusercontent.com/paezha/Non-Orthogonal-and-Non-Linear-Partitions-in-Decision-Trees-via-Interactive-Basis-Functions/180b2c0fa5016e423570d1785d496bc9e7e6b041/Data/breast-cancer/breast-cancer.txt"
+        },
+        {
+          "name": "breast-cancer_R.dat",
+          "sha256": "b66f0ff064502ba899ec6c77733f3af72884521aba134ec9b3453f144255fe1a",
+          "url": "https://raw.githubusercontent.com/paezha/Non-Orthogonal-and-Non-Linear-Partitions-in-Decision-Trees-via-Interactive-Basis-Functions/180b2c0fa5016e423570d1785d496bc9e7e6b041/Data/breast-cancer/breast-cancer_R.dat"
+        }
+      ]
+    }
+  ]
+}

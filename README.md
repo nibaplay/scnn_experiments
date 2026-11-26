@@ -1,3 +1,5 @@
+> [中文复现入口、实验结果与运行说明](README_中文.md)（2026-11-26：Windows CPU 小规模复现，17 组结果）。
+
 # `scnn_experiments` 
 
 This repository provides code to replicate the experiments in the paper [Fast Convex Optimization for Two-Layer ReLU Networks: Equivalent Model Classes and Cone Decompositions](https://arxiv.org/abs/2202.01331) by Aaron Mishkin, Arda Sahiner, and Mert Pilanci.

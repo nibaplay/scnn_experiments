@@ -163,12 +163,21 @@ def load_dataset(dataset_config: Dict[str, Any], data_dir: str = "data"):
             f"Dataset with name {name} not recognized! Please configure it first."
         )
 
-    if add_bias:
-        train_data = add_bias_col(train_data)
-        test_data = add_bias_col(test_data)
+    # The shared SCNN transforms operate on NumPy arrays. Restore the requested
+    # backend afterwards so torch experiments receive tensors on their device.
+    if add_bias or unitize_data_cols:
+        train_data = tuple(lab.to_np(value) for value in train_data)
+        test_data = tuple(lab.to_np(value) for value in test_data)
 
-    if unitize_data_cols:
-        train_data, test_data, _ = unitize_columns(train_data, test_data)
+        if add_bias:
+            train_data = add_bias_col(train_data)
+            test_data = add_bias_col(test_data)
+
+        if unitize_data_cols:
+            train_data, test_data, _ = unitize_columns(train_data, test_data)
+
+        train_data = lab.all_to_tensor(train_data, dtype=lab.get_dtype())
+        test_data = lab.all_to_tensor(test_data, dtype=lab.get_dtype())
 
     return train_data, test_data
 

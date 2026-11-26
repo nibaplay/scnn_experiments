@@ -156,7 +156,7 @@ def run_active_set_experiment(
     rng = lab.np_rng
 
     logger.info(f"Loading dataset {exp_dict['data']['name']}.")
-    train_set, test_set, _ = load_dataset(exp_dict["data"], data_dir)
+    train_set, test_set = load_dataset(exp_dict["data"], data_dir)
 
     # ===  Active Set === #
     logger.info(f"Preparing active set method.")

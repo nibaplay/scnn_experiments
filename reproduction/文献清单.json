@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-26",
+  "note": "User-supplied local references. Page counts refer to PDF pages; files remain local.",
+  "references": [
+    {
+      "filename": "Relu网络的一种新型自适应优化方法研究_王铎.pdf",
+      "pdf_pages": 64,
+      "from_caj": true,
+      "bytes": 2029274,
+      "sha256": "e796d12cf3736a4623d1ca68e53dd5a055f79a7bf1b1da4e37fb078f4661cd0d",
+      "uploaded": false
+    },
+    {
+      "filename": "基于ReLU神经网络的最优函数逼近_梁祎.pdf",
+      "pdf_pages": 72,
+      "from_caj": true,
+      "bytes": 5387522,
+      "sha256": "3cbdc9ab659fb49328d3faeaa56dae3921e42a9fe14ce5c153e73a0a45c62f97",
+      "uploaded": false
+    },
+    {
+      "filename": "深度学习的稀疏优化算法研究_张辉.pdf",
+      "pdf_pages": 103,
+      "from_caj": false,
+      "bytes": 8442786,
+      "sha256": "b3649f366107c310f94174b5612eb79588e8470bad45025260a1c1bc16fff086",
+      "uploaded": false
+    },
+    {
+      "filename": "基于稀疏信号处理的SAR二维_三维成像方法研究_杨卫星.pdf",
+      "pdf_pages": 156,
+      "from_caj": false,
+      "bytes": 15702506,
+      "sha256": "45c6bac8467baacdd77fc042d8924335c6804e10573d1bb41b59a03cdd77573b",
+      "uploaded": false
+    },
+    {
+      "filename": "面向6G新形态智能天线的物理层稀疏信号处理_郭旭沨.pdf",
+      "pdf_pages": 167,
+      "from_caj": false,
+      "bytes": 21669144,
+      "sha256": "37b8ae8c9bdcc84716687f313ae4120bf27010a62bbd329c4619f10f67c2cae8",
+      "uploaded": false
+    }
+  ]
+}

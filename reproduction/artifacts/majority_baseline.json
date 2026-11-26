@@ -1,0 +1,8 @@
+{
+  "rule": "predict_training_majority_class",
+  "train_n": 229,
+  "test_n": 57,
+  "predicted_class": -1.0,
+  "test_correct": 41,
+  "test_accuracy": 0.7192982456140351
+}

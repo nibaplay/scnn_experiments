@@ -21,6 +21,11 @@ from scnn.private.models import (
 import scnn.activations as activations
 
 
+def half_squared_error(preds, targets):
+    """Match the paper and convex models: (1/2) * sum((preds-targets)^2)."""
+    return 0.5 * loss_fns.squared_error(preds, targets)
+
+
 def get_torch_mlp(
     rng: np.random.Generator,
     model_config: Dict[str, Any],
@@ -80,7 +85,7 @@ def get_torch_mlp(
 
     # construct sequential container for layers
     model = SequentialWrapper(
-        *torch_layers, loss_fn=loss_fns.squared_error, regularizer=regularizer
+        *torch_layers, loss_fn=half_squared_error, regularizer=regularizer
     )
 
     return model

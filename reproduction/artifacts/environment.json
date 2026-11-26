@@ -1,0 +1,13 @@
+{
+  "recorded_at": "2026-11-26",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "torch": "2.14.1+cpu",
+  "numpy": "1.26.4",
+  "cvxpy": "1.7.5",
+  "pyscnn": "0.0.10",
+  "cuda_available": false,
+  "experiment_threads": 4,
+  "upstream_base_commit": "5833349ddc5408d5f453ae4a18bbf5552fa778fe",
+  "scope": "official test + final heldout evaluation + Figure 1 CPU subset"
+}

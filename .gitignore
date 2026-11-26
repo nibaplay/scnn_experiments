@@ -209,3 +209,7 @@ dmypy.json
 
 # Cython debug symbols
 cython_debug/
+
+# Local reproduction runtime and downloaded reference material
+.venv311/
+reproduction/sources/
