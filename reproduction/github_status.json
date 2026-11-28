@@ -6,7 +6,30 @@
   "upstream": "pilancilab/scnn_experiments",
   "status": "published",
   "branch": "main",
-  "verified_at": "2026-11-26",
-  "verified_reproduction_commit": "d987758150681097f1faf6958c5a0623f0f01970",
-  "remote_tree_checked": true
+  "verified_at": "2026-11-28T22:28:11+08:00",
+  "verified_reproduction_commit": "aab1fd5707ab2cfbaae13b4043a62de8b75cddce",
+  "verified_tree": "096c97edfac273e83df17e585a9129b1c44d1a68",
+  "remote_tree_checked": true,
+  "verification_method": "Git HTTP/1.1 ls-remote plus fetch of origin/main; full commit and tree identity; critical report/configuration blob identity; summary and 50 saved-model evidence parsed from fetched remote objects. No reliance on anonymous API availability.",
+  "critical_files_checked": [
+    "课题成果入口.html",
+    "README_中文.md",
+    "reproduction/run_pipeline.ps1",
+    "reproduction/build_reports.py",
+    "reproduction/verify_delivery.py",
+    "reproduction/artifacts/figure1_full_summary.json",
+    "reproduction/artifacts/stage2_model_validation.json",
+    "reproduction/artifacts/delivery_validation.json",
+    "reproduction/artifacts/report_qa.json",
+    "reproduction/reports/阶段一_环境文献与小规模复现_20261127.pdf",
+    "reproduction/reports/阶段一_环境文献与小规模复现_20261127.docx",
+    "reproduction/reports/阶段一_环境文献与小规模复现_20261127.md",
+    "reproduction/reports/阶段二_图1完整配置与数据验证_20261128.pdf",
+    "reproduction/reports/阶段二_图1完整配置与数据验证_20261128.docx",
+    "reproduction/reports/阶段二_图1完整配置与数据验证_20261128.md"
+  ],
+  "figure1_configs_published": 50,
+  "model_checks_published": 50,
+  "publication_scope": "Scripts, configuration, readable metrics/charts, source manifests, Chinese guides, and two advisor report sets. Local datasets, environments, raw models, logs, original literature and QA renders are excluded.",
+  "commit_scope": "This record verifies the preceding substantive delivery commit. A following metadata-only commit stores this record and is not included in its own verification hash."
 }
