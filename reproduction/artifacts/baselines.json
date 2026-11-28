@@ -1,0 +1,94 @@
+{
+  "date": "2026-11-27",
+  "dataset": "breast-cancer",
+  "split_seed": 1995,
+  "protocol": "Select C using 184 train / 45 validation; refit 229 and evaluate same 57 held-out examples. StandardScaler fit inside training only. Diagnostic comparison on an already reported split.",
+  "source_limit": "Original mirrored feature preprocessing cannot be reversed or assumed train-only.",
+  "majority_test_accuracy": 0.7192982456140351,
+  "models": [
+    {
+      "model": "LogisticRegression",
+      "selected_C": 1.0,
+      "validation_accuracy": 0.7777777777777778,
+      "train_accuracy": 0.74235807860262,
+      "test_correct": 42,
+      "test_n": 57,
+      "test_accuracy": 0.7368421052631579,
+      "fit_and_predict_seconds": 0.006061699999918346,
+      "parameter_search": [
+        {
+          "C": 0.001,
+          "validation_accuracy": 0.7111111111111111,
+          "convergence_warnings": []
+        },
+        {
+          "C": 0.01,
+          "validation_accuracy": 0.7333333333333333,
+          "convergence_warnings": []
+        },
+        {
+          "C": 0.1,
+          "validation_accuracy": 0.7555555555555555,
+          "convergence_warnings": []
+        },
+        {
+          "C": 1.0,
+          "validation_accuracy": 0.7777777777777778,
+          "convergence_warnings": []
+        },
+        {
+          "C": 10.0,
+          "validation_accuracy": 0.7777777777777778,
+          "convergence_warnings": []
+        },
+        {
+          "C": 100.0,
+          "validation_accuracy": 0.7777777777777778,
+          "convergence_warnings": []
+        }
+      ]
+    },
+    {
+      "model": "LinearSVC",
+      "selected_C": 0.1,
+      "validation_accuracy": 0.7777777777777778,
+      "train_accuracy": 0.7554585152838428,
+      "test_correct": 42,
+      "test_n": 57,
+      "test_accuracy": 0.7368421052631579,
+      "fit_and_predict_seconds": 0.0034568999999464722,
+      "parameter_search": [
+        {
+          "C": 0.001,
+          "validation_accuracy": 0.7111111111111111,
+          "convergence_warnings": []
+        },
+        {
+          "C": 0.01,
+          "validation_accuracy": 0.7555555555555555,
+          "convergence_warnings": []
+        },
+        {
+          "C": 0.1,
+          "validation_accuracy": 0.7777777777777778,
+          "convergence_warnings": []
+        },
+        {
+          "C": 1.0,
+          "validation_accuracy": 0.7555555555555555,
+          "convergence_warnings": []
+        },
+        {
+          "C": 10.0,
+          "validation_accuracy": 0.7555555555555555,
+          "convergence_warnings": []
+        },
+        {
+          "C": 100.0,
+          "validation_accuracy": 0.7555555555555555,
+          "convergence_warnings": []
+        }
+      ]
+    }
+  ]
+}

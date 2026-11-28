@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checked_local_dashboard_targets": 16,
+  "advisor_report_sets": [
+    "阶段一_环境文献与小规模复现_20261127",
+    "阶段二_图1完整配置与数据验证_20261128"
+  ],
+  "figure1_configs": 50,
+  "saved_models_checked": 50,
+  "errors": [],
+  "scope": "Structural handoff checks; page rendering and human visual QA are separate."
+}

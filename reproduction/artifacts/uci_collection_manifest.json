@@ -1,0 +1,1897 @@
+{
+  "date": "2026-11-27",
+  "repository": "SinaAlemohammad/RNTK_UCI",
+  "commit": "bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff",
+  "provenance_limit": "Pinned public preprocessed mirror; equality to the SCNN authors historical data is unverified.",
+  "expected_datasets": 82,
+  "verified_datasets": 82,
+  "datasets": [
+    {
+      "name": "abalone",
+      "rows": 4177,
+      "features": 8,
+      "classes": 3,
+      "files": [
+        {
+          "path": "data/uci/datasets/abalone/abalone.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/abalone/abalone.txt",
+          "bytes": 140,
+          "git_blob_sha1": "63b663f55fb14a938f20761f4c566734e73f17a8",
+          "sha256": "3aa048ae7e98630cd9a944ddc29224e0ce0cb8f689e2afa70d9c7c76b4759b3d"
+        },
+        {
+          "path": "data/uci/datasets/abalone/abalone_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/abalone/abalone_R.dat",
+          "bytes": 333340,
+          "git_blob_sha1": "6fb63fe42b4380b9149152c4905eb6d1c79cc159",
+          "sha256": "9482d91170a61aaec44708c9118df7773e2d75d2cb58f538576135ca0bd25e88"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "adult",
+      "rows": 32561,
+      "features": 14,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/adult/adult.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/adult/adult.txt",
+          "bytes": 190,
+          "git_blob_sha1": "7b46d7418dfa5b05921e72043af2cbd4fabfc33f",
+          "sha256": "095165b37043c5015004e05c1b9c6bd55e1d51838d52714a069b9bd6a2378bc4"
+        },
+        {
+          "path": "data/uci/datasets/adult/adult_train_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/adult/adult_train_R.dat",
+          "bytes": 4599101,
+          "git_blob_sha1": "f3d39a50391db22172082aa9856a58cbed239024",
+          "sha256": "0b1c61e3a69b03f4a5f7c96a2025a488b55a91dab9d5d386d4d1c0a5069c1303"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "annealing",
+      "rows": 798,
+      "features": 31,
+      "classes": 5,
+      "files": [
+        {
+          "path": "data/uci/datasets/annealing/annealing.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/annealing/annealing.txt",
+          "bytes": 190,
+          "git_blob_sha1": "1f7792d0ba07f3840e28f1d3419cd6b81b4dbb2e",
+          "sha256": "87cd1a03324bc1ba3b132375f3a6bde4bcbc856e27fe345657511adb2b3a5253"
+        },
+        {
+          "path": "data/uci/datasets/annealing/annealing_train_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/annealing/annealing_train_R.dat",
+          "bytes": 238105,
+          "git_blob_sha1": "812a6a60b1f8c02aae4946208e43ca544fa6bd65",
+          "sha256": "ffc8b853003fdf13462e63c685b50489b36243f851183e9fb95e5c5cdcbfa37b"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "bank",
+      "rows": 4521,
+      "features": 16,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/bank/bank.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/bank/bank.txt",
+          "bytes": 138,
+          "git_blob_sha1": "fedde006a43ab1400d51fa6ab4e9906f29f48589",
+          "sha256": "c97a4a537ef898f9d73e989aef1960327d403bf9c03a927bb901b94b3347e632"
+        },
+        {
+          "path": "data/uci/datasets/bank/bank_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/bank/bank_R.dat",
+          "bytes": 706095,
+          "git_blob_sha1": "ca0df12cd4c5407b111bef9c359501aca1585107",
+          "sha256": "ce45c7b4970836d8ec868d843589b5739e48f1dc827c0e68ffd91f235c31de6f"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "blood",
+      "rows": 748,
+      "features": 4,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/blood/blood.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/blood/blood.txt",
+          "bytes": 135,
+          "git_blob_sha1": "b139f3c9f20160e665573ac3f9d88f010129b8b8",
+          "sha256": "0c7114838aed784325a6d48e33d89578794f75368e5fafeac1e36ccf47e3e6ed"
+        },
+        {
+          "path": "data/uci/datasets/blood/blood_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/blood/blood_R.dat",
+          "bytes": 32598,
+          "git_blob_sha1": "79da2082f5add464e78bfe8abf84ef49491cd219",
+          "sha256": "8ec0e282e68c246050298ff8aa48a507f236ab8e01ed98fba704bff8a44b049f"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "breast-cancer",
+      "rows": 286,
+      "features": 9,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/breast-cancer/breast-cancer.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/breast-cancer/breast-cancer.txt",
+          "bytes": 143,
+          "git_blob_sha1": "46bf4c0251a5fdad37e3cc771bd5ebb7bb69aae1",
+          "sha256": "e2e2a8a8e35934ed1368b3f47ea4809cae6207f82dd23689a30811d4d6e56c38"
+        },
+        {
+          "path": "data/uci/datasets/breast-cancer/breast-cancer_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/breast-cancer/breast-cancer_R.dat",
+          "bytes": 25333,
+          "git_blob_sha1": "0090194fd4c15acd21eb837a54b2811e7d389c39",
+          "sha256": "b66f0ff064502ba899ec6c77733f3af72884521aba134ec9b3453f144255fe1a"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "breast-cancer-wisc-diag",
+      "rows": 569,
+      "features": 30,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/breast-cancer-wisc-diag/breast-cancer-wisc-diag.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/breast-cancer-wisc-diag/breast-cancer-wisc-diag.txt",
+          "bytes": 154,
+          "git_blob_sha1": "1d88368f4e54efa19b39d100e180a7bd8ea52778",
+          "sha256": "9fc81431522a84b3ab94412c8dfaa0556172a9293dd1683bb61e16ab6c5734a1"
+        },
+        {
+          "path": "data/uci/datasets/breast-cancer-wisc-diag/breast-cancer-wisc-diag_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/breast-cancer-wisc-diag/breast-cancer-wisc-diag_R.dat",
+          "bytes": 162799,
+          "git_blob_sha1": "3bf1e31c57b3aa1dd1a37808fcd4ce6253af359f",
+          "sha256": "a457c318c899a22daf44f77ce0cd56d0a6b7f91d5b1e6d095267c3099796448d"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "car",
+      "rows": 1728,
+      "features": 6,
+      "classes": 4,
+      "files": [
+        {
+          "path": "data/uci/datasets/car/car.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/car/car.txt",
+          "bytes": 134,
+          "git_blob_sha1": "f755b0b24fa3f6f81255188f39858ca2df43daee",
+          "sha256": "6e6fa613d43b0ac70017e770976b97d6c8e9015ca385a365b1a8a208da13cdd4"
+        },
+        {
+          "path": "data/uci/datasets/car/car_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/car/car_R.dat",
+          "bytes": 90502,
+          "git_blob_sha1": "0cf77ea8d4296c1c3e7ad00aff6c294c22c7b56b",
+          "sha256": "e1405b6041af80a8bf44bd466ea230d32ce6ae4a0e60f1bb19305c4e7bbfe2e7"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "cardiotocography-3clases",
+      "rows": 2126,
+      "features": 21,
+      "classes": 3,
+      "files": [
+        {
+          "path": "data/uci/datasets/cardiotocography-3clases/cardiotocography-3clases.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/cardiotocography-3clases/cardiotocography-3clases.txt",
+          "bytes": 158,
+          "git_blob_sha1": "0a870ee2b6eb5320c983f35db23d1835336d7f1b",
+          "sha256": "7cf4574f8d1b60ae85a4759becd18eb9f18ea35a287b17120e8da538541fc3ba"
+        },
+        {
+          "path": "data/uci/datasets/cardiotocography-3clases/cardiotocography-3clases_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/cardiotocography-3clases/cardiotocography-3clases_R.dat",
+          "bytes": 433950,
+          "git_blob_sha1": "7471d13df8c49bc354b52bad031f9a307b7988a9",
+          "sha256": "1764ca54447c336354eb97e7a57a30e40eeb7bb2f88fa01e03d291a50fb4feb0"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "chess-krvkp",
+      "rows": 3196,
+      "features": 36,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/chess-krvkp/chess-krvkp.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/chess-krvkp/chess-krvkp.txt",
+          "bytes": 145,
+          "git_blob_sha1": "389efcc1e002c261c6ba9cfc7abcaad67b6a76c9",
+          "sha256": "23b53d88cadf534d6466d7ba6fc65fdbde2ef998ec8f033d17d460bb66dc0793"
+        },
+        {
+          "path": "data/uci/datasets/chess-krvkp/chess-krvkp_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/chess-krvkp/chess-krvkp_R.dat",
+          "bytes": 1121715,
+          "git_blob_sha1": "6353b7e0ecd1621cfb43cdec8b29b46dff6711c0",
+          "sha256": "b63367b9010925bb1c12170fbd88d659a2ee1163a0b65004eed739a527dddbe9"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "congressional-voting",
+      "rows": 435,
+      "features": 16,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/congressional-voting/congressional-voting.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/congressional-voting/congressional-voting.txt",
+          "bytes": 151,
+          "git_blob_sha1": "903f62f575b7fefa5ff8843db2edf771499969db",
+          "sha256": "97c88283a855736f8341a164d157dd92c57d58e338205e509dfaf4f2f451bce1"
+        },
+        {
+          "path": "data/uci/datasets/congressional-voting/congressional-voting_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/congressional-voting/congressional-voting_R.dat",
+          "bytes": 70614,
+          "git_blob_sha1": "ddb75d9907102aed9fce0b553b9f698b4375f62e",
+          "sha256": "33ef50dff605d088f99f2d0e245463587f2dbec6db45226df21039c3d43d00f6"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "conn-bench-sonar-mines-rocks",
+      "rows": 208,
+      "features": 60,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/conn-bench-sonar-mines-rocks/conn-bench-sonar-mines-rocks.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/conn-bench-sonar-mines-rocks/conn-bench-sonar-mines-rocks.txt",
+          "bytes": 159,
+          "git_blob_sha1": "8a34f23ee171ce76ebf01081db3fa47679643150",
+          "sha256": "25a541e704dcde47bad6895c681bdedb21cf55076ad9e9b86810ec9eb3289e4d"
+        },
+        {
+          "path": "data/uci/datasets/conn-bench-sonar-mines-rocks/conn-bench-sonar-mines-rocks_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/conn-bench-sonar-mines-rocks/conn-bench-sonar-mines-rocks_R.dat",
+          "bytes": 116869,
+          "git_blob_sha1": "023259a5cdd845ad9e517e9d778336512811a9e8",
+          "sha256": "b19ae3f6b79a741e5d69bf4631f2d5d07bba4a914023bab0988684bacf16800e"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "contrac",
+      "rows": 1473,
+      "features": 9,
+      "classes": 3,
+      "files": [
+        {
+          "path": "data/uci/datasets/contrac/contrac.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/contrac/contrac.txt",
+          "bytes": 138,
+          "git_blob_sha1": "8784f7efd00842e9bef74b55788d652569445201",
+          "sha256": "f48eab97c175ee0f6dcb60ace8dad4c18a044adf88faab3c0d93fc71be9aa83f"
+        },
+        {
+          "path": "data/uci/datasets/contrac/contrac_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/contrac/contrac_R.dat",
+          "bytes": 131551,
+          "git_blob_sha1": "613257bfee909c5a62a95182e863e47d47cfae85",
+          "sha256": "19b737885b5dac0723279018823678550d9cd745f0fd7bb58eafe0861a7af01a"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "credit-approval",
+      "rows": 690,
+      "features": 15,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/credit-approval/credit-approval.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/credit-approval/credit-approval.txt",
+          "bytes": 146,
+          "git_blob_sha1": "5798f072cb002ba494fabf25157d5e531f4ebba6",
+          "sha256": "44da6628f9bc4ec06a401f0442be72f1d12191fb7348d6c3bf7ecbc21b3558ea"
+        },
+        {
+          "path": "data/uci/datasets/credit-approval/credit-approval_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/credit-approval/credit-approval_R.dat",
+          "bytes": 100429,
+          "git_blob_sha1": "6c52f80cfc34affa441b4f6257826804f7d92315",
+          "sha256": "3acc673a89efcc946ce4d22b4191b649400c80e87e9b478dbd5b4d82dbb69ab1"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "cylinder-bands",
+      "rows": 512,
+      "features": 35,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/cylinder-bands/cylinder-bands.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/cylinder-bands/cylinder-bands.txt",
+          "bytes": 145,
+          "git_blob_sha1": "95d12caa513d900b0e7455092c501d1020316959",
+          "sha256": "c39eaea62958c1ff2cf263a9610216746c553ddaafcfa5a2c711119ea876a5a8"
+        },
+        {
+          "path": "data/uci/datasets/cylinder-bands/cylinder-bands_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/cylinder-bands/cylinder-bands_R.dat",
+          "bytes": 168615,
+          "git_blob_sha1": "37d2e44cc3eb9c7614dd247a25f2a40d67b86ca8",
+          "sha256": "35679bc4ad1c168a00e3ab44ae2826b1cc322a9415135b925a3cb0fb2b0d71de"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "dermatology",
+      "rows": 366,
+      "features": 34,
+      "classes": 6,
+      "files": [
+        {
+          "path": "data/uci/datasets/dermatology/dermatology.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/dermatology/dermatology.txt",
+          "bytes": 142,
+          "git_blob_sha1": "12d062d9d6937a533802f72a8c72228a7ff56ecf",
+          "sha256": "cb5b3564e6fa51fcf4671b3ab7e385934f2046597b45e215a4097a1bc41a0d33"
+        },
+        {
+          "path": "data/uci/datasets/dermatology/dermatology_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/dermatology/dermatology_R.dat",
+          "bytes": 119838,
+          "git_blob_sha1": "e09f1a1357d4e49fe3d2ef508a423c54aea0bbbf",
+          "sha256": "16f740751cab72d4465e5f6fcc36977d95a43e590f7458358270f42c1f6ee125"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "echocardiogram",
+      "rows": 131,
+      "features": 10,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/echocardiogram/echocardiogram.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/echocardiogram/echocardiogram.txt",
+          "bytes": 143,
+          "git_blob_sha1": "11763f7b79e2616c776c6a6796accceab269791e",
+          "sha256": "8f45542c5f942c4296d0238843c63570c789754e8185a94fe611f34f6ed0ecbf"
+        },
+        {
+          "path": "data/uci/datasets/echocardiogram/echocardiogram_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/echocardiogram/echocardiogram_R.dat",
+          "bytes": 12721,
+          "git_blob_sha1": "76bba9d2cd36b8909a702a470652964bd01eef03",
+          "sha256": "d9de54c736cc89e867f52684affe8d38be44b603a0390cb06a60f17711bdbde6"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "ecoli",
+      "rows": 336,
+      "features": 7,
+      "classes": 8,
+      "files": [
+        {
+          "path": "data/uci/datasets/ecoli/ecoli.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/ecoli/ecoli.txt",
+          "bytes": 135,
+          "git_blob_sha1": "517e695786ac75964c1b732ba8bcc1cf6df0650c",
+          "sha256": "84ec7a8dd4f48fda547f0dd9d72bda918e6198213899bfb69fefeb66ba50f8f7"
+        },
+        {
+          "path": "data/uci/datasets/ecoli/ecoli_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/ecoli/ecoli_R.dat",
+          "bytes": 24453,
+          "git_blob_sha1": "349889b29945b95d1784dbd23272af29d629c82e",
+          "sha256": "9bca58bf181cc459875bdce640bcf1bb404042b38212173c3720c68c64b1375b"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "energy-y1",
+      "rows": 768,
+      "features": 8,
+      "classes": 3,
+      "files": [
+        {
+          "path": "data/uci/datasets/energy-y1/energy-y1.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/energy-y1/energy-y1.txt",
+          "bytes": 139,
+          "git_blob_sha1": "560d6bafea5bcce32cfc1b8c2587ac414d2fdeb8",
+          "sha256": "cb6c8be230e22e6b6b31727bc0b1af6dd36a1ff24ad7effe0f36e903a4c499a1"
+        },
+        {
+          "path": "data/uci/datasets/energy-y1/energy-y1_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/energy-y1/energy-y1_R.dat",
+          "bytes": 58899,
+          "git_blob_sha1": "4b9e8cfc5782319d1abb1e6e10e21ead572e4fac",
+          "sha256": "ca7f6ae31e930b9d2b07b34066fb7c29b355d4449266cbfc30594a455863db6d"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "fertility",
+      "rows": 100,
+      "features": 9,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/fertility/fertility.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/fertility/fertility.txt",
+          "bytes": 137,
+          "git_blob_sha1": "efe6e3c51a086dad39203b299931911193ca9c6e",
+          "sha256": "a2c1f043441e1fcb991bb40f97f1da53ca9ffb0c379b8eccb02150d0f9ff0745"
+        },
+        {
+          "path": "data/uci/datasets/fertility/fertility_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/fertility/fertility_R.dat",
+          "bytes": 8718,
+          "git_blob_sha1": "b0f408dd59bc0d07e177324307d8024d87677933",
+          "sha256": "de555f4bd22f4be22e5d2331de18c1a86924a4e9c5f6d003861b0ab4f2fd2130"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "flags",
+      "rows": 194,
+      "features": 28,
+      "classes": 8,
+      "files": [
+        {
+          "path": "data/uci/datasets/flags/flags.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/flags/flags.txt",
+          "bytes": 134,
+          "git_blob_sha1": "526e27d0d7dcb1dc24df7486043574a7e19fba76",
+          "sha256": "7ffe9103ca49116b191fd2de6971d32d77753f7806e3fe88e9c5a83ceb1cefcb"
+        },
+        {
+          "path": "data/uci/datasets/flags/flags_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/flags/flags_R.dat",
+          "bytes": 51969,
+          "git_blob_sha1": "a0bdb7f35b07cfcc23345717db2c9261e448a17e",
+          "sha256": "5404d847f5ee91e4d250ad86301f229930ca873a16cd42ca73e813deb3b593d8"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "glass",
+      "rows": 214,
+      "features": 9,
+      "classes": 6,
+      "files": [
+        {
+          "path": "data/uci/datasets/glass/glass.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/glass/glass.txt",
+          "bytes": 135,
+          "git_blob_sha1": "ee119558ea304973e0c59b13e1e0931e6331c311",
+          "sha256": "e980635f785ea67b961d9fda278d7d4c174501ab72887fc9aa86585c51984804"
+        },
+        {
+          "path": "data/uci/datasets/glass/glass_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/glass/glass_R.dat",
+          "bytes": 19284,
+          "git_blob_sha1": "a76e2fabc62efbc0059dd0060308b8b8e409f370",
+          "sha256": "1ea3c7d6020c34d68dc08c1ad9892ec051cd0c2926c7dc15a89e037bcac5bb03"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "haberman-survival",
+      "rows": 306,
+      "features": 3,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/haberman-survival/haberman-survival.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/haberman-survival/haberman-survival.txt",
+          "bytes": 147,
+          "git_blob_sha1": "e2906e3cdd0c2368e6226d24c800ef86d02b9137",
+          "sha256": "28af0a8d4bf153d02f734182bdd66a87dea2f9779f6c770b0cc6c7f1ca512566"
+        },
+        {
+          "path": "data/uci/datasets/haberman-survival/haberman-survival_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/haberman-survival/haberman-survival_R.dat",
+          "bytes": 10270,
+          "git_blob_sha1": "4ae1f4b85eaa7e604850eb7e4e86dc823458247a",
+          "sha256": "8ac680f425e957b5228762184ef351c822d72c97d2c576aa9333c2eabe850cba"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "heart-cleveland",
+      "rows": 303,
+      "features": 13,
+      "classes": 5,
+      "files": [
+        {
+          "path": "data/uci/datasets/heart-cleveland/heart-cleveland.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/heart-cleveland/heart-cleveland.txt",
+          "bytes": 146,
+          "git_blob_sha1": "86149b61c223a0d37bba25560de6b34cbc5ce22d",
+          "sha256": "9fd2bb7b93e61281691f929c897841c4df4d1919d53672ca6a310487dacfdd3b"
+        },
+        {
+          "path": "data/uci/datasets/heart-cleveland/heart-cleveland_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/heart-cleveland/heart-cleveland_R.dat",
+          "bytes": 37857,
+          "git_blob_sha1": "0a0f268173545685253b65803efa7bf3cf14b7a1",
+          "sha256": "05325a5f83b0477b69fe90f062a48d751dcbab8ae8b4f244a17df655ba05813c"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "heart-hungarian",
+      "rows": 294,
+      "features": 12,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/heart-hungarian/heart-hungarian.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/heart-hungarian/heart-hungarian.txt",
+          "bytes": 146,
+          "git_blob_sha1": "799618a4868623a4af9ea987113b33a5a8f8dd09",
+          "sha256": "80982c6dba51351889e8faf8507e652d3f9c68bf3719442491ee36553d2d056b"
+        },
+        {
+          "path": "data/uci/datasets/heart-hungarian/heart-hungarian_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/heart-hungarian/heart-hungarian_R.dat",
+          "bytes": 33877,
+          "git_blob_sha1": "8ad1ac89d0e7980f9f11c4a78c05ad92b71cb99c",
+          "sha256": "5176fb25675f831a552974c09430c6eb778b8ce130c6ec3f25c8ff4a28964fd3"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "heart-va",
+      "rows": 200,
+      "features": 12,
+      "classes": 5,
+      "files": [
+        {
+          "path": "data/uci/datasets/heart-va/heart-va.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/heart-va/heart-va.txt",
+          "bytes": 139,
+          "git_blob_sha1": "1a4d59e08d847d22f05a63dd7df9b7120a105fa0",
+          "sha256": "b3fa1461fe7af43ee675f251ade1d798229cb66eb15f7de7922571a36a95a748"
+        },
+        {
+          "path": "data/uci/datasets/heart-va/heart-va_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/heart-va/heart-va_R.dat",
+          "bytes": 23063,
+          "git_blob_sha1": "4d2f0e7f7f25cfa3a5b230c7fd99de84749408dc",
+          "sha256": "7da2263399edfa48e6cd5abbf79896b927f0fd66189249586a7b1c98c2af5cd1"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "hepatitis",
+      "rows": 155,
+      "features": 19,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/hepatitis/hepatitis.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/hepatitis/hepatitis.txt",
+          "bytes": 138,
+          "git_blob_sha1": "4ebfe623bb607166126ad802a1da1ff1590059cf",
+          "sha256": "15892581569c7763d07287d83212eb7f66ebb9aa69bbf72e0f2df8fbcc84b26a"
+        },
+        {
+          "path": "data/uci/datasets/hepatitis/hepatitis_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/hepatitis/hepatitis_R.dat",
+          "bytes": 27817,
+          "git_blob_sha1": "0fce839ceb6161a1390b8d4ef88c2bea1c40e134",
+          "sha256": "e05e0f3f40b16dd97efa83306c76afe37809e061c1882ebe627979808fbf148e"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "hill-valley",
+      "rows": 606,
+      "features": 100,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/hill-valley/hill-valley.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/hill-valley/hill-valley.txt",
+          "bytes": 195,
+          "git_blob_sha1": "4ab8b6b233037d15c7bab02872b90f9549105523",
+          "sha256": "0967eaae3e79f6f7b5508a4e0c21a9601b8955c19f1f17d2cc5a0210808a9966"
+        },
+        {
+          "path": "data/uci/datasets/hill-valley/hill-valley_train_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/hill-valley/hill-valley_train_R.dat",
+          "bytes": 586558,
+          "git_blob_sha1": "ad7292fd2873c8cb034d1ad18606d34859d85d51",
+          "sha256": "6c66f37f82e2de3f8788e153fbbba893849a06c17a3d127f05769b53225baebe"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "horse-colic",
+      "rows": 300,
+      "features": 25,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/horse-colic/horse-colic.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/horse-colic/horse-colic.txt",
+          "bytes": 193,
+          "git_blob_sha1": "2ed3cc5445c47eee57d91f93395b7ba6d9219208",
+          "sha256": "4fb448acac7948229c2e77431ff49648ab7537087c902cee2559d0235908e149"
+        },
+        {
+          "path": "data/uci/datasets/horse-colic/horse-colic_train_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/horse-colic/horse-colic_train_R.dat",
+          "bytes": 70879,
+          "git_blob_sha1": "44bedece3daafc4cff90c27b486f645f7d3c21c3",
+          "sha256": "bdd4dbc6b5306b55283b3805f2c6ba1a328c4766e99ecd1d4d53c4c6b3035d96"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "ilpd-indian-liver",
+      "rows": 583,
+      "features": 9,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/ilpd-indian-liver/ilpd-indian-liver.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/ilpd-indian-liver/ilpd-indian-liver.txt",
+          "bytes": 147,
+          "git_blob_sha1": "e4bf9fa6d9d1d05b3faa40d1ba647829482de651",
+          "sha256": "7335c1141f9c513e3a0bbe574e5e3056f49601e7e73ff38fb4c2d7af79b581b6"
+        },
+        {
+          "path": "data/uci/datasets/ilpd-indian-liver/ilpd-indian-liver_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/ilpd-indian-liver/ilpd-indian-liver_R.dat",
+          "bytes": 53089,
+          "git_blob_sha1": "112f0763f5d42008d1f32fa4c1ad3ec9e2b22a0a",
+          "sha256": "ad68168b37e5e7998146f292471461b03835462cc6c82d3f02fc3488216fa3f8"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "image-segmentation",
+      "rows": 210,
+      "features": 18,
+      "classes": 7,
+      "files": [
+        {
+          "path": "data/uci/datasets/image-segmentation/image-segmentation.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/image-segmentation/image-segmentation.txt",
+          "bytes": 209,
+          "git_blob_sha1": "eb155ca16f0e063e6d402d5b354d385daa250298",
+          "sha256": "fed4e2779d134425f99f17b34c0a08991c242dc6c9d69dca35ce3c562716c1d9"
+        },
+        {
+          "path": "data/uci/datasets/image-segmentation/image-segmentation_train_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/image-segmentation/image-segmentation_train_R.dat",
+          "bytes": 37135,
+          "git_blob_sha1": "e11204ce616a67785eabb0e05daf6dc1c4129496",
+          "sha256": "b8d0d8e30698eecdcd55aad563928ba612fbf8f3e2a0bc5bb560f785249a1657"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "ionosphere",
+      "rows": 351,
+      "features": 33,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/ionosphere/ionosphere.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/ionosphere/ionosphere.txt",
+          "bytes": 141,
+          "git_blob_sha1": "a93ddad0dfd70582e1b5efa673af2e2ad187c519",
+          "sha256": "f6d965a7a1d0fd314f18e3676c770ce9d55d326da2704c78ec0368f785e511fe"
+        },
+        {
+          "path": "data/uci/datasets/ionosphere/ionosphere_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/ionosphere/ionosphere_R.dat",
+          "bytes": 108208,
+          "git_blob_sha1": "1826a7bfff7fe71dc8b99959a8401b1f89fc8aa7",
+          "sha256": "831a37f79fbf84cfe40632145280ac905523a4f7d7d2624baaa7d7b571c67815"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "led-display",
+      "rows": 1000,
+      "features": 7,
+      "classes": 10,
+      "files": [
+        {
+          "path": "data/uci/datasets/led-display/led-display.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/led-display/led-display.txt",
+          "bytes": 143,
+          "git_blob_sha1": "b631f204012d1684fcef6abb98ad77c57f1410f7",
+          "sha256": "c012e0b4a3d7209650d8631fa76b3ff06df0e290efb97d4fe7c8b9b244813781"
+        },
+        {
+          "path": "data/uci/datasets/led-display/led-display_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/led-display/led-display_R.dat",
+          "bytes": 68162,
+          "git_blob_sha1": "0944bbaa0feb8e791a1e583e6a4588d816fc5126",
+          "sha256": "f71a4a65dc0366426f843a6287fced3bc69cf33ea420d2d63404aae7f20d6f35"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "low-res-spect",
+      "rows": 531,
+      "features": 100,
+      "classes": 9,
+      "files": [
+        {
+          "path": "data/uci/datasets/low-res-spect/low-res-spect.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/low-res-spect/low-res-spect.txt",
+          "bytes": 145,
+          "git_blob_sha1": "20880225cf7eded5fe6aec33f4512d2dfab18100",
+          "sha256": "3e099854d70bcd4853b33f114fd9f4a2aad3c12149df14401a4a448bf56b83f9"
+        },
+        {
+          "path": "data/uci/datasets/low-res-spect/low-res-spect_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/low-res-spect/low-res-spect_R.dat",
+          "bytes": 499765,
+          "git_blob_sha1": "ced17585de58bb1d0c628b477527e46477ea8b57",
+          "sha256": "08c38dd17869260370ac875876c6f5ef545429ce3211dd16cf0e10079a30c00d"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "magic",
+      "rows": 19020,
+      "features": 10,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/magic/magic.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/magic/magic.txt",
+          "bytes": 140,
+          "git_blob_sha1": "66e1f7c20c013ef11fc8bd1fd05f832c111fd36f",
+          "sha256": "90d6032daede3d51f46f240df4e6503d4773ab4278515e7edd0699d922d78464"
+        },
+        {
+          "path": "data/uci/datasets/magic/magic_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/magic/magic_R.dat",
+          "bytes": 1907328,
+          "git_blob_sha1": "5f869a48a5788003b4e9d59f539909c74985c341",
+          "sha256": "814c74a896b7c95a3191daaab2bd09953c95597bc659cfb86208afc78031f2fb"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "mammographic",
+      "rows": 961,
+      "features": 5,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/mammographic/mammographic.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/mammographic/mammographic.txt",
+          "bytes": 142,
+          "git_blob_sha1": "5d6b7ae122937c8d24b2ec8d21c2caec51e832ca",
+          "sha256": "55ccb1d61206ed82579e5ad10713a9251c82ce1c6a3acbfddf571839c18f09e4"
+        },
+        {
+          "path": "data/uci/datasets/mammographic/mammographic_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/mammographic/mammographic_R.dat",
+          "bytes": 49156,
+          "git_blob_sha1": "4749ca874ed7770138dfe73ff0dda479df021377",
+          "sha256": "a75af0c3eeeba0b3ebf5ec423cee56ff26ba07ace8b2e0ab390d2491e4d73555"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "molec-biol-promoter",
+      "rows": 106,
+      "features": 57,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/molec-biol-promoter/molec-biol-promoter.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/molec-biol-promoter/molec-biol-promoter.txt",
+          "bytes": 148,
+          "git_blob_sha1": "0edf19a98af14225be6a514a80bd204f44a3687c",
+          "sha256": "b22827a197ad0c1e0a80135a1b25e5be5f8c0dd7db5735d4484cfbcf8525fb23"
+        },
+        {
+          "path": "data/uci/datasets/molec-biol-promoter/molec-biol-promoter_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/molec-biol-promoter/molec-biol-promoter_R.dat",
+          "bytes": 53888,
+          "git_blob_sha1": "2e8cd97ae59a7f735e10a4905711a2600fb07a5d",
+          "sha256": "16b565bf989e28a4fc9d4727631e1dffcc1bd34f97c62c7ddc5f04874ce8b4ea"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "molec-biol-splice",
+      "rows": 3190,
+      "features": 60,
+      "classes": 3,
+      "files": [
+        {
+          "path": "data/uci/datasets/molec-biol-splice/molec-biol-splice.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/molec-biol-splice/molec-biol-splice.txt",
+          "bytes": 151,
+          "git_blob_sha1": "403c76d1cfbab83d2873c99c98c4abe9f819d31c",
+          "sha256": "fa03c72b9f282ea091f638edf286b43104b1f4940c993320d6e473ecf75b741e"
+        },
+        {
+          "path": "data/uci/datasets/molec-biol-splice/molec-biol-splice_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/molec-biol-splice/molec-biol-splice_R.dat",
+          "bytes": 1730975,
+          "git_blob_sha1": "b0592c6f367c846bbad469d34c71b32f9c88cd31",
+          "sha256": "764934942dde5cea4f9cebd7a544640e72062ce64d884fa027a131bee2c84e23"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "monks-1",
+      "rows": 124,
+      "features": 6,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/monks-1/monks-1.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/monks-1/monks-1.txt",
+          "bytes": 183,
+          "git_blob_sha1": "dbfa5434070dbbec033c447c4770c342091ff9d6",
+          "sha256": "9b680c04ae2102561dec99dcce9c1eb104232f1abaf79cad46f64e6300c5092d"
+        },
+        {
+          "path": "data/uci/datasets/monks-1/monks-1_train_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/monks-1/monks-1_train_R.dat",
+          "bytes": 6841,
+          "git_blob_sha1": "812ad07720cb05fab0efab24ddb0a50694af2019",
+          "sha256": "fdf346554f2c66927df7b2c32b601f6adb5ea950cf5a2e754df1ab420231317c"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "monks-2",
+      "rows": 169,
+      "features": 6,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/monks-2/monks-2.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/monks-2/monks-2.txt",
+          "bytes": 183,
+          "git_blob_sha1": "0bcbdcd7a8787387423474004a67661db4fbc000",
+          "sha256": "d6a29ee9e82fc154ecb6d1ab1cf79d7377c4b4b0ce9f79d188e17398dd688488"
+        },
+        {
+          "path": "data/uci/datasets/monks-2/monks-2_train_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/monks-2/monks-2_train_R.dat",
+          "bytes": 9318,
+          "git_blob_sha1": "e86bb09de112da830948bde7a1af99c49aae377e",
+          "sha256": "f418f39109a5785822ac1c22cf0c5fb63bf2843302b036132553caeddb03c202"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "monks-3",
+      "rows": 122,
+      "features": 6,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/monks-3/monks-3.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/monks-3/monks-3.txt",
+          "bytes": 183,
+          "git_blob_sha1": "6c50e45eac628321ef5d3415a65df6d186daab18",
+          "sha256": "d44467091a14e447fba85a58922e5f7c07147f62599025b29938addf33476f69"
+        },
+        {
+          "path": "data/uci/datasets/monks-3/monks-3_train_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/monks-3/monks-3_train_R.dat",
+          "bytes": 6788,
+          "git_blob_sha1": "251df84047fe703ddbb0bb3a37fbe0dca32170b6",
+          "sha256": "8a0142a94bdc7f8c3c0c53e2460d39232d416bb84ed183c32be021aa4556925e"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "mushroom",
+      "rows": 8124,
+      "features": 21,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/mushroom/mushroom.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/mushroom/mushroom.txt",
+          "bytes": 142,
+          "git_blob_sha1": "60b5fb034347b642165b4e8a3bd4935df7dde2f9",
+          "sha256": "67312ffa2fc82d8da57e055b23681a41dfa24789405e62ec42f5d53114d18347"
+        },
+        {
+          "path": "data/uci/datasets/mushroom/mushroom_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/mushroom/mushroom_R.dat",
+          "bytes": 1615211,
+          "git_blob_sha1": "cb8d99cef9f574bdc4f7cbc41082b47f373cc471",
+          "sha256": "410eda00a5acc07658b551118bd32956860c8fea9b2170c262cf55a0fdfaed67"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "musk-1",
+      "rows": 476,
+      "features": 166,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/musk-1/musk-1.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/musk-1/musk-1.txt",
+          "bytes": 138,
+          "git_blob_sha1": "ad6074d7c9bc4e2c202a1025cb99846c15199ae0",
+          "sha256": "c0e6c3ef1d4eedba224b20000218ae2f09335212f92cf8dfff53175cdf076e10"
+        },
+        {
+          "path": "data/uci/datasets/musk-1/musk-1_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/musk-1/musk-1_R.dat",
+          "bytes": 728138,
+          "git_blob_sha1": "d41266644d104a7f3bf11d7ce1f395a7ba0ac7c9",
+          "sha256": "88816fddce4fd3f753538727cd1ba812359a044e25b4422c89997af50940e54b"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "musk-2",
+      "rows": 6598,
+      "features": 166,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/musk-2/musk-2.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/musk-2/musk-2.txt",
+          "bytes": 141,
+          "git_blob_sha1": "c39ac6ca1bd96b2f838203138cbb5d07e615b1a3",
+          "sha256": "846129707367c72efaefa77b2fa2e2fbeea5292aa93cdcd8abea4ade90994ddf"
+        },
+        {
+          "path": "data/uci/datasets/musk-2/musk-2_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/musk-2/musk-2_R.dat",
+          "bytes": 10067216,
+          "git_blob_sha1": "09af7d2060052a80b5db2e88593a9a95c8b51b2c",
+          "sha256": "74202e4f401544605559c6e778d3e76089317e6a32db7b7cc920e82aeba98402"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "nursery",
+      "rows": 12960,
+      "features": 8,
+      "classes": 5,
+      "files": [
+        {
+          "path": "data/uci/datasets/nursery/nursery.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/nursery/nursery.txt",
+          "bytes": 141,
+          "git_blob_sha1": "6bffbbf8bc882997f9635256b7644df8912e10a5",
+          "sha256": "e317f1da69e0d912136d80e0dca78da604551c4a230ef18f7a433a592b87a2ba"
+        },
+        {
+          "path": "data/uci/datasets/nursery/nursery_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/nursery/nursery_R.dat",
+          "bytes": 866317,
+          "git_blob_sha1": "5e67f27e2726b65b883bf346132f31c9dcee1219",
+          "sha256": "f164dfb3eed7d8933341a18566cc6cfa114474ad6ebdac82d0831bfc1fdc7556"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "oocytes_merluccius_nucleus_4d",
+      "rows": 1022,
+      "features": 41,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/oocytes_merluccius_nucleus_4d/oocytes_merluccius_nucleus_4d.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/oocytes_merluccius_nucleus_4d/oocytes_merluccius_nucleus_4d.txt",
+          "bytes": 161,
+          "git_blob_sha1": "5c2eba0a1693c7f7949f5dafc8147c1270b17f87",
+          "sha256": "913df197fc6074f1ea64cfe05ac7874bd691f151cb42fb37170c81852fa3e298"
+        },
+        {
+          "path": "data/uci/datasets/oocytes_merluccius_nucleus_4d/oocytes_merluccius_nucleus_4d_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/oocytes_merluccius_nucleus_4d/oocytes_merluccius_nucleus_4d_R.dat",
+          "bytes": 393320,
+          "git_blob_sha1": "a7311fc7bc8dd9ee664de4cae850fee47d060849",
+          "sha256": "d69d1cf16977a02cf49acf1f16721a3a2848b32ab5d669e2a44402f65990d778"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "oocytes_trisopterus_nucleus_2f",
+      "rows": 912,
+      "features": 25,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/oocytes_trisopterus_nucleus_2f/oocytes_trisopterus_nucleus_2f.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/oocytes_trisopterus_nucleus_2f/oocytes_trisopterus_nucleus_2f.txt",
+          "bytes": 161,
+          "git_blob_sha1": "83ee2b8e5f6c45f90deeaaeec37c774a784f1580",
+          "sha256": "cc9f46269d25b83548bd59885d41b49a147ef0c19bdf96e69ad390e6acfad2a3"
+        },
+        {
+          "path": "data/uci/datasets/oocytes_trisopterus_nucleus_2f/oocytes_trisopterus_nucleus_2f_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/oocytes_trisopterus_nucleus_2f/oocytes_trisopterus_nucleus_2f_R.dat",
+          "bytes": 217417,
+          "git_blob_sha1": "88e1a1111373ab57b55a68a90d91757b577856b3",
+          "sha256": "5301fac747e76d12beeb2e7880b73ac234daca57bf6b76f9433e219a4e6f7a3b"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "optical",
+      "rows": 3823,
+      "features": 62,
+      "classes": 10,
+      "files": [
+        {
+          "path": "data/uci/datasets/optical/optical.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/optical/optical.txt",
+          "bytes": 191,
+          "git_blob_sha1": "aa6706cf8101d8dde6b7ecfdeea5003460059b37",
+          "sha256": "7e9cb3a25eb25cb4c8e55e08427a97a47b11eef8e17d0975eba656ba3b22474e"
+        },
+        {
+          "path": "data/uci/datasets/optical/optical_train_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/optical/optical_train_R.dat",
+          "bytes": 2264176,
+          "git_blob_sha1": "119600ab5c325337bf2e389fdf1715b24d09ce6f",
+          "sha256": "586ee6345f276bbf91eee251e4b2bd9017a5be73e89c557dff72a2cc44046999"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "ozone",
+      "rows": 2536,
+      "features": 72,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/ozone/ozone.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/ozone/ozone.txt",
+          "bytes": 139,
+          "git_blob_sha1": "8138384fdd0ac90400d418ea73420a182b8fb96a",
+          "sha256": "bfab34ffd61b0378eb7bb6513f9400c4b302651bcf3cb453b5da4eef9a57cf8d"
+        },
+        {
+          "path": "data/uci/datasets/ozone/ozone_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/ozone/ozone_R.dat",
+          "bytes": 1680145,
+          "git_blob_sha1": "71f366c6a709114cd2d30c1be1b6c9dd38c6e20d",
+          "sha256": "0deee2b4fa9a610666f668c21c2ea260df158c06f279a4d743ea330e1d43ae98"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "page-blocks",
+      "rows": 5473,
+      "features": 10,
+      "classes": 5,
+      "files": [
+        {
+          "path": "data/uci/datasets/page-blocks/page-blocks.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/page-blocks/page-blocks.txt",
+          "bytes": 145,
+          "git_blob_sha1": "e50515ade2328dd2bfeb58ff2cb18bf321430aa0",
+          "sha256": "3c2d1badb8ec1cccc26ccabbf78863798310f53e75a291e0407839ec9429c2ba"
+        },
+        {
+          "path": "data/uci/datasets/page-blocks/page-blocks_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/page-blocks/page-blocks_R.dat",
+          "bytes": 570316,
+          "git_blob_sha1": "ca496a9f221e86c7d172af9179ec6e1405488465",
+          "sha256": "e4ffdef5f379fa702dab3170ee42b3adf9c20be62318c011c92454d11a10ae11"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "parkinsons",
+      "rows": 195,
+      "features": 22,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/parkinsons/parkinsons.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/parkinsons/parkinsons.txt",
+          "bytes": 139,
+          "git_blob_sha1": "f8d83ad7e83716fec73de80ede30c62699dad0c9",
+          "sha256": "cbe1c5a4993ff4b3f407b1c19009ea153cab7d037ff6fd49219c95a74f0cf368"
+        },
+        {
+          "path": "data/uci/datasets/parkinsons/parkinsons_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/parkinsons/parkinsons_R.dat",
+          "bytes": 41359,
+          "git_blob_sha1": "338b531b4e340a77ff28bb809a7be2358df69614",
+          "sha256": "ed0548167f85c0a6fa3bf65d360949decf1e3a731a5fccde4ed4750b823adabd"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "pendigits",
+      "rows": 7494,
+      "features": 16,
+      "classes": 10,
+      "files": [
+        {
+          "path": "data/uci/datasets/pendigits/pendigits.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/pendigits/pendigits.txt",
+          "bytes": 195,
+          "git_blob_sha1": "2f0a2b87c1542a7d2f5bafd65927f8cd91b8c5dc",
+          "sha256": "0f23c32a782641be9f3664f7bb5d73d62f860e8a93222edc26becc1b5c742148"
+        },
+        {
+          "path": "data/uci/datasets/pendigits/pendigits_train_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/pendigits/pendigits_train_R.dat",
+          "bytes": 1140780,
+          "git_blob_sha1": "5db18d9258fad761ddd857aa7720fdb69969e3e4",
+          "sha256": "7dc2407001308d4d74008afb18bc155a17ba148316dc85586762f349568d6ee7"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "pima",
+      "rows": 768,
+      "features": 8,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/pima/pima.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/pima/pima.txt",
+          "bytes": 134,
+          "git_blob_sha1": "d0ff490e5c6f9c0b8ac9224782ad9aa3bbbf144a",
+          "sha256": "7ba76686d035e58fd6f6d442c97ed6ac96893eb0197338dc2dba0c626ca029c5"
+        },
+        {
+          "path": "data/uci/datasets/pima/pima_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/pima/pima_R.dat",
+          "bytes": 61420,
+          "git_blob_sha1": "1b24c353ebcdad2fc0dd357aaae851691bbb0269",
+          "sha256": "949a1906bbb6b4e8d07fd034bc59ba53164628d6516aba9f2ce6eb8959da8208"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "pittsburg-bridges-T-OR-D",
+      "rows": 102,
+      "features": 7,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/pittsburg-bridges-T-OR-D/pittsburg-bridges-T-OR-D.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/pittsburg-bridges-T-OR-D/pittsburg-bridges-T-OR-D.txt",
+          "bytes": 152,
+          "git_blob_sha1": "d9e4806224d552e0fb278f54cde03996aa213d65",
+          "sha256": "e63589c25a7feb19276c9156915ddf9a46c7b77395692fb539dd2ada16a5460a"
+        },
+        {
+          "path": "data/uci/datasets/pittsburg-bridges-T-OR-D/pittsburg-bridges-T-OR-D_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/pittsburg-bridges-T-OR-D/pittsburg-bridges-T-OR-D_R.dat",
+          "bytes": 7052,
+          "git_blob_sha1": "aa8bae8562051960a132bfe4a358899d1f0e7862",
+          "sha256": "9205c1f8a5ed4918ac43ab93fdb458587c7ad0061467d1cca832ffccac8ca6f4"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "planning",
+      "rows": 182,
+      "features": 12,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/planning/planning.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/planning/planning.txt",
+          "bytes": 137,
+          "git_blob_sha1": "ecab7e56b39638377ffcd1346a0fff232872bd4c",
+          "sha256": "83a07899f6e468821eb48372dacf564756a74d25a9f3852b8abb0928f021e1ec"
+        },
+        {
+          "path": "data/uci/datasets/planning/planning_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/planning/planning_R.dat",
+          "bytes": 21138,
+          "git_blob_sha1": "a19ee1fed4d086b0a81c6a5fb5598fb89ef6251f",
+          "sha256": "d87899e195ffa343993a6b7abea93cea89253ea95655e7f58a96d86c3fd751b5"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "primary-tumor",
+      "rows": 330,
+      "features": 17,
+      "classes": 15,
+      "files": [
+        {
+          "path": "data/uci/datasets/primary-tumor/primary-tumor.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/primary-tumor/primary-tumor.txt",
+          "bytes": 145,
+          "git_blob_sha1": "d66dc963215225cce3f89dbb922dcd90b8b6faa6",
+          "sha256": "b6ab877a43cb51946e07cc1bf66fc0d77d2ce52a078cb958277da155ffecb044"
+        },
+        {
+          "path": "data/uci/datasets/primary-tumor/primary-tumor_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/primary-tumor/primary-tumor_R.dat",
+          "bytes": 51973,
+          "git_blob_sha1": "df51bd692b0c8b7fa3fa63b715262665ca85f6c4",
+          "sha256": "59659b65f6a1148b6892b0bc6da2013e8b2159338332724ddf33d790a5a40c1a"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "ringnorm",
+      "rows": 7400,
+      "features": 20,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/ringnorm/ringnorm.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/ringnorm/ringnorm.txt",
+          "bytes": 142,
+          "git_blob_sha1": "ae2163d8b989f113830c63fcb32a28968aef8ff3",
+          "sha256": "32c833ab688d9e3b487bae9b900e653ada5e84f8003d88a11271740b0e59df86"
+        },
+        {
+          "path": "data/uci/datasets/ringnorm/ringnorm_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/ringnorm/ringnorm_R.dat",
+          "bytes": 1411970,
+          "git_blob_sha1": "197f1d7e594123a4a5c0e82b5f819e79bf26f79d",
+          "sha256": "1a48618fc442762c85fabe090f5b36c721aef5fb13dae07bb6b16466f664e88b"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "seeds",
+      "rows": 210,
+      "features": 7,
+      "classes": 3,
+      "files": [
+        {
+          "path": "data/uci/datasets/seeds/seeds.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/seeds/seeds.txt",
+          "bytes": 135,
+          "git_blob_sha1": "9140362e8f07b3af06ec0dd671f5362c619f4989",
+          "sha256": "e4b4111793558f58958ac48cffcf95c5799791d79fa8883bb12ed4ac9255fe1a"
+        },
+        {
+          "path": "data/uci/datasets/seeds/seeds_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/seeds/seeds_R.dat",
+          "bytes": 14597,
+          "git_blob_sha1": "c0e661b037119049590f211c4db8637ff68120e6",
+          "sha256": "74e998ae7bb0dc3e50ed29f623a3846f5c99b3b7cafdb08cd297d183d2bee74b"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "semeion",
+      "rows": 1593,
+      "features": 256,
+      "classes": 10,
+      "files": [
+        {
+          "path": "data/uci/datasets/semeion/semeion.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/semeion/semeion.txt",
+          "bytes": 141,
+          "git_blob_sha1": "ecba8e4b8aa4b0ba526b8a620f3c0127a0e9b36f",
+          "sha256": "8730a31407b4065878a602377cfcf3f0add6d04d369bd42141ec248604426409"
+        },
+        {
+          "path": "data/uci/datasets/semeion/semeion_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/semeion/semeion_R.dat",
+          "bytes": 3779230,
+          "git_blob_sha1": "cf92de0fb3f0b5f3eab6d21c7d2d12a878d63f07",
+          "sha256": "7ee9e6796881a69df5f0179abff332fd7cb7501c611bef375bf9c370a04a7eb9"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "spambase",
+      "rows": 4601,
+      "features": 57,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/spambase/spambase.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/spambase/spambase.txt",
+          "bytes": 142,
+          "git_blob_sha1": "add2cb641db881c083f0b6c5d2efe4403c511390",
+          "sha256": "cb03c8e2e72c2f5484985f16231a8ddd95d15f90489489105c0ba72aeb8a0339"
+        },
+        {
+          "path": "data/uci/datasets/spambase/spambase_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/spambase/spambase_R.dat",
+          "bytes": 2604860,
+          "git_blob_sha1": "2366d30deac5c9f7a5886b7f7e6ff049ea425c83",
+          "sha256": "f0a4ea19abd02cbfccb07621ba5cc2b199fd20f5d1b7db808f614afd489baaab"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "spect",
+      "rows": 79,
+      "features": 22,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/spect/spect.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/spect/spect.txt",
+          "bytes": 179,
+          "git_blob_sha1": "fc401316e836487e084d12b84e7c3674ba1bf694",
+          "sha256": "f0c29275868f34d886e2118d05082d74e34908a093e3e38f8090757f3f99ac6a"
+        },
+        {
+          "path": "data/uci/datasets/spect/spect_train_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/spect/spect_train_R.dat",
+          "bytes": 16963,
+          "git_blob_sha1": "d48d401b3b3cb41902bce6b68b813ad1386ccb91",
+          "sha256": "37d28bdc083bb86b63165824129a2a4a45345c8170357c00c958bf96e22bd82f"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "spectf",
+      "rows": 80,
+      "features": 44,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/spectf/spectf.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/spectf/spectf.txt",
+          "bytes": 181,
+          "git_blob_sha1": "a4736dee00709797f38b41eefa42167da65d3bee",
+          "sha256": "8457ade4a3f4d2213e793f8cc6177a3c2b7f752b7e27f6cdce4e44943c36c704"
+        },
+        {
+          "path": "data/uci/datasets/spectf/spectf_train_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/spectf/spectf_train_R.dat",
+          "bytes": 29010,
+          "git_blob_sha1": "2e0060593814b86231a5e68c77d4fd686a308e2c",
+          "sha256": "4bae8e0312fc2c0c80585bc27db699b7583478f6483c660bdb6b35d676f705e2"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "statlog-australian-credit",
+      "rows": 690,
+      "features": 14,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/statlog-australian-credit/statlog-australian-credit.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/statlog-australian-credit/statlog-australian-credit.txt",
+          "bytes": 156,
+          "git_blob_sha1": "ed5c0424c7c1abde87f5162ce6983b38775b4990",
+          "sha256": "e3b251a2f4976875c9e364347a76ae7aa6d7bcc276dee8e7b35653cab66a0fc8"
+        },
+        {
+          "path": "data/uci/datasets/statlog-australian-credit/statlog-australian-credit_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/statlog-australian-credit/statlog-australian-credit_R.dat",
+          "bytes": 92747,
+          "git_blob_sha1": "2e957683b7cfbefcc54715c19b501ef608050572",
+          "sha256": "730be65f0bd98bf7f5179fc2d03bac9fe5abeafa5fb16eaa775594d8dfc9d43d"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "statlog-german-credit",
+      "rows": 1000,
+      "features": 24,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/statlog-german-credit/statlog-german-credit.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/statlog-german-credit/statlog-german-credit.txt",
+          "bytes": 153,
+          "git_blob_sha1": "19646de854a8a9f5217961120bc40fd2b5983133",
+          "sha256": "b8ba582c5122e763121840635be28d8dfd0d50518150ab011bc2d87afc90a2a8"
+        },
+        {
+          "path": "data/uci/datasets/statlog-german-credit/statlog-german-credit_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/statlog-german-credit/statlog-german-credit_R.dat",
+          "bytes": 224672,
+          "git_blob_sha1": "4f142c61e4fa0a39c4342c11efc8c60911c82c69",
+          "sha256": "8871133780bdff57898441562dfd749d4b21d5742757532523c494a7250b015f"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "statlog-heart",
+      "rows": 270,
+      "features": 13,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/statlog-heart/statlog-heart.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/statlog-heart/statlog-heart.txt",
+          "bytes": 144,
+          "git_blob_sha1": "048329dd129a3f112f399f93577da7bd6c9e2777",
+          "sha256": "7f4a3562e0fe17236671e58c8c7e8602c73a092186f905627e311caa5ef7e911"
+        },
+        {
+          "path": "data/uci/datasets/statlog-heart/statlog-heart_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/statlog-heart/statlog-heart_R.dat",
+          "bytes": 33915,
+          "git_blob_sha1": "78b71da5c588dff9e18506b306d2ecb51518157c",
+          "sha256": "d9aeb311b7d88192c74dcec19ca7ef6e58551dae5e3174093e042f56b8e896c3"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "statlog-image",
+      "rows": 2310,
+      "features": 18,
+      "classes": 7,
+      "files": [
+        {
+          "path": "data/uci/datasets/statlog-image/statlog-image.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/statlog-image/statlog-image.txt",
+          "bytes": 147,
+          "git_blob_sha1": "fc21f512821eb34902f8f8a57133de7edbdde71f",
+          "sha256": "2ee0d50d2082d36f9a9fdc75fec34b58480c88ef454de302805f5cc0f5652f0f"
+        },
+        {
+          "path": "data/uci/datasets/statlog-image/statlog-image_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/statlog-image/statlog-image_R.dat",
+          "bytes": 405187,
+          "git_blob_sha1": "657670947f8b0b02f34fe00f794fc607f1a6f5a2",
+          "sha256": "9839fabc9666c1d300b2457726ff3ac8084fea09f3447118247f514f4653aaf5"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "statlog-landsat",
+      "rows": 4435,
+      "features": 36,
+      "classes": 6,
+      "files": [
+        {
+          "path": "data/uci/datasets/statlog-landsat/statlog-landsat.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/statlog-landsat/statlog-landsat.txt",
+          "bytes": 206,
+          "git_blob_sha1": "716761ade502ea18881175250e8b06cd1ada66f5",
+          "sha256": "60dea083a64d3fc5612d16e007de76ef7b0c49d6e3166a858fa4c988fea8d9ef"
+        },
+        {
+          "path": "data/uci/datasets/statlog-landsat/statlog-landsat_train_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/statlog-landsat/statlog-landsat_train_R.dat",
+          "bytes": 1486209,
+          "git_blob_sha1": "5b56f1898199d2f3701d77777a7a6911cadab0de",
+          "sha256": "7a8c3c90510d86420fbb9f3e93b71bcf80ec17c73a99e332a39c76e7055aa89e"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "statlog-vehicle",
+      "rows": 846,
+      "features": 18,
+      "classes": 4,
+      "files": [
+        {
+          "path": "data/uci/datasets/statlog-vehicle/statlog-vehicle.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/statlog-vehicle/statlog-vehicle.txt",
+          "bytes": 146,
+          "git_blob_sha1": "59ea0f3867d135a11d07b372982b9e11b1b7a51a",
+          "sha256": "ac38c2198dda56458ba880d8ce334384b9d56af0f6970159b6eab55cb7a40b8f"
+        },
+        {
+          "path": "data/uci/datasets/statlog-vehicle/statlog-vehicle_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/statlog-vehicle/statlog-vehicle_R.dat",
+          "bytes": 144711,
+          "git_blob_sha1": "02de229c34275990401526f46d51e6964b1873a9",
+          "sha256": "fda1e09a4d4324cee29a972676a8b8ce4d5f0a376a0b674a6198908b9101836a"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "steel-plates",
+      "rows": 1941,
+      "features": 27,
+      "classes": 7,
+      "files": [
+        {
+          "path": "data/uci/datasets/steel-plates/steel-plates.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/steel-plates/steel-plates.txt",
+          "bytes": 144,
+          "git_blob_sha1": "ac7545da88e3fcb57e64e8055f0099c5ec26efe5",
+          "sha256": "dec21b6241f408b602ee322e6dde0e0ccc24f310cc9e688726f47ad835695bf9"
+        },
+        {
+          "path": "data/uci/datasets/steel-plates/steel-plates_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/steel-plates/steel-plates_R.dat",
+          "bytes": 498315,
+          "git_blob_sha1": "e81e9fcdc719cef1d5e3722fc317f0039f5bb16d",
+          "sha256": "46c3c4274d66579c8e33bcfaeda1f1d81eb916ee2cd18674714e65e2cbc5f371"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "synthetic-control",
+      "rows": 600,
+      "features": 60,
+      "classes": 6,
+      "files": [
+        {
+          "path": "data/uci/datasets/synthetic-control/synthetic-control.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/synthetic-control/synthetic-control.txt",
+          "bytes": 148,
+          "git_blob_sha1": "ffb80efe157b20705f98311792bf3d3cd1bff0b6",
+          "sha256": "3746fda1a8e5fa9352ce016abd0adfe83812173d186dc74f4a348aa641830bce"
+        },
+        {
+          "path": "data/uci/datasets/synthetic-control/synthetic-control_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/synthetic-control/synthetic-control_R.dat",
+          "bytes": 331346,
+          "git_blob_sha1": "e7eab911b9ae9fd79bce0035cec4d0de0437b352",
+          "sha256": "952e0177c87e3f4388252119ac8a8c0169036d8a2c7ecc5f6576fa944fa728a9"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "teaching",
+      "rows": 151,
+      "features": 5,
+      "classes": 3,
+      "files": [
+        {
+          "path": "data/uci/datasets/teaching/teaching.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/teaching/teaching.txt",
+          "bytes": 136,
+          "git_blob_sha1": "582b0a73371ed13b48f31b6248e21debe98e4346",
+          "sha256": "4cdaff3eeb2f5aaaeb2c5c0951fcdb3d9c475b18e886283b12ba2c0af71d6eaa"
+        },
+        {
+          "path": "data/uci/datasets/teaching/teaching_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/teaching/teaching_R.dat",
+          "bytes": 7575,
+          "git_blob_sha1": "bac067f4c7cad7cb474392ffbe872e3a5c236f5b",
+          "sha256": "5c787fe331f5b928581553eaf0b670a0303a9b1424b546badf447149de9538b1"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "thyroid",
+      "rows": 3772,
+      "features": 21,
+      "classes": 3,
+      "files": [
+        {
+          "path": "data/uci/datasets/thyroid/thyroid.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/thyroid/thyroid.txt",
+          "bytes": 190,
+          "git_blob_sha1": "3622ae54beb104ac89cf77b548944ccb82fce036",
+          "sha256": "2dfaa989f423a2cd2c16d3c280ca63c573fdf414d791b1f1753e25eef012e654"
+        },
+        {
+          "path": "data/uci/datasets/thyroid/thyroid_train_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/thyroid/thyroid_train_R.dat",
+          "bytes": 809076,
+          "git_blob_sha1": "f3d78ec495864771f5e1d627db9fb1222bd3be57",
+          "sha256": "0086c09698759c244e0a6e6596445bd66d4beab41e6512b5452b2131dafd9b9e"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "tic-tac-toe",
+      "rows": 958,
+      "features": 9,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/tic-tac-toe/tic-tac-toe.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/tic-tac-toe/tic-tac-toe.txt",
+          "bytes": 141,
+          "git_blob_sha1": "182d3ed45c8578b575003f73819b373e838be39f",
+          "sha256": "3e84cdf94c1bb9507f753deeb6845689b31cf918dd757c3b98450275e0e14cad"
+        },
+        {
+          "path": "data/uci/datasets/tic-tac-toe/tic-tac-toe_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/tic-tac-toe/tic-tac-toe_R.dat",
+          "bytes": 81272,
+          "git_blob_sha1": "461f43c72f7b042ae8c571e22c026d8fed55773c",
+          "sha256": "214a569f940db1ad9e8b86ebe5e5b32ba4599ea54d3dea8c3e598f1c3dc269af"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "twonorm",
+      "rows": 7400,
+      "features": 20,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/twonorm/twonorm.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/twonorm/twonorm.txt",
+          "bytes": 141,
+          "git_blob_sha1": "736d16f4af90014ed63e1810571325b7e5f6d607",
+          "sha256": "53079b83ca8bf1fcc0f71cb2bbac4bd320076bd1a670478b32db9afadb832e5a"
+        },
+        {
+          "path": "data/uci/datasets/twonorm/twonorm_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/twonorm/twonorm_R.dat",
+          "bytes": 1405694,
+          "git_blob_sha1": "85c1b95e2a1659a172d6ee1ed861c03d4aa6e638",
+          "sha256": "b65d93f12411f5355ad1ad67f2530ac75e1b7986a55da9284319b54713639833"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "vertebral-column-2clases",
+      "rows": 310,
+      "features": 6,
+      "classes": 2,
+      "files": [
+        {
+          "path": "data/uci/datasets/vertebral-column-2clases/vertebral-column-2clases.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/vertebral-column-2clases/vertebral-column-2clases.txt",
+          "bytes": 154,
+          "git_blob_sha1": "0fbb126209c394e9e0e6d9a9e42e80e5555f337f",
+          "sha256": "b1984c175e8e6f6e77bbfb5722c2a9768b254e675afd99e68f4aa033cb94afe1"
+        },
+        {
+          "path": "data/uci/datasets/vertebral-column-2clases/vertebral-column-2clases_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/vertebral-column-2clases/vertebral-column-2clases_R.dat",
+          "bytes": 18997,
+          "git_blob_sha1": "8ff70fc4e0f8e3d9b448b49c55051ece5bf6d452",
+          "sha256": "5db69d53399f1eff6ee2a6e2211582d6df7875fe983026a3449e4861dec32ca2"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "wall-following",
+      "rows": 5456,
+      "features": 24,
+      "classes": 4,
+      "files": [
+        {
+          "path": "data/uci/datasets/wall-following/wall-following.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/wall-following/wall-following.txt",
+          "bytes": 148,
+          "git_blob_sha1": "afebdf4420276b0b5afd16c13398426f40ca00e9",
+          "sha256": "668a3e997aa63a293a008fbd655627c8b2c15e6354faf5b77f392c1d2fa69154"
+        },
+        {
+          "path": "data/uci/datasets/wall-following/wall-following_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/wall-following/wall-following_R.dat",
+          "bytes": 1267750,
+          "git_blob_sha1": "dfc6caf1ee7c72ea5b2186ca56925b1492fa4fa5",
+          "sha256": "d940fd12a08eb9d9302b5e3b5dbd6c882df80e3b928ba90e864988c0a0670e8c"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "waveform",
+      "rows": 5000,
+      "features": 21,
+      "classes": 3,
+      "files": [
+        {
+          "path": "data/uci/datasets/waveform/waveform.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/waveform/waveform.txt",
+          "bytes": 142,
+          "git_blob_sha1": "249c7593d3d84bd89e22f8d3701ef00f3344c3d8",
+          "sha256": "7d11981bac218c2219086970e158650fa57089358b3268260e4edd1e0bc50181"
+        },
+        {
+          "path": "data/uci/datasets/waveform/waveform_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/waveform/waveform_R.dat",
+          "bytes": 993789,
+          "git_blob_sha1": "598144d2b96ae3c963c2cea7a98ebb1ae7e2db36",
+          "sha256": "6d4cdad109993c7740a8a8ab8c74e35be77d60beb78c332ac7e86f92f50cd94c"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "waveform-noise",
+      "rows": 5000,
+      "features": 40,
+      "classes": 3,
+      "files": [
+        {
+          "path": "data/uci/datasets/waveform-noise/waveform-noise.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/waveform-noise/waveform-noise.txt",
+          "bytes": 148,
+          "git_blob_sha1": "ecec44a235ef9fded9cd6a670b81bb49aebf39e1",
+          "sha256": "74e468cd871662e0058e022aaad7368f57182585ab91a78e51fe0adfaaf4d8ff"
+        },
+        {
+          "path": "data/uci/datasets/waveform-noise/waveform-noise_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/waveform-noise/waveform-noise_R.dat",
+          "bytes": 1864807,
+          "git_blob_sha1": "799f05afaf3c72e1a9ce1879608ed47f5ed9c173",
+          "sha256": "138d12f3f3844ee6f36c1d335f5c571f0344097d54f0198121b9e1a3557a1120"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "wine",
+      "rows": 178,
+      "features": 13,
+      "classes": 3,
+      "files": [
+        {
+          "path": "data/uci/datasets/wine/wine.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/wine/wine.txt",
+          "bytes": 133,
+          "git_blob_sha1": "fcafb7d36999c468b8935f41b5669ad93562dcb2",
+          "sha256": "8b6d0ab10d6690d8fcbdbb413cb78504fcb671a2564af2f72c7c17148ed8baa9"
+        },
+        {
+          "path": "data/uci/datasets/wine/wine_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/wine/wine_R.dat",
+          "bytes": 22218,
+          "git_blob_sha1": "3a7733104bf96cd6106beae443e0b35054cf6b6f",
+          "sha256": "d64ee41ca819e8ac97f478b27f08c8405bc41a036d70f8db8dc4daef4f124196"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "wine-quality-red",
+      "rows": 1599,
+      "features": 11,
+      "classes": 6,
+      "files": [
+        {
+          "path": "data/uci/datasets/wine-quality-red/wine-quality-red.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/wine-quality-red/wine-quality-red.txt",
+          "bytes": 148,
+          "git_blob_sha1": "3361256958faa642e314fc413bf377b56d9cf3c8",
+          "sha256": "930bc03b8dbb853dca13f600059f8f2ddd4fe87f907668d7b5842252d401e4dd"
+        },
+        {
+          "path": "data/uci/datasets/wine-quality-red/wine-quality-red_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/wine-quality-red/wine-quality-red_R.dat",
+          "bytes": 174025,
+          "git_blob_sha1": "6294a0095bd3f1e337e8639b1639d71f2649cd3c",
+          "sha256": "2de64251e82e5dc1c859aac89169e49f87abac0b1a8aa87d1adbfddc15237502"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "wine-quality-white",
+      "rows": 4898,
+      "features": 11,
+      "classes": 7,
+      "files": [
+        {
+          "path": "data/uci/datasets/wine-quality-white/wine-quality-white.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/wine-quality-white/wine-quality-white.txt",
+          "bytes": 152,
+          "git_blob_sha1": "6dc9473be28ac4e750dcc28b4886205179d02611",
+          "sha256": "b105bd560566a660187390750272f817ca2f3625a67eb2d60320c59f594d21ba"
+        },
+        {
+          "path": "data/uci/datasets/wine-quality-white/wine-quality-white_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/wine-quality-white/wine-quality-white_R.dat",
+          "bytes": 532318,
+          "git_blob_sha1": "dc8bc2c8421f25b4b0aa38de6e5496e553f9480e",
+          "sha256": "93e93453d91fa157798b6afc76f51e4ae46ecd691cf6e20b16931e2a524c62bf"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    },
+    {
+      "name": "yeast",
+      "rows": 1484,
+      "features": 8,
+      "classes": 10,
+      "files": [
+        {
+          "path": "data/uci/datasets/yeast/yeast.txt",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/yeast/yeast.txt",
+          "bytes": 137,
+          "git_blob_sha1": "3ed0abf47d82f965e272aa3e91840711a196605c",
+          "sha256": "f58dd8b2e69cf7f4580e3132ca947d340f42d0868fba674ea427da8be7015107"
+        },
+        {
+          "path": "data/uci/datasets/yeast/yeast_R.dat",
+          "url": "https://raw.githubusercontent.com/SinaAlemohammad/RNTK_UCI/bb1842e9e1cfa442613a0dc3e4be0fcc3e5bbcff/data/yeast/yeast_R.dat",
+          "bytes": 123664,
+          "git_blob_sha1": "4044d563d45339efce4fc12366b1714c3d830091",
+          "sha256": "ce3cd83024d2326e35a7499deab2e85c94c1ddc9d598653de8c101e857e5f0c9"
+        }
+      ],
+      "format_check": "consistent row width; first column ID, last label; numeric loader validation is separate"
+    }
+  ],
+  "errors": []
+}

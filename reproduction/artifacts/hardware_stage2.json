@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-11-28T21:10:33.3739035+08:00",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13500H",
+  "cpu_cores": 12,
+  "logical_processors": 16,
+  "physical_memory_bytes": 16907100160,
+  "display_adapters": [
+    "MuMu Virtual Display Adapter",
+    "OrayIddDriver Device",
+    "Intel(R) Iris(R) Xe Graphics"
+  ],
+  "numeric_threads_per_worker": 4,
+  "cuda_available": false,
+  "scope": "Figure 1 CPU full 50-configuration run; two disjoint batches overlap, see execution manifests."
+}

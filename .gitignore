@@ -213,3 +213,10 @@ cython_debug/
 # Local reproduction runtime and downloaded reference material
 .venv311/
 reproduction/sources/
+
+# Local visual QA and transient worker details
+reproduction/qa/
+reproduction/artifacts/stage2_workers/
+
+# Raw remote tree is re-fetchable; publish the compact verified data manifest instead
+reproduction/artifacts/uci_mirror_tree.json

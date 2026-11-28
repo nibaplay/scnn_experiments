@@ -1,0 +1,2550 @@
+{
+  "date": "2026-11-28",
+  "datasets": 82,
+  "passed": 82,
+  "records": [
+    {
+      "dataset": "abalone",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            2674,
+            8
+          ],
+          "evaluation_shape": [
+            668,
+            8
+          ],
+          "target_columns": 3
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            3342,
+            8
+          ],
+          "evaluation_shape": [
+            835,
+            8
+          ],
+          "target_columns": 3
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.0898299999998926
+    },
+    {
+      "dataset": "adult",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            20840,
+            14
+          ],
+          "evaluation_shape": [
+            5209,
+            14
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            26049,
+            14
+          ],
+          "evaluation_shape": [
+            6512,
+            14
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.40504950000013196
+    },
+    {
+      "dataset": "annealing",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            512,
+            31
+          ],
+          "evaluation_shape": [
+            127,
+            31
+          ],
+          "target_columns": 5
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            639,
+            31
+          ],
+          "evaluation_shape": [
+            159,
+            31
+          ],
+          "target_columns": 5
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.06674180000027263
+    },
+    {
+      "dataset": "bank",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            2894,
+            16
+          ],
+          "evaluation_shape": [
+            723,
+            16
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            3617,
+            16
+          ],
+          "evaluation_shape": [
+            904,
+            16
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.09141790000012406
+    },
+    {
+      "dataset": "blood",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            480,
+            4
+          ],
+          "evaluation_shape": [
+            119,
+            4
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            599,
+            4
+          ],
+          "evaluation_shape": [
+            149,
+            4
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.0444893999992928
+    },
+    {
+      "dataset": "breast-cancer",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            184,
+            9
+          ],
+          "evaluation_shape": [
+            45,
+            9
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            229,
+            9
+          ],
+          "evaluation_shape": [
+            57,
+            9
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.008045100000344974
+    },
+    {
+      "dataset": "breast-cancer-wisc-diag",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            365,
+            30
+          ],
+          "evaluation_shape": [
+            91,
+            30
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            456,
+            30
+          ],
+          "evaluation_shape": [
+            113,
+            30
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.05174259999967035
+    },
+    {
+      "dataset": "car",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            1107,
+            6
+          ],
+          "evaluation_shape": [
+            276,
+            6
+          ],
+          "target_columns": 4
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            1383,
+            6
+          ],
+          "evaluation_shape": [
+            345,
+            6
+          ],
+          "target_columns": 4
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.05552750000060769
+    },
+    {
+      "dataset": "cardiotocography-3clases",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            1361,
+            21
+          ],
+          "evaluation_shape": [
+            340,
+            21
+          ],
+          "target_columns": 3
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            1701,
+            21
+          ],
+          "evaluation_shape": [
+            425,
+            21
+          ],
+          "target_columns": 3
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.07396530000005441
+    },
+    {
+      "dataset": "chess-krvkp",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            2046,
+            36
+          ],
+          "evaluation_shape": [
+            511,
+            36
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            2557,
+            36
+          ],
+          "evaluation_shape": [
+            639,
+            36
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.11452019999978802
+    },
+    {
+      "dataset": "congressional-voting",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            279,
+            16
+          ],
+          "evaluation_shape": [
+            69,
+            16
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            348,
+            16
+          ],
+          "evaluation_shape": [
+            87,
+            16
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.058944399999745656
+    },
+    {
+      "dataset": "conn-bench-sonar-mines-rocks",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            134,
+            60
+          ],
+          "evaluation_shape": [
+            33,
+            60
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            167,
+            60
+          ],
+          "evaluation_shape": [
+            41,
+            60
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.06134889999975712
+    },
+    {
+      "dataset": "contrac",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            944,
+            9
+          ],
+          "evaluation_shape": [
+            235,
+            9
+          ],
+          "target_columns": 3
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            1179,
+            9
+          ],
+          "evaluation_shape": [
+            294,
+            9
+          ],
+          "target_columns": 3
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.05727430000024469
+    },
+    {
+      "dataset": "credit-approval",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            442,
+            15
+          ],
+          "evaluation_shape": [
+            110,
+            15
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            552,
+            15
+          ],
+          "evaluation_shape": [
+            138,
+            15
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.04529030000048806
+    },
+    {
+      "dataset": "cylinder-bands",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            328,
+            35
+          ],
+          "evaluation_shape": [
+            82,
+            35
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            410,
+            35
+          ],
+          "evaluation_shape": [
+            102,
+            35
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.047955399999409565
+    },
+    {
+      "dataset": "dermatology",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            235,
+            34
+          ],
+          "evaluation_shape": [
+            58,
+            34
+          ],
+          "target_columns": 6
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            293,
+            34
+          ],
+          "evaluation_shape": [
+            73,
+            34
+          ],
+          "target_columns": 6
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.049936800000068615
+    },
+    {
+      "dataset": "echocardiogram",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            84,
+            10
+          ],
+          "evaluation_shape": [
+            21,
+            10
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            105,
+            10
+          ],
+          "evaluation_shape": [
+            26,
+            10
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.04455619999953342
+    },
+    {
+      "dataset": "ecoli",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            216,
+            7
+          ],
+          "evaluation_shape": [
+            53,
+            7
+          ],
+          "target_columns": 8
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            269,
+            7
+          ],
+          "evaluation_shape": [
+            67,
+            7
+          ],
+          "target_columns": 8
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.04772679999950924
+    },
+    {
+      "dataset": "energy-y1",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            492,
+            8
+          ],
+          "evaluation_shape": [
+            123,
+            8
+          ],
+          "target_columns": 3
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            615,
+            8
+          ],
+          "evaluation_shape": [
+            153,
+            8
+          ],
+          "target_columns": 3
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.057216000000153144
+    },
+    {
+      "dataset": "fertility",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            64,
+            9
+          ],
+          "evaluation_shape": [
+            16,
+            9
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            80,
+            9
+          ],
+          "evaluation_shape": [
+            20,
+            9
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.044174999999995634
+    },
+    {
+      "dataset": "flags",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            125,
+            28
+          ],
+          "evaluation_shape": [
+            31,
+            28
+          ],
+          "target_columns": 8
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            156,
+            28
+          ],
+          "evaluation_shape": [
+            38,
+            28
+          ],
+          "target_columns": 8
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.059142800000699935
+    },
+    {
+      "dataset": "glass",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            138,
+            9
+          ],
+          "evaluation_shape": [
+            34,
+            9
+          ],
+          "target_columns": 6
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            172,
+            9
+          ],
+          "evaluation_shape": [
+            42,
+            9
+          ],
+          "target_columns": 6
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.04877610000039567
+    },
+    {
+      "dataset": "haberman-survival",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            196,
+            3
+          ],
+          "evaluation_shape": [
+            49,
+            3
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            245,
+            3
+          ],
+          "evaluation_shape": [
+            61,
+            3
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.040908300000410236
+    },
+    {
+      "dataset": "heart-cleveland",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            195,
+            13
+          ],
+          "evaluation_shape": [
+            48,
+            13
+          ],
+          "target_columns": 5
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            243,
+            13
+          ],
+          "evaluation_shape": [
+            60,
+            13
+          ],
+          "target_columns": 5
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.039389099999425525
+    },
+    {
+      "dataset": "heart-hungarian",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            189,
+            12
+          ],
+          "evaluation_shape": [
+            47,
+            12
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            236,
+            12
+          ],
+          "evaluation_shape": [
+            58,
+            12
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.04641479999918374
+    },
+    {
+      "dataset": "heart-va",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            128,
+            12
+          ],
+          "evaluation_shape": [
+            32,
+            12
+          ],
+          "target_columns": 5
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            160,
+            12
+          ],
+          "evaluation_shape": [
+            40,
+            12
+          ],
+          "target_columns": 5
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.04494979999981297
+    },
+    {
+      "dataset": "hepatitis",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            100,
+            19
+          ],
+          "evaluation_shape": [
+            24,
+            19
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            124,
+            19
+          ],
+          "evaluation_shape": [
+            31,
+            19
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.033566500000233646
+    },
+    {
+      "dataset": "hill-valley",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            388,
+            100
+          ],
+          "evaluation_shape": [
+            97,
+            100
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            485,
+            100
+          ],
+          "evaluation_shape": [
+            121,
+            100
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.06440899999961403
+    },
+    {
+      "dataset": "horse-colic",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            192,
+            25
+          ],
+          "evaluation_shape": [
+            48,
+            25
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            240,
+            25
+          ],
+          "evaluation_shape": [
+            60,
+            25
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.050893700000415265
+    },
+    {
+      "dataset": "ilpd-indian-liver",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            374,
+            9
+          ],
+          "evaluation_shape": [
+            93,
+            9
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            467,
+            9
+          ],
+          "evaluation_shape": [
+            116,
+            9
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.057146799999827635
+    },
+    {
+      "dataset": "image-segmentation",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            135,
+            18
+          ],
+          "evaluation_shape": [
+            33,
+            18
+          ],
+          "target_columns": 7
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            168,
+            18
+          ],
+          "evaluation_shape": [
+            42,
+            18
+          ],
+          "target_columns": 7
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.056190199999946344
+    },
+    {
+      "dataset": "ionosphere",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            225,
+            33
+          ],
+          "evaluation_shape": [
+            56,
+            33
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            281,
+            33
+          ],
+          "evaluation_shape": [
+            70,
+            33
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.045438000000103784
+    },
+    {
+      "dataset": "led-display",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            640,
+            7
+          ],
+          "evaluation_shape": [
+            160,
+            7
+          ],
+          "target_columns": 10
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            800,
+            7
+          ],
+          "evaluation_shape": [
+            200,
+            7
+          ],
+          "target_columns": 10
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.053640500000256
+    },
+    {
+      "dataset": "low-res-spect",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            340,
+            100
+          ],
+          "evaluation_shape": [
+            85,
+            100
+          ],
+          "target_columns": 9
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            425,
+            100
+          ],
+          "evaluation_shape": [
+            106,
+            100
+          ],
+          "target_columns": 9
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.0694219000006342
+    },
+    {
+      "dataset": "magic",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            12173,
+            10
+          ],
+          "evaluation_shape": [
+            3043,
+            10
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            15216,
+            10
+          ],
+          "evaluation_shape": [
+            3804,
+            10
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.18109719999938534
+    },
+    {
+      "dataset": "mammographic",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            616,
+            5
+          ],
+          "evaluation_shape": [
+            153,
+            5
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            769,
+            5
+          ],
+          "evaluation_shape": [
+            192,
+            5
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.0435631000000285
+    },
+    {
+      "dataset": "molec-biol-promoter",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            68,
+            57
+          ],
+          "evaluation_shape": [
+            17,
+            57
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            85,
+            57
+          ],
+          "evaluation_shape": [
+            21,
+            57
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.045800900000358524
+    },
+    {
+      "dataset": "molec-biol-splice",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            2042,
+            60
+          ],
+          "evaluation_shape": [
+            510,
+            60
+          ],
+          "target_columns": 3
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            2552,
+            60
+          ],
+          "evaluation_shape": [
+            638,
+            60
+          ],
+          "target_columns": 3
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.18493089999992662
+    },
+    {
+      "dataset": "monks-1",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            80,
+            6
+          ],
+          "evaluation_shape": [
+            20,
+            6
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            100,
+            6
+          ],
+          "evaluation_shape": [
+            24,
+            6
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.04480390000026091
+    },
+    {
+      "dataset": "monks-2",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            109,
+            6
+          ],
+          "evaluation_shape": [
+            27,
+            6
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            136,
+            6
+          ],
+          "evaluation_shape": [
+            33,
+            6
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.04683810000005906
+    },
+    {
+      "dataset": "monks-3",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            79,
+            6
+          ],
+          "evaluation_shape": [
+            19,
+            6
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            98,
+            6
+          ],
+          "evaluation_shape": [
+            24,
+            6
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.04771410000012111
+    },
+    {
+      "dataset": "mushroom",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            5200,
+            21
+          ],
+          "evaluation_shape": [
+            1300,
+            21
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            6500,
+            21
+          ],
+          "evaluation_shape": [
+            1624,
+            21
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.13835780000044906
+    },
+    {
+      "dataset": "musk-1",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            305,
+            166
+          ],
+          "evaluation_shape": [
+            76,
+            166
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            381,
+            166
+          ],
+          "evaluation_shape": [
+            95,
+            166
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.10151070000028994
+    },
+    {
+      "dataset": "musk-2",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            4224,
+            166
+          ],
+          "evaluation_shape": [
+            1055,
+            166
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            5279,
+            166
+          ],
+          "evaluation_shape": [
+            1319,
+            166
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.6984087999999247
+    },
+    {
+      "dataset": "nursery",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            8295,
+            8
+          ],
+          "evaluation_shape": [
+            2073,
+            8
+          ],
+          "target_columns": 5
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            10368,
+            8
+          ],
+          "evaluation_shape": [
+            2592,
+            8
+          ],
+          "target_columns": 5
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.12676139999985025
+    },
+    {
+      "dataset": "oocytes_merluccius_nucleus_4d",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            655,
+            41
+          ],
+          "evaluation_shape": [
+            163,
+            41
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            818,
+            41
+          ],
+          "evaluation_shape": [
+            204,
+            41
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.06465420000040467
+    },
+    {
+      "dataset": "oocytes_trisopterus_nucleus_2f",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            584,
+            25
+          ],
+          "evaluation_shape": [
+            146,
+            25
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            730,
+            25
+          ],
+          "evaluation_shape": [
+            182,
+            25
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.06110469999930501
+    },
+    {
+      "dataset": "optical",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            2448,
+            62
+          ],
+          "evaluation_shape": [
+            611,
+            62
+          ],
+          "target_columns": 10
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            3059,
+            62
+          ],
+          "evaluation_shape": [
+            764,
+            62
+          ],
+          "target_columns": 10
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.1831634000000122
+    },
+    {
+      "dataset": "ozone",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            1624,
+            72
+          ],
+          "evaluation_shape": [
+            405,
+            72
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            2029,
+            72
+          ],
+          "evaluation_shape": [
+            507,
+            72
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.1514149999993606
+    },
+    {
+      "dataset": "page-blocks",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            3504,
+            10
+          ],
+          "evaluation_shape": [
+            875,
+            10
+          ],
+          "target_columns": 5
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            4379,
+            10
+          ],
+          "evaluation_shape": [
+            1094,
+            10
+          ],
+          "target_columns": 5
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.09888859999955457
+    },
+    {
+      "dataset": "parkinsons",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            125,
+            22
+          ],
+          "evaluation_shape": [
+            31,
+            22
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            156,
+            22
+          ],
+          "evaluation_shape": [
+            39,
+            22
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.03477019999991171
+    },
+    {
+      "dataset": "pendigits",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            4797,
+            16
+          ],
+          "evaluation_shape": [
+            1199,
+            16
+          ],
+          "target_columns": 10
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            5996,
+            16
+          ],
+          "evaluation_shape": [
+            1498,
+            16
+          ],
+          "target_columns": 10
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.13347760000033304
+    },
+    {
+      "dataset": "pima",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            492,
+            8
+          ],
+          "evaluation_shape": [
+            123,
+            8
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            615,
+            8
+          ],
+          "evaluation_shape": [
+            153,
+            8
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.04537570000047708
+    },
+    {
+      "dataset": "pittsburg-bridges-T-OR-D",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            66,
+            7
+          ],
+          "evaluation_shape": [
+            16,
+            7
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            82,
+            7
+          ],
+          "evaluation_shape": [
+            20,
+            7
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.04401380000035715
+    },
+    {
+      "dataset": "planning",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            117,
+            12
+          ],
+          "evaluation_shape": [
+            29,
+            12
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            146,
+            12
+          ],
+          "evaluation_shape": [
+            36,
+            12
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.049895699999979115
+    },
+    {
+      "dataset": "primary-tumor",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            212,
+            17
+          ],
+          "evaluation_shape": [
+            52,
+            17
+          ],
+          "target_columns": 15
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            264,
+            17
+          ],
+          "evaluation_shape": [
+            66,
+            17
+          ],
+          "target_columns": 15
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.052121900000202004
+    },
+    {
+      "dataset": "ringnorm",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            4736,
+            20
+          ],
+          "evaluation_shape": [
+            1184,
+            20
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            5920,
+            20
+          ],
+          "evaluation_shape": [
+            1480,
+            20
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.14452410000012605
+    },
+    {
+      "dataset": "seeds",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            135,
+            7
+          ],
+          "evaluation_shape": [
+            33,
+            7
+          ],
+          "target_columns": 3
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            168,
+            7
+          ],
+          "evaluation_shape": [
+            42,
+            7
+          ],
+          "target_columns": 3
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.04742560000067897
+    },
+    {
+      "dataset": "semeion",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            1020,
+            256
+          ],
+          "evaluation_shape": [
+            255,
+            256
+          ],
+          "target_columns": 10
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            1275,
+            256
+          ],
+          "evaluation_shape": [
+            318,
+            256
+          ],
+          "target_columns": 10
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.273104400000193
+    },
+    {
+      "dataset": "spambase",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            2945,
+            57
+          ],
+          "evaluation_shape": [
+            736,
+            57
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            3681,
+            57
+          ],
+          "evaluation_shape": [
+            920,
+            57
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.17464600000039354
+    },
+    {
+      "dataset": "spect",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            52,
+            22
+          ],
+          "evaluation_shape": [
+            12,
+            22
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            64,
+            22
+          ],
+          "evaluation_shape": [
+            15,
+            22
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.051476499999807857
+    },
+    {
+      "dataset": "spectf",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            52,
+            44
+          ],
+          "evaluation_shape": [
+            12,
+            44
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            64,
+            44
+          ],
+          "evaluation_shape": [
+            16,
+            44
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.057086400000116555
+    },
+    {
+      "dataset": "statlog-australian-credit",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            442,
+            14
+          ],
+          "evaluation_shape": [
+            110,
+            14
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            552,
+            14
+          ],
+          "evaluation_shape": [
+            138,
+            14
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.05115120000027673
+    },
+    {
+      "dataset": "statlog-german-credit",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            640,
+            24
+          ],
+          "evaluation_shape": [
+            160,
+            24
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            800,
+            24
+          ],
+          "evaluation_shape": [
+            200,
+            24
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.07741210000040155
+    },
+    {
+      "dataset": "statlog-heart",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            173,
+            13
+          ],
+          "evaluation_shape": [
+            43,
+            13
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            216,
+            13
+          ],
+          "evaluation_shape": [
+            54,
+            13
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.051430700000310026
+    },
+    {
+      "dataset": "statlog-image",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            1479,
+            18
+          ],
+          "evaluation_shape": [
+            369,
+            18
+          ],
+          "target_columns": 7
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            1848,
+            18
+          ],
+          "evaluation_shape": [
+            462,
+            18
+          ],
+          "target_columns": 7
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.07646649999969668
+    },
+    {
+      "dataset": "statlog-landsat",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            2839,
+            36
+          ],
+          "evaluation_shape": [
+            709,
+            36
+          ],
+          "target_columns": 6
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            3548,
+            36
+          ],
+          "evaluation_shape": [
+            887,
+            36
+          ],
+          "target_columns": 6
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.16323339999962627
+    },
+    {
+      "dataset": "statlog-vehicle",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            542,
+            18
+          ],
+          "evaluation_shape": [
+            135,
+            18
+          ],
+          "target_columns": 4
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            677,
+            18
+          ],
+          "evaluation_shape": [
+            169,
+            18
+          ],
+          "target_columns": 4
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.06418159999975614
+    },
+    {
+      "dataset": "steel-plates",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            1243,
+            27
+          ],
+          "evaluation_shape": [
+            310,
+            27
+          ],
+          "target_columns": 7
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            1553,
+            27
+          ],
+          "evaluation_shape": [
+            388,
+            27
+          ],
+          "target_columns": 7
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.0739938999995502
+    },
+    {
+      "dataset": "synthetic-control",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            384,
+            60
+          ],
+          "evaluation_shape": [
+            96,
+            60
+          ],
+          "target_columns": 6
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            480,
+            60
+          ],
+          "evaluation_shape": [
+            120,
+            60
+          ],
+          "target_columns": 6
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.08687540000028093
+    },
+    {
+      "dataset": "teaching",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            97,
+            5
+          ],
+          "evaluation_shape": [
+            24,
+            5
+          ],
+          "target_columns": 3
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            121,
+            5
+          ],
+          "evaluation_shape": [
+            30,
+            5
+          ],
+          "target_columns": 3
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.05502870000054827
+    },
+    {
+      "dataset": "thyroid",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            2415,
+            21
+          ],
+          "evaluation_shape": [
+            603,
+            21
+          ],
+          "target_columns": 3
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            3018,
+            21
+          ],
+          "evaluation_shape": [
+            754,
+            21
+          ],
+          "target_columns": 3
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.10133549999954994
+    },
+    {
+      "dataset": "tic-tac-toe",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            614,
+            9
+          ],
+          "evaluation_shape": [
+            153,
+            9
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            767,
+            9
+          ],
+          "evaluation_shape": [
+            191,
+            9
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.054235399999924994
+    },
+    {
+      "dataset": "twonorm",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            4736,
+            20
+          ],
+          "evaluation_shape": [
+            1184,
+            20
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            5920,
+            20
+          ],
+          "evaluation_shape": [
+            1480,
+            20
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.14040050000039628
+    },
+    {
+      "dataset": "vertebral-column-2clases",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            199,
+            6
+          ],
+          "evaluation_shape": [
+            49,
+            6
+          ],
+          "target_columns": 1
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            248,
+            6
+          ],
+          "evaluation_shape": [
+            62,
+            6
+          ],
+          "target_columns": 1
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.04610069999944244
+    },
+    {
+      "dataset": "wall-following",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            3492,
+            24
+          ],
+          "evaluation_shape": [
+            873,
+            24
+          ],
+          "target_columns": 4
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            4365,
+            24
+          ],
+          "evaluation_shape": [
+            1091,
+            24
+          ],
+          "target_columns": 4
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.13399760000083916
+    },
+    {
+      "dataset": "waveform",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            3200,
+            21
+          ],
+          "evaluation_shape": [
+            800,
+            21
+          ],
+          "target_columns": 3
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            4000,
+            21
+          ],
+          "evaluation_shape": [
+            1000,
+            21
+          ],
+          "target_columns": 3
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.10056549999990239
+    },
+    {
+      "dataset": "waveform-noise",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            3200,
+            40
+          ],
+          "evaluation_shape": [
+            800,
+            40
+          ],
+          "target_columns": 3
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            4000,
+            40
+          ],
+          "evaluation_shape": [
+            1000,
+            40
+          ],
+          "target_columns": 3
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.18009840000013355
+    },
+    {
+      "dataset": "wine",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            115,
+            13
+          ],
+          "evaluation_shape": [
+            28,
+            13
+          ],
+          "target_columns": 3
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            143,
+            13
+          ],
+          "evaluation_shape": [
+            35,
+            13
+          ],
+          "target_columns": 3
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.053557500000351865
+    },
+    {
+      "dataset": "wine-quality-red",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            1024,
+            11
+          ],
+          "evaluation_shape": [
+            256,
+            11
+          ],
+          "target_columns": 6
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            1280,
+            11
+          ],
+          "evaluation_shape": [
+            319,
+            11
+          ],
+          "target_columns": 6
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.07057069999973464
+    },
+    {
+      "dataset": "wine-quality-white",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            3136,
+            11
+          ],
+          "evaluation_shape": [
+            783,
+            11
+          ],
+          "target_columns": 7
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            3919,
+            11
+          ],
+          "evaluation_shape": [
+            979,
+            11
+          ],
+          "target_columns": 7
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.10023689999979979
+    },
+    {
+      "dataset": "yeast",
+      "checks": [
+        {
+          "use_validation": true,
+          "train_shape": [
+            951,
+            8
+          ],
+          "evaluation_shape": [
+            237,
+            8
+          ],
+          "target_columns": 10
+        },
+        {
+          "use_validation": false,
+          "train_shape": [
+            1188,
+            8
+          ],
+          "evaluation_shape": [
+            296,
+            8
+          ],
+          "target_columns": 10
+        }
+      ],
+      "status": "passed",
+      "seconds": 0.07174170000052982
+    }
+  ],
+  "scope": "Actual scaffold.load_dataset; NumPy float64; split_seed 1995; validation and held-out paths; finite values, dimensions, normalized train columns and label encoding. Does not certify every model/backend/configuration or source preprocessing leakage."
+}

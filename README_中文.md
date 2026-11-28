@@ -2,7 +2,7 @@
 
 本项目为作者仓库 **pilancilab/scnn_experiments** 的个人 Fork。上游工作是 Aaron Mishkin、Arda Sahiner、Mert Pilanci 的 *Fast Convex Optimization for Two-Layer ReLU Networks: Equivalent Model Classes and Cone Decompositions*。
 
-2026-11-26 已完成：Python 环境、带校验的数据下载、官方小测试 10 组、独立留出评估 2 组、图 1 的 CPU 子集 5 组、CSV/JSON/图表和中文讲解。**这属于可运行的小规模复现；论文全部实验尚未完成。**
+第一阶段快照（2026-11-26）：Python 环境、带校验的数据下载、官方小测试 10 组、独立留出评估 2 组、图 1 的 CPU 子集 5 组、CSV/JSON/图表和中文讲解。**这属于可运行的小规模复现；论文全部实验尚未完成。**
 
 - [实验结果与解释](reproduction/实验结果.md)
 - [五篇资料与实验原理详细讲解](reproduction/研究资料与实验讲解.md)
@@ -11,7 +11,25 @@
 - [数据来源与 SHA256](reproduction/data_manifest.json)、[执行记录](reproduction/工作记录.md)
 - [上游英文说明](README.md)
 
-## 本次结果意味着什么
+## 阶段报告与统一入口
+
+双击根目录 [课题成果入口.html](课题成果入口.html) 查看当前结果和已生成的导师报告。[阶段报告索引](reproduction/reports/阶段报告索引.md) 包含 Word、PDF 和 Markdown 文件。报告按实际完成阶段生成。
+
+第二阶段已于 **2026-11-28** 完成作者图 1 的全部 **50/50 组 CPU 配置**，success 为 50/50；全部 50 个保存模型重新加载并核对预测、目标和损失通过。82 个 UCI 数据集实际加载检查通过，另补充两种线性基线。第二阶段报告为 6 页，已从 Word 导出 PDF 并逐页核查。
+
+| 图 1 方法 | 配置数 | 测试准确率 均值 ± 样本标准差 |
+|---|---:|---:|
+| SGD 两层网络 | 10 | 92.04% ± 1.04% |
+| 随机模式 500 | 10 | 92.08% ± 0.49% |
+| 随机模式 1000 | 10 | 91.60% ± 0.42% |
+| 随机模式 10000 | 10 | 91.44% ± 0.28% |
+| SGD 发现活动集 | 10 | 90.92% ± 0.19% |
+
+同一 data_seed 下的算法重复，不能解释成独立数据集上的泛化优势；活动集共享发现阶段种子。第一阶段与第二阶段有重叠，不能相加称为 67 个独立实验。当前交付不是论文全部图表、全量 UCI 基准或五篇本地论文全部算法的复现。
+
+[完整配置统计](reproduction/artifacts/figure1_full_summary.json)、[保存模型重算证据](reproduction/artifacts/stage2_model_validation.json)、[图 1 结果](reproduction/图1完整CPU复现结果.md)、[作者全量配置盘点](reproduction/作者实验全量盘点.md)、[研究路线](reproduction/研究路线与阶段交付.md)。后面的第一阶段表保留历史快照。
+
+## 第一阶段结果意味着什么
 
 | 实验 | 配置 | 训练准确率 | 独立测试准确率 |
 |---|---|---:|---:|
@@ -37,8 +55,14 @@ Set-Location 'D:\DeepSeek-studio\课题\scnn_experiments'
 powershell -NoProfile -ExecutionPolicy Bypass -File .\reproduction\run_cpu.ps1
 # 确实要重新计算全部 17 组时：
 powershell -NoProfile -ExecutionPolicy Bypass -File .\reproduction\run_cpu.ps1 -ForceRerun
-# 在浏览器查看报告：
-Invoke-Item .\reproduction\artifacts\实验结果.html
+# 校验当前所有本机成果与数据：
+powershell -NoProfile -ExecutionPolicy Bypass -File .\reproduction\run_pipeline.ps1 -Action Validate
+# 执行或续跑完整图 1 的 50 组配置：
+powershell -NoProfile -ExecutionPolicy Bypass -File .\reproduction\run_pipeline.ps1 -Action RunStage2
+# 在全部 50 组本机结果核验后，刷新第二阶段 Word/PDF（保留阶段一快照，本机需 Word）：
+powershell -NoProfile -ExecutionPolicy Bypass -File .\reproduction\run_pipeline.ps1 -Action Validate -RefreshReports
+# 在浏览器查看统一成果入口：
+Invoke-Item .\课题成果入口.html
 ~~~
 
 使用完整虚拟环境解释器路径即可运行，不必先激活环境。编辑器如需选择 Python，选项目里的 .venv311\Scripts\python.exe。
@@ -70,17 +94,19 @@ prepare_data.py 从锁定 Git 提交下载四个小文件并验证 SHA256；已�
 2. 活动集：load_dataset 返回两个值，修正调用处错误地解包三个值。
 3. 平方损失：当前依赖的 squared_error 返回 SSE，而 Torch 封装只除以 n。加入 1/2 系数，使单输出实验使用 SSE/(2n)，与凸模型及本文讲解的目标一致；已比较实际目标值和自动微分梯度。这个修复会改变旧版本行为，不能拿修复前的失败结果作正式比较。
 
-修复没有替换论文算法。原始 figure_1 配置仍保留，新增 figure_1_cpu 明确选择 CPU、3 个 SGD 种子、500 个随机采样模式；上游图 1 的更多种子/模式组合没有全部运行。只检查了 CPU；没有验证 CUDA 路径。
+运行入口另外修正了缓存文件格式检查：Torch 模型保存为 model.pt，凸模型为 model.pkl，避免已完成 SGD 被误判为缺失。此项不改变数值算法。
+
+修复没有替换论文算法。原始 figure_1 配置仍保留；第一阶段 figure_1_cpu 是 5 组子集，第二阶段 figure_1_cpu_full 保留作者全部 50 组组合和迭代预算，仅递归替换 CUDA 为 CPU。两阶段共用上述修复，完整配置与结果核验见单独的第二阶段统计。只检查了 CPU；没有验证 CUDA 路径。
 
 ## 文件组织和复现边界
 
-- scripts/exp_configs/：上游实验配置，加本次 figure_1_cpu、test_final_cpu。
+- scripts/exp_configs/：上游实验配置，加本次 figure_1_cpu、figure_1_cpu_full、test_final_cpu。
 - src/scaffold/：模型、数据、求解器接入，包含上述修复。
 - reproduction/：运行脚本、数据清单、环境快照、中文说明。
 - reproduction/artifacts/：适合 GitHub 查看与下载的图表、CSV、JSON、HTML。
 - data/、results/、.venv311/、logs/：本地生成，Git 忽略。原始模型与 metrics.pkl 仅保存在本机，换电脑需运行脚本生成。
 
-活动集的记录时间仅覆盖最后的凸优化阶段，未计前置 SGD 模式发现，也不等同进程墙钟时间。success=True 表示代码停止准则满足；有限随机模式不能自动证明全模式空间的最优性。图表已标明这些口径。
+活动集原始 metrics 中的 time 仅覆盖最后的凸优化阶段，未计前置 SGD 模式发现。第二阶段另测的完整 runner 时间包含模式准备、求解与保存；进程墙钟还包含 Python 启动和导入。部分批次同时运行，因此这些时间不能直接用于宣称严格加速比。success=True 表示代码停止准则满足；有限随机模式不能自动证明全模式空间的最优性。图表已标明这些口径。
 
 ## 来源
 

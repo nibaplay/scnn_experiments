@@ -1,0 +1,27 @@
+{
+  "report_sets": [
+    {
+      "report": "阶段一_环境文献与小规模复现_20261127",
+      "pages": 5,
+      "core_text_consistent": true,
+      "sha256": {
+        ".docx": "eb71161e190de83989e12971d64854526eb43f7dad12ad9d33f6ff6f64e8bbf3",
+        ".pdf": "681a54d0a946f6eb5e69a51ce80508f5a841e76f0baaf469d846344b17cfc8c2",
+        ".md": "2e52d7c6ed8bc63e12f6d957e46acd68691450b8970347003ec48d27549ce292"
+      }
+    },
+    {
+      "report": "阶段二_图1完整配置与数据验证_20261128",
+      "pages": 6,
+      "core_text_consistent": true,
+      "sha256": {
+        ".docx": "8851a0dd3752b5949b3a6d44efdece6444c729a537732b19f0468f76507a457e",
+        ".pdf": "a33a65a144fedfe08392eda5e1942a6cacb7f8bd532cc6e2142ccc72069782ee",
+        ".md": "d1e695d627e6e589276638b808ebe860bc4b2135a91e247206aec073f0243333"
+      }
+    }
+  ],
+  "dashboard_browser_check": "Refreshed final page; 50/50 and both report cards visible; stage-two PDF link returned HTTP 200. In-app PDF preview was blank, so PDF visual QA uses the existing Word export plus Poppler page renders.",
+  "visual_qa": "Stage-two six-page Poppler renders inspected in the same task; no clipping or unreadable text. Historical stage-one five-page QA retained.",
+  "limitation": "Core text checks are not a full semantic comparison of the three formats."
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-27",
+  "monitor": "windows_process_tree_v2",
+  "observed_venv_launcher_pid": 28412,
+  "observed_real_worker_pid": 27280,
+  "observed_sum_of_process_peaks_bytes": 580075520,
+  "verification": "Toolhelp process tree includes the real Python worker rather than only ~4 MiB venv launcher. This is a one-time monitoring check, not the peak of all experiment runs.",
+  "remaining_system_memory_at_check_kib": 4299052
+}

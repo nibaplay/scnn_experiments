@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-11-28T21:07:06+08:00",
+  "sources": [
+    {
+      "name": "original_link",
+      "api_url": "https://api.github.com/repos/mertpilanci/scalable-convex-neural-networks",
+      "http_status": 404,
+      "error": "Not Found"
+    },
+    {
+      "name": "author_experiments",
+      "api_url": "https://api.github.com/repos/pilancilab/scnn_experiments",
+      "http_status": 200,
+      "full_name": "pilancilab/scnn_experiments",
+      "html_url": "https://github.com/pilancilab/scnn_experiments",
+      "fork": false,
+      "default_branch": "main"
+    },
+    {
+      "name": "author_library",
+      "api_url": "https://api.github.com/repos/pilancilab/scnn",
+      "http_status": 200,
+      "full_name": "pilancilab/scnn",
+      "html_url": "https://github.com/pilancilab/scnn",
+      "fork": false,
+      "default_branch": "main"
+    },
+    {
+      "name": "personal_fork",
+      "api_url": "https://api.github.com/repos/nibaplay/scnn_experiments",
+      "http_status": 200,
+      "full_name": "nibaplay/scnn_experiments",
+      "html_url": "https://github.com/nibaplay/scnn_experiments",
+      "fork": true,
+      "default_branch": "main",
+      "parent": "pilancilab/scnn_experiments"
+    }
+  ],
+  "interpretation": "An unauthenticated GitHub API 404 does not distinguish deletion, renaming, or a private repository. Finding the related author repositories does not prove migration of the original URL."
+}

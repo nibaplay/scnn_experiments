@@ -1,0 +1,1822 @@
+{
+  "date": "2026-11-28",
+  "count_definition": "Expanded configuration combinations; regularization paths can contain additional optimization solves. This is not a run count.",
+  "author_group_count": 26,
+  "author_expanded_configs": 105149,
+  "installed_cvxpy_solvers": [
+    "CLARABEL",
+    "OSQP",
+    "SCIPY",
+    "SCS"
+  ],
+  "missing_author_datasets": [
+    "cifar_10",
+    "mnist"
+  ],
+  "author_explicit_solvers": [
+    "MOSEK"
+  ],
+  "solver_scope_note": "The expanded author experiments explicitly use MOSEK. ECOS and Gurobi also occur in defaults.py, but that template expands to no named experiment.",
+  "experiments": [
+    {
+      "experiment": "uci-l2",
+      "source": "scripts/exp_configs/defaults.py",
+      "author_configuration": true,
+      "expanded_count": 76,
+      "datasets": [
+        "blood",
+        "breast-cancer",
+        "chess-krvkp",
+        "congressional-voting",
+        "conn-bench-sonar-mines-rocks",
+        "credit-approval",
+        "cylinder-bands",
+        "echocardiogram",
+        "fertility",
+        "haberman-survival",
+        "heart-hungarian",
+        "hepatitis",
+        "hill-valley",
+        "horse-colic",
+        "ilpd-indian-liver",
+        "ionosphere",
+        "mammographic",
+        "molec-biol-promoter",
+        "monks-1",
+        "monks-2",
+        "monks-3",
+        "musk-1",
+        "musk-2",
+        "ozone",
+        "parkinsons",
+        "pima",
+        "pittsburg-bridges-T-OR-D",
+        "planning",
+        "ringnorm",
+        "spambase",
+        "spect",
+        "spectf",
+        "statlog-australian-credit",
+        "statlog-german-credit",
+        "statlog-heart",
+        "tic-tac-toe",
+        "twonorm",
+        "vertebral-column-2clases"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "convex_mlp"
+      ],
+      "methods": [
+        "lsmr",
+        "lsqr"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "uci-gl1",
+      "source": "scripts/exp_configs/defaults.py",
+      "author_configuration": true,
+      "expanded_count": 38,
+      "datasets": [
+        "blood",
+        "breast-cancer",
+        "chess-krvkp",
+        "congressional-voting",
+        "conn-bench-sonar-mines-rocks",
+        "credit-approval",
+        "cylinder-bands",
+        "echocardiogram",
+        "fertility",
+        "haberman-survival",
+        "heart-hungarian",
+        "hepatitis",
+        "hill-valley",
+        "horse-colic",
+        "ilpd-indian-liver",
+        "ionosphere",
+        "mammographic",
+        "molec-biol-promoter",
+        "monks-1",
+        "monks-2",
+        "monks-3",
+        "musk-1",
+        "musk-2",
+        "ozone",
+        "parkinsons",
+        "pima",
+        "pittsburg-bridges-T-OR-D",
+        "planning",
+        "ringnorm",
+        "spambase",
+        "spect",
+        "spectf",
+        "statlog-australian-credit",
+        "statlog-german-credit",
+        "statlog-heart",
+        "tic-tac-toe",
+        "twonorm",
+        "vertebral-column-2clases"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cpu"
+      ],
+      "model_types": [
+        "convex_mlp"
+      ],
+      "methods": [
+        "fista"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "figure_1",
+      "source": "scripts/exp_configs/figure_1.py",
+      "author_configuration": true,
+      "expanded_count": 50,
+      "datasets": [
+        "synthetic_classification"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "al_mlp",
+        "torch_mlp"
+      ],
+      "methods": [
+        "augmented_lagrangian",
+        "torch_sgd"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "figure_12",
+      "source": "scripts/exp_configs/figure_12.py",
+      "author_configuration": true,
+      "expanded_count": 2190,
+      "datasets": [
+        "abalone",
+        "adult",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "breast-cancer-wisc-diag",
+        "car",
+        "cardiotocography-3clases",
+        "chess-krvkp",
+        "congressional-voting",
+        "conn-bench-sonar-mines-rocks",
+        "contrac",
+        "credit-approval",
+        "cylinder-bands",
+        "dermatology",
+        "ecoli",
+        "energy-y1",
+        "flags",
+        "glass",
+        "heart-cleveland",
+        "heart-hungarian",
+        "heart-va",
+        "hepatitis",
+        "hill-valley",
+        "horse-colic",
+        "ilpd-indian-liver",
+        "image-segmentation",
+        "ionosphere",
+        "led-display",
+        "low-res-spect",
+        "magic",
+        "mammographic",
+        "molec-biol-splice",
+        "monks-2",
+        "monks-3",
+        "mushroom",
+        "musk-1",
+        "musk-2",
+        "nursery",
+        "oocytes_merluccius_nucleus_4d",
+        "oocytes_trisopterus_nucleus_2f",
+        "optical",
+        "ozone",
+        "page-blocks",
+        "parkinsons",
+        "pendigits",
+        "pima",
+        "planning",
+        "primary-tumor",
+        "ringnorm",
+        "seeds",
+        "semeion",
+        "spambase",
+        "statlog-australian-credit",
+        "statlog-german-credit",
+        "statlog-heart",
+        "statlog-image",
+        "statlog-landsat",
+        "statlog-vehicle",
+        "steel-plates",
+        "synthetic-control",
+        "teaching",
+        "thyroid",
+        "tic-tac-toe",
+        "twonorm",
+        "vertebral-column-2clases",
+        "wall-following",
+        "waveform",
+        "waveform-noise",
+        "wine",
+        "wine-quality-red",
+        "wine-quality-white",
+        "yeast"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "convex_mlp"
+      ],
+      "methods": [
+        "fista"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "figure_15",
+      "source": "scripts/exp_configs/figure_15.py",
+      "author_configuration": true,
+      "expanded_count": 4380,
+      "datasets": [
+        "abalone",
+        "adult",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "breast-cancer-wisc-diag",
+        "car",
+        "cardiotocography-3clases",
+        "chess-krvkp",
+        "congressional-voting",
+        "conn-bench-sonar-mines-rocks",
+        "contrac",
+        "credit-approval",
+        "cylinder-bands",
+        "dermatology",
+        "ecoli",
+        "energy-y1",
+        "flags",
+        "glass",
+        "heart-cleveland",
+        "heart-hungarian",
+        "heart-va",
+        "hepatitis",
+        "hill-valley",
+        "horse-colic",
+        "ilpd-indian-liver",
+        "image-segmentation",
+        "ionosphere",
+        "led-display",
+        "low-res-spect",
+        "magic",
+        "mammographic",
+        "molec-biol-splice",
+        "monks-2",
+        "monks-3",
+        "mushroom",
+        "musk-1",
+        "musk-2",
+        "nursery",
+        "oocytes_merluccius_nucleus_4d",
+        "oocytes_trisopterus_nucleus_2f",
+        "optical",
+        "ozone",
+        "page-blocks",
+        "parkinsons",
+        "pendigits",
+        "pima",
+        "planning",
+        "primary-tumor",
+        "ringnorm",
+        "seeds",
+        "semeion",
+        "spambase",
+        "statlog-australian-credit",
+        "statlog-german-credit",
+        "statlog-heart",
+        "statlog-image",
+        "statlog-landsat",
+        "statlog-vehicle",
+        "steel-plates",
+        "synthetic-control",
+        "teaching",
+        "thyroid",
+        "tic-tac-toe",
+        "twonorm",
+        "vertebral-column-2clases",
+        "wall-following",
+        "waveform",
+        "waveform-noise",
+        "wine",
+        "wine-quality-red",
+        "wine-quality-white",
+        "yeast"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "al_mlp"
+      ],
+      "methods": [
+        "augmented_lagrangian"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "figure_1_cpu",
+      "source": "scripts/exp_configs/figure_1_cpu.py",
+      "author_configuration": false,
+      "expanded_count": 5,
+      "datasets": [
+        "synthetic_classification"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cpu"
+      ],
+      "model_types": [
+        "al_mlp",
+        "torch_mlp"
+      ],
+      "methods": [
+        "augmented_lagrangian",
+        "torch_sgd"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [],
+      "local_completed_records": 5
+    },
+    {
+      "experiment": "figure_1_cpu_full",
+      "source": "scripts/exp_configs/figure_1_cpu_full.py",
+      "author_configuration": false,
+      "expanded_count": 50,
+      "datasets": [
+        "synthetic_classification"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cpu"
+      ],
+      "model_types": [
+        "al_mlp",
+        "torch_mlp"
+      ],
+      "methods": [
+        "augmented_lagrangian",
+        "torch_sgd"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [],
+      "local_completed_records": 50
+    },
+    {
+      "experiment": "figure_4_relu",
+      "source": "scripts/exp_configs/figure_4.py",
+      "author_configuration": true,
+      "expanded_count": 438,
+      "datasets": [
+        "abalone",
+        "adult",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "breast-cancer-wisc-diag",
+        "car",
+        "cardiotocography-3clases",
+        "chess-krvkp",
+        "congressional-voting",
+        "conn-bench-sonar-mines-rocks",
+        "contrac",
+        "credit-approval",
+        "cylinder-bands",
+        "dermatology",
+        "ecoli",
+        "energy-y1",
+        "flags",
+        "glass",
+        "heart-cleveland",
+        "heart-hungarian",
+        "heart-va",
+        "hepatitis",
+        "hill-valley",
+        "horse-colic",
+        "ilpd-indian-liver",
+        "image-segmentation",
+        "ionosphere",
+        "led-display",
+        "low-res-spect",
+        "magic",
+        "mammographic",
+        "molec-biol-splice",
+        "monks-2",
+        "monks-3",
+        "mushroom",
+        "musk-1",
+        "musk-2",
+        "nursery",
+        "oocytes_merluccius_nucleus_4d",
+        "oocytes_trisopterus_nucleus_2f",
+        "optical",
+        "ozone",
+        "page-blocks",
+        "parkinsons",
+        "pendigits",
+        "pima",
+        "planning",
+        "primary-tumor",
+        "ringnorm",
+        "seeds",
+        "semeion",
+        "spambase",
+        "statlog-australian-credit",
+        "statlog-german-credit",
+        "statlog-heart",
+        "statlog-image",
+        "statlog-landsat",
+        "statlog-vehicle",
+        "steel-plates",
+        "synthetic-control",
+        "teaching",
+        "thyroid",
+        "tic-tac-toe",
+        "twonorm",
+        "vertebral-column-2clases",
+        "wall-following",
+        "waveform",
+        "waveform-noise",
+        "wine",
+        "wine-quality-red",
+        "wine-quality-white",
+        "yeast"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "al_mlp"
+      ],
+      "methods": [
+        "augmented_lagrangian"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "figure_4_nc_relu",
+      "source": "scripts/exp_configs/figure_4.py",
+      "author_configuration": true,
+      "expanded_count": 18396,
+      "datasets": [
+        "abalone",
+        "adult",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "breast-cancer-wisc-diag",
+        "car",
+        "cardiotocography-3clases",
+        "chess-krvkp",
+        "congressional-voting",
+        "conn-bench-sonar-mines-rocks",
+        "contrac",
+        "credit-approval",
+        "cylinder-bands",
+        "dermatology",
+        "ecoli",
+        "energy-y1",
+        "flags",
+        "glass",
+        "heart-cleveland",
+        "heart-hungarian",
+        "heart-va",
+        "hepatitis",
+        "hill-valley",
+        "horse-colic",
+        "ilpd-indian-liver",
+        "image-segmentation",
+        "ionosphere",
+        "led-display",
+        "low-res-spect",
+        "magic",
+        "mammographic",
+        "molec-biol-splice",
+        "monks-2",
+        "monks-3",
+        "mushroom",
+        "musk-1",
+        "musk-2",
+        "nursery",
+        "oocytes_merluccius_nucleus_4d",
+        "oocytes_trisopterus_nucleus_2f",
+        "optical",
+        "ozone",
+        "page-blocks",
+        "parkinsons",
+        "pendigits",
+        "pima",
+        "planning",
+        "primary-tumor",
+        "ringnorm",
+        "seeds",
+        "semeion",
+        "spambase",
+        "statlog-australian-credit",
+        "statlog-german-credit",
+        "statlog-heart",
+        "statlog-image",
+        "statlog-landsat",
+        "statlog-vehicle",
+        "steel-plates",
+        "synthetic-control",
+        "teaching",
+        "thyroid",
+        "tic-tac-toe",
+        "twonorm",
+        "vertebral-column-2clases",
+        "wall-following",
+        "waveform",
+        "waveform-noise",
+        "wine",
+        "wine-quality-red",
+        "wine-quality-white",
+        "yeast"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "torch_mlp_l1"
+      ],
+      "methods": [
+        "torch_adam",
+        "torch_sgd"
+      ],
+      "prerequisites": [
+        "figure_4_relu",
+        "replace src_dir with local result directory"
+      ],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [
+        "/scratch/users/mishkin/results/figure_4_relu"
+      ],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境",
+        "依赖前序结果",
+        "配置含作者绝对路径 需替换为本机前序结果"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "figure_4_grelu",
+      "source": "scripts/exp_configs/figure_4.py",
+      "author_configuration": true,
+      "expanded_count": 18834,
+      "datasets": [
+        "abalone",
+        "adult",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "breast-cancer-wisc-diag",
+        "car",
+        "cardiotocography-3clases",
+        "chess-krvkp",
+        "congressional-voting",
+        "conn-bench-sonar-mines-rocks",
+        "contrac",
+        "credit-approval",
+        "cylinder-bands",
+        "dermatology",
+        "ecoli",
+        "energy-y1",
+        "flags",
+        "glass",
+        "heart-cleveland",
+        "heart-hungarian",
+        "heart-va",
+        "hepatitis",
+        "hill-valley",
+        "horse-colic",
+        "ilpd-indian-liver",
+        "image-segmentation",
+        "ionosphere",
+        "led-display",
+        "low-res-spect",
+        "magic",
+        "mammographic",
+        "molec-biol-splice",
+        "monks-2",
+        "monks-3",
+        "mushroom",
+        "musk-1",
+        "musk-2",
+        "nursery",
+        "oocytes_merluccius_nucleus_4d",
+        "oocytes_trisopterus_nucleus_2f",
+        "optical",
+        "ozone",
+        "page-blocks",
+        "parkinsons",
+        "pendigits",
+        "pima",
+        "planning",
+        "primary-tumor",
+        "ringnorm",
+        "seeds",
+        "semeion",
+        "spambase",
+        "statlog-australian-credit",
+        "statlog-german-credit",
+        "statlog-heart",
+        "statlog-image",
+        "statlog-landsat",
+        "statlog-vehicle",
+        "steel-plates",
+        "synthetic-control",
+        "teaching",
+        "thyroid",
+        "tic-tac-toe",
+        "twonorm",
+        "vertebral-column-2clases",
+        "wall-following",
+        "waveform",
+        "waveform-noise",
+        "wine",
+        "wine-quality-red",
+        "wine-quality-white",
+        "yeast"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "convex_mlp",
+        "torch_mlp_l1"
+      ],
+      "methods": [
+        "fista",
+        "torch_adam",
+        "torch_sgd"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "figure_4_grelu_cvxpy",
+      "source": "scripts/exp_configs/figure_4.py",
+      "author_configuration": true,
+      "expanded_count": 438,
+      "datasets": [
+        "abalone",
+        "adult",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "breast-cancer-wisc-diag",
+        "car",
+        "cardiotocography-3clases",
+        "chess-krvkp",
+        "congressional-voting",
+        "conn-bench-sonar-mines-rocks",
+        "contrac",
+        "credit-approval",
+        "cylinder-bands",
+        "dermatology",
+        "ecoli",
+        "energy-y1",
+        "flags",
+        "glass",
+        "heart-cleveland",
+        "heart-hungarian",
+        "heart-va",
+        "hepatitis",
+        "hill-valley",
+        "horse-colic",
+        "ilpd-indian-liver",
+        "image-segmentation",
+        "ionosphere",
+        "led-display",
+        "low-res-spect",
+        "magic",
+        "mammographic",
+        "molec-biol-splice",
+        "monks-2",
+        "monks-3",
+        "mushroom",
+        "musk-1",
+        "musk-2",
+        "nursery",
+        "oocytes_merluccius_nucleus_4d",
+        "oocytes_trisopterus_nucleus_2f",
+        "optical",
+        "ozone",
+        "page-blocks",
+        "parkinsons",
+        "pendigits",
+        "pima",
+        "planning",
+        "primary-tumor",
+        "ringnorm",
+        "seeds",
+        "semeion",
+        "spambase",
+        "statlog-australian-credit",
+        "statlog-german-credit",
+        "statlog-heart",
+        "statlog-image",
+        "statlog-landsat",
+        "statlog-vehicle",
+        "steel-plates",
+        "synthetic-control",
+        "teaching",
+        "thyroid",
+        "tic-tac-toe",
+        "twonorm",
+        "vertebral-column-2clases",
+        "wall-following",
+        "waveform",
+        "waveform-noise",
+        "wine",
+        "wine-quality-red",
+        "wine-quality-white",
+        "yeast"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cpu"
+      ],
+      "model_types": [
+        "convex_mlp"
+      ],
+      "methods": [
+        "cvxpy"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [
+        "MOSEK"
+      ],
+      "missing_cvxpy_solvers": [
+        "MOSEK"
+      ],
+      "licensed_solvers": [
+        "MOSEK"
+      ],
+      "author_absolute_paths": [],
+      "conditions": [
+        "缺少求解器 MOSEK",
+        "相应对比需有效许可证 MOSEK"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "figure_4_relu_cvxpy",
+      "source": "scripts/exp_configs/figure_4.py",
+      "author_configuration": true,
+      "expanded_count": 438,
+      "datasets": [
+        "abalone",
+        "adult",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "breast-cancer-wisc-diag",
+        "car",
+        "cardiotocography-3clases",
+        "chess-krvkp",
+        "congressional-voting",
+        "conn-bench-sonar-mines-rocks",
+        "contrac",
+        "credit-approval",
+        "cylinder-bands",
+        "dermatology",
+        "ecoli",
+        "energy-y1",
+        "flags",
+        "glass",
+        "heart-cleveland",
+        "heart-hungarian",
+        "heart-va",
+        "hepatitis",
+        "hill-valley",
+        "horse-colic",
+        "ilpd-indian-liver",
+        "image-segmentation",
+        "ionosphere",
+        "led-display",
+        "low-res-spect",
+        "magic",
+        "mammographic",
+        "molec-biol-splice",
+        "monks-2",
+        "monks-3",
+        "mushroom",
+        "musk-1",
+        "musk-2",
+        "nursery",
+        "oocytes_merluccius_nucleus_4d",
+        "oocytes_trisopterus_nucleus_2f",
+        "optical",
+        "ozone",
+        "page-blocks",
+        "parkinsons",
+        "pendigits",
+        "pima",
+        "planning",
+        "primary-tumor",
+        "ringnorm",
+        "seeds",
+        "semeion",
+        "spambase",
+        "statlog-australian-credit",
+        "statlog-german-credit",
+        "statlog-heart",
+        "statlog-image",
+        "statlog-landsat",
+        "statlog-vehicle",
+        "steel-plates",
+        "synthetic-control",
+        "teaching",
+        "thyroid",
+        "tic-tac-toe",
+        "twonorm",
+        "vertebral-column-2clases",
+        "wall-following",
+        "waveform",
+        "waveform-noise",
+        "wine",
+        "wine-quality-red",
+        "wine-quality-white",
+        "yeast"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cpu"
+      ],
+      "model_types": [
+        "ineq_lagrangian"
+      ],
+      "methods": [
+        "cvxpy"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [
+        "MOSEK"
+      ],
+      "missing_cvxpy_solvers": [
+        "MOSEK"
+      ],
+      "licensed_solvers": [
+        "MOSEK"
+      ],
+      "author_absolute_paths": [],
+      "conditions": [
+        "缺少求解器 MOSEK",
+        "相应对比需有效许可证 MOSEK"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "figure_5",
+      "source": "scripts/exp_configs/figure_5.py",
+      "author_configuration": true,
+      "expanded_count": 17400,
+      "datasets": [
+        "adult",
+        "chess-krvkp",
+        "heart-va",
+        "hepatitis",
+        "monks-3",
+        "nursery",
+        "primary-tumor",
+        "statlog-heart",
+        "synthetic-control",
+        "yeast"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "al_mlp",
+        "convex_mlp"
+      ],
+      "methods": [
+        "augmented_lagrangian",
+        "fista"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "figure_9",
+      "source": "scripts/exp_configs/figure_9.py",
+      "author_configuration": true,
+      "expanded_count": 3066,
+      "datasets": [
+        "abalone",
+        "adult",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "breast-cancer-wisc-diag",
+        "car",
+        "cardiotocography-3clases",
+        "chess-krvkp",
+        "congressional-voting",
+        "conn-bench-sonar-mines-rocks",
+        "contrac",
+        "credit-approval",
+        "cylinder-bands",
+        "dermatology",
+        "ecoli",
+        "energy-y1",
+        "flags",
+        "glass",
+        "heart-cleveland",
+        "heart-hungarian",
+        "heart-va",
+        "hepatitis",
+        "hill-valley",
+        "horse-colic",
+        "ilpd-indian-liver",
+        "image-segmentation",
+        "ionosphere",
+        "led-display",
+        "low-res-spect",
+        "magic",
+        "mammographic",
+        "molec-biol-splice",
+        "monks-2",
+        "monks-3",
+        "mushroom",
+        "musk-1",
+        "musk-2",
+        "nursery",
+        "oocytes_merluccius_nucleus_4d",
+        "oocytes_trisopterus_nucleus_2f",
+        "optical",
+        "ozone",
+        "page-blocks",
+        "parkinsons",
+        "pendigits",
+        "pima",
+        "planning",
+        "primary-tumor",
+        "ringnorm",
+        "seeds",
+        "semeion",
+        "spambase",
+        "statlog-australian-credit",
+        "statlog-german-credit",
+        "statlog-heart",
+        "statlog-image",
+        "statlog-landsat",
+        "statlog-vehicle",
+        "steel-plates",
+        "synthetic-control",
+        "teaching",
+        "thyroid",
+        "tic-tac-toe",
+        "twonorm",
+        "vertebral-column-2clases",
+        "wall-following",
+        "waveform",
+        "waveform-noise",
+        "wine",
+        "wine-quality-red",
+        "wine-quality-white",
+        "yeast"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "convex_mlp"
+      ],
+      "methods": [
+        "fista",
+        "proximal_gd",
+        "proximal_gd_ls"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "table_1",
+      "source": "scripts/exp_configs/table_1.py",
+      "author_configuration": true,
+      "expanded_count": 560,
+      "datasets": [
+        "breast-cancer",
+        "breast-cancer-wisc-diag",
+        "congressional-voting",
+        "credit-approval",
+        "cylinder-bands",
+        "ecoli",
+        "energy-y1",
+        "glass",
+        "heart-cleveland",
+        "heart-hungarian",
+        "heart-va",
+        "hepatitis",
+        "horse-colic",
+        "ionosphere",
+        "mammographic",
+        "monks-2",
+        "monks-3",
+        "oocytes_trisopterus_nucleus_2f",
+        "parkinsons",
+        "pima",
+        "planning",
+        "seeds",
+        "statlog-australian-credit",
+        "statlog-heart",
+        "teaching",
+        "tic-tac-toe",
+        "vertebral-column-2clases",
+        "wine"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "al_mlp",
+        "convex_mlp"
+      ],
+      "methods": [
+        "augmented_lagrangian",
+        "fista"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [
+        "MOSEK"
+      ],
+      "missing_cvxpy_solvers": [
+        "MOSEK"
+      ],
+      "licensed_solvers": [
+        "MOSEK"
+      ],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境",
+        "缺少求解器 MOSEK",
+        "相应对比需有效许可证 MOSEK"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "table_2_final",
+      "source": "scripts/exp_configs/table_2_final.py",
+      "author_configuration": true,
+      "expanded_count": 380,
+      "datasets": [
+        "blood",
+        "breast-cancer",
+        "chess-krvkp",
+        "congressional-voting",
+        "conn-bench-sonar-mines-rocks",
+        "credit-approval",
+        "cylinder-bands",
+        "echocardiogram",
+        "fertility",
+        "haberman-survival",
+        "heart-hungarian",
+        "hepatitis",
+        "hill-valley",
+        "horse-colic",
+        "ilpd-indian-liver",
+        "ionosphere",
+        "mammographic",
+        "molec-biol-promoter",
+        "monks-1",
+        "monks-2",
+        "monks-3",
+        "musk-1",
+        "musk-2",
+        "ozone",
+        "parkinsons",
+        "pima",
+        "pittsburg-bridges-T-OR-D",
+        "planning",
+        "ringnorm",
+        "spambase",
+        "spect",
+        "spectf",
+        "statlog-australian-credit",
+        "statlog-german-credit",
+        "statlog-heart",
+        "tic-tac-toe",
+        "twonorm",
+        "vertebral-column-2clases"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "al_mlp",
+        "convex_mlp"
+      ],
+      "methods": [
+        "augmented_lagrangian",
+        "fista"
+      ],
+      "prerequisites": [
+        "table_2_gs",
+        "extract_table_2_best_params.py"
+      ],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境",
+        "依赖前序结果"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "table_2_gs",
+      "source": "scripts/exp_configs/table_2_gs.py",
+      "author_configuration": true,
+      "expanded_count": 7600,
+      "datasets": [
+        "blood",
+        "breast-cancer",
+        "chess-krvkp",
+        "congressional-voting",
+        "conn-bench-sonar-mines-rocks",
+        "credit-approval",
+        "cylinder-bands",
+        "echocardiogram",
+        "fertility",
+        "haberman-survival",
+        "heart-hungarian",
+        "hepatitis",
+        "hill-valley",
+        "horse-colic",
+        "ilpd-indian-liver",
+        "ionosphere",
+        "mammographic",
+        "molec-biol-promoter",
+        "monks-1",
+        "monks-2",
+        "monks-3",
+        "musk-1",
+        "musk-2",
+        "ozone",
+        "parkinsons",
+        "pima",
+        "pittsburg-bridges-T-OR-D",
+        "planning",
+        "ringnorm",
+        "spambase",
+        "spect",
+        "spectf",
+        "statlog-australian-credit",
+        "statlog-german-credit",
+        "statlog-heart",
+        "tic-tac-toe",
+        "twonorm",
+        "vertebral-column-2clases"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "al_mlp",
+        "convex_mlp"
+      ],
+      "methods": [
+        "augmented_lagrangian",
+        "fista"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "table_3_grelu_final",
+      "source": "scripts/exp_configs/table_3_final.py",
+      "author_configuration": true,
+      "expanded_count": 300,
+      "datasets": [
+        "abalone",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "car",
+        "cardiotocography-3clases",
+        "congressional-voting",
+        "contrac",
+        "ecoli",
+        "hill-valley",
+        "magic",
+        "monks-2",
+        "mushroom",
+        "musk-1",
+        "page-blocks",
+        "ringnorm",
+        "spambase",
+        "statlog-heart",
+        "synthetic-control",
+        "vertebral-column-2clases"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "convex_mlp",
+        "torch_mlp_l1"
+      ],
+      "methods": [
+        "fista",
+        "torch_adam",
+        "torch_sgd"
+      ],
+      "prerequisites": [
+        "table_3_grelu_gs",
+        "extract_table_3_best_params.py"
+      ],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境",
+        "依赖前序结果"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "table_3_relu_final",
+      "source": "scripts/exp_configs/table_3_final.py",
+      "author_configuration": true,
+      "expanded_count": 100,
+      "datasets": [
+        "abalone",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "car",
+        "cardiotocography-3clases",
+        "congressional-voting",
+        "contrac",
+        "ecoli",
+        "hill-valley",
+        "magic",
+        "monks-2",
+        "mushroom",
+        "musk-1",
+        "page-blocks",
+        "ringnorm",
+        "spambase",
+        "statlog-heart",
+        "synthetic-control",
+        "vertebral-column-2clases"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "al_mlp"
+      ],
+      "methods": [
+        "augmented_lagrangian"
+      ],
+      "prerequisites": [
+        "table_3_relu_gs",
+        "extract_table_3_best_params.py"
+      ],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境",
+        "依赖前序结果"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "table_3_relu_support",
+      "source": "scripts/exp_configs/table_3_final.py",
+      "author_configuration": true,
+      "expanded_count": 200,
+      "datasets": [
+        "abalone",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "car",
+        "cardiotocography-3clases",
+        "congressional-voting",
+        "contrac",
+        "ecoli",
+        "hill-valley",
+        "magic",
+        "monks-2",
+        "mushroom",
+        "musk-1",
+        "page-blocks",
+        "ringnorm",
+        "spambase",
+        "statlog-heart",
+        "synthetic-control",
+        "vertebral-column-2clases"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "al_mlp"
+      ],
+      "methods": [
+        "augmented_lagrangian"
+      ],
+      "prerequisites": [
+        "table_3_relu_gs",
+        "extract_table_3_best_params.py"
+      ],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境",
+        "依赖前序结果"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "table_3_nc_relu_final",
+      "source": "scripts/exp_configs/table_3_final.py",
+      "author_configuration": true,
+      "expanded_count": 200,
+      "datasets": [
+        "abalone",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "car",
+        "cardiotocography-3clases",
+        "congressional-voting",
+        "contrac",
+        "ecoli",
+        "hill-valley",
+        "magic",
+        "monks-2",
+        "mushroom",
+        "musk-1",
+        "page-blocks",
+        "ringnorm",
+        "spambase",
+        "statlog-heart",
+        "synthetic-control",
+        "vertebral-column-2clases"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "torch_mlp_l1"
+      ],
+      "methods": [
+        "torch_adam",
+        "torch_sgd"
+      ],
+      "prerequisites": [
+        "table_3_relu_support",
+        "table_3_nc_relu_gs",
+        "extract_table_3_best_params.py",
+        "replace src_dir with local result directory"
+      ],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [
+        "/scratch/users/mishkin/results/table_3_relu_support"
+      ],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境",
+        "依赖前序结果",
+        "配置含作者绝对路径 需替换为本机前序结果"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "table_3_relu_gs",
+      "source": "scripts/exp_configs/table_3_gs.py",
+      "author_configuration": true,
+      "expanded_count": 1000,
+      "datasets": [
+        "abalone",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "car",
+        "cardiotocography-3clases",
+        "congressional-voting",
+        "contrac",
+        "ecoli",
+        "hill-valley",
+        "magic",
+        "monks-2",
+        "mushroom",
+        "musk-1",
+        "page-blocks",
+        "ringnorm",
+        "spambase",
+        "statlog-heart",
+        "synthetic-control",
+        "vertebral-column-2clases"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "al_mlp"
+      ],
+      "methods": [
+        "augmented_lagrangian"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "table_3_nc_relu_gs",
+      "source": "scripts/exp_configs/table_3_gs.py",
+      "author_configuration": true,
+      "expanded_count": 14000,
+      "datasets": [
+        "abalone",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "car",
+        "cardiotocography-3clases",
+        "congressional-voting",
+        "contrac",
+        "ecoli",
+        "hill-valley",
+        "magic",
+        "monks-2",
+        "mushroom",
+        "musk-1",
+        "page-blocks",
+        "ringnorm",
+        "spambase",
+        "statlog-heart",
+        "synthetic-control",
+        "vertebral-column-2clases"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "torch_mlp_l1"
+      ],
+      "methods": [
+        "torch_adam",
+        "torch_sgd"
+      ],
+      "prerequisites": [
+        "table_3_relu_gs",
+        "replace src_dir with local result directory"
+      ],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [
+        "/scratch/users/mishkin/results/table_3_relu_gs"
+      ],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境",
+        "依赖前序结果",
+        "配置含作者绝对路径 需替换为本机前序结果"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "table_3_grelu_gs",
+      "source": "scripts/exp_configs/table_3_gs.py",
+      "author_configuration": true,
+      "expanded_count": 15000,
+      "datasets": [
+        "abalone",
+        "annealing",
+        "bank",
+        "breast-cancer",
+        "car",
+        "cardiotocography-3clases",
+        "congressional-voting",
+        "contrac",
+        "ecoli",
+        "hill-valley",
+        "magic",
+        "monks-2",
+        "mushroom",
+        "musk-1",
+        "page-blocks",
+        "ringnorm",
+        "spambase",
+        "statlog-heart",
+        "synthetic-control",
+        "vertebral-column-2clases"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "convex_mlp",
+        "torch_mlp_l1"
+      ],
+      "methods": [
+        "fista",
+        "torch_adam",
+        "torch_sgd"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "原配置使用 CUDA 当前需适配或 GPU 环境"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "cifar-10",
+      "source": "scripts/exp_configs/table_4_cifar.py",
+      "author_configuration": true,
+      "expanded_count": 5,
+      "datasets": [
+        "cifar_10"
+      ],
+      "missing_datasets": [
+        "cifar_10"
+      ],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "convex_mlp"
+      ],
+      "methods": [
+        "fista"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "缺少部分数据",
+        "原配置使用 CUDA 当前需适配或 GPU 环境"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "cifar-baseline-updated",
+      "source": "scripts/exp_configs/table_4_cifar_baselines.py",
+      "author_configuration": true,
+      "expanded_count": 45,
+      "datasets": [
+        "cifar_10"
+      ],
+      "missing_datasets": [
+        "cifar_10"
+      ],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "torch_mlp_l1"
+      ],
+      "methods": [
+        "torch_adagrad",
+        "torch_adam",
+        "torch_sgd"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "缺少部分数据",
+        "原配置使用 CUDA 当前需适配或 GPU 环境"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "mnist",
+      "source": "scripts/exp_configs/table_4_mnist.py",
+      "author_configuration": true,
+      "expanded_count": 5,
+      "datasets": [
+        "mnist"
+      ],
+      "missing_datasets": [
+        "mnist"
+      ],
+      "devices": [
+        "cuda"
+      ],
+      "model_types": [
+        "convex_mlp"
+      ],
+      "methods": [
+        "fista"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [
+        "缺少部分数据",
+        "原配置使用 CUDA 当前需适配或 GPU 环境"
+      ],
+      "local_completed_records": 0
+    },
+    {
+      "experiment": "test",
+      "source": "scripts/exp_configs/test.py",
+      "author_configuration": true,
+      "expanded_count": 10,
+      "datasets": [
+        "breast-cancer"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cpu"
+      ],
+      "model_types": [
+        "al_mlp",
+        "convex_mlp"
+      ],
+      "methods": [
+        "augmented_lagrangian",
+        "fista"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [],
+      "local_completed_records": 10
+    },
+    {
+      "experiment": "test_final_cpu",
+      "source": "scripts/exp_configs/test_final_cpu.py",
+      "author_configuration": false,
+      "expanded_count": 2,
+      "datasets": [
+        "breast-cancer"
+      ],
+      "missing_datasets": [],
+      "devices": [
+        "cpu"
+      ],
+      "model_types": [
+        "al_mlp",
+        "convex_mlp"
+      ],
+      "methods": [
+        "augmented_lagrangian",
+        "fista"
+      ],
+      "prerequisites": [],
+      "required_cvxpy_solvers": [],
+      "missing_cvxpy_solvers": [],
+      "licensed_solvers": [],
+      "author_absolute_paths": [],
+      "conditions": [],
+      "local_completed_records": 2
+    }
+  ]
+}

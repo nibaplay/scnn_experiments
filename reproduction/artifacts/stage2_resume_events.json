@@ -1,0 +1,35 @@
+[
+  {
+    "observed_at": "2026-11-28T21:01:01+08:00",
+    "previous_sessions": [
+      40757,
+      94535
+    ],
+    "session_handles_missing": true,
+    "matching_live_python_processes": 0,
+    "completed_result_configs": 33,
+    "resumed_primary_indices": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "resumed_active_indices": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "reason": "Both previous process handles were missing and OS process inventory contained no Python workers. Exact termination time and cause were not observed. Partial attempts were not counted as completed results.",
+    "policy": "Disjoint index sets; four numerical threads and 2.5 GiB process-tree policy per resumed worker; unchanged author iteration budgets."
+  }
+]
