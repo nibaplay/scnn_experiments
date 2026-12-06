@@ -15,7 +15,7 @@
 
 双击根目录 [课题成果入口.html](课题成果入口.html) 查看当前结果和已生成的导师报告。[阶段报告索引](reproduction/reports/阶段报告索引.md) 包含 Word、PDF 和 Markdown 文件。报告按实际完成阶段生成。
 
-第二阶段已于 **2026-11-28** 完成作者图 1 的全部 **50/50 组 CPU 配置**，success 为 50/50；全部 50 个保存模型重新加载并核对预测、目标和损失通过。82 个 UCI 数据集实际加载检查通过，另补充两种线性基线。第二阶段报告为 6 页，已从 Word 导出 PDF 并逐页核查。
+第二阶段已于 **2026-11-28** 完成作者图 1 的全部 **50/50 组 CPU 配置**，停止准则达标 50/50（`success`），不等于 10/10 个 SGD 种子都达到了最优；全部 50 个保存模型重新加载并核对预测、目标和损失通过。82 个 UCI 数据集实际加载检查通过，另补充两种线性基线。第二阶段报告为 6 页，已从 Word 导出 PDF 并逐页核查。
 
 | 图 1 方法 | 配置数 | 测试准确率 均值 ± 样本标准差 |
 |---|---:|---:|
@@ -28,6 +28,14 @@
 同一 data_seed 下的算法重复，不能解释成独立数据集上的泛化优势；活动集共享发现阶段种子。第一阶段与第二阶段有重叠，不能相加称为 67 个独立实验。当前交付不是论文全部图表、全量 UCI 基准或五篇本地论文全部算法的复现。
 
 [完整配置统计](reproduction/artifacts/figure1_full_summary.json)、[保存模型重算证据](reproduction/artifacts/stage2_model_validation.json)、[图 1 结果](reproduction/图1完整CPU复现结果.md)、[作者全量配置盘点](reproduction/作者实验全量盘点.md)、[研究路线](reproduction/研究路线与阶段交付.md)。后面的第一阶段表保留历史快照。
+
+## 2026-12-06 E0/E1 复核
+
+- 图 1 的 SGD 在 `SSE/(2n)` 下有 **4/10 次优**（650、656、657、658）。四次训练准确率都是 **99.60%（249/250）**，目标比本批最佳 SGD 高 **42.6–44.0%**（不是相对全局最优）。
+- 初始学习率 `lr=10` 下，`SSE/n` 对照臂 **10/10 发散**，未复现论文的 **1/10 发散**。后续统一采用 `SSE/(2n)`。
+- 图 6 基于阶段二的 **50/50** 个图 1 运行记录；按上游规则实际绘制 **10 条曲线（9 SGD + 1 活动集 AL）**，不重跑训练。
+
+[阶段三报告（Markdown）](reproduction/reports/阶段三_E0损失约定与图1复核_20261206.md) / [Word](reproduction/reports/阶段三_E0损失约定与图1复核_20261206.docx) / [PDF](reproduction/reports/阶段三_E0损失约定与图1复核_20261206.pdf)；[图 6 PNG](reproduction/artifacts/figure_6_cpu.png) / [复现与覆盖说明](reproduction/e0/04_figure6.md)；[GitHub 全量复现路线图](reproduction/artifacts/github_full_reproduction_flowchart.png)（路线图不是全量完成声明）。
 
 ## 第一阶段结果意味着什么
 

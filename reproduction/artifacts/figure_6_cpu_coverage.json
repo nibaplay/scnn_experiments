@@ -1,0 +1,380 @@
+{
+  "figure": "figure_6",
+  "source_config": "exp_configs.figure_1_cpu_full:EXPERIMENTS['figure_1_cpu_full']",
+  "results_dir": "results\\figure_1_cpu_full",
+  "metrics_csv": "reproduction\\artifacts\\figure1_full_metrics.csv",
+  "expanded_configs": 50,
+  "run_directories": 50,
+  "used_run_count": 10,
+  "skipped_run_count": 40,
+  "used": [
+    {
+      "run_id": "3884d67c81dce9cd8121e4f1b256e78a",
+      "group": "SGD",
+      "method": "torch_sgd",
+      "model": "torch_mlp",
+      "seed": 652,
+      "pattern_seed": null,
+      "active_set": false
+    },
+    {
+      "run_id": "55db791a1a434e185ef569a6dbd468cd",
+      "group": "SGD",
+      "method": "torch_sgd",
+      "model": "torch_mlp",
+      "seed": 650,
+      "pattern_seed": null,
+      "active_set": false
+    },
+    {
+      "run_id": "7bf7e7584cd28b0448f629ab99dd1139",
+      "group": "SGD",
+      "method": "torch_sgd",
+      "model": "torch_mlp",
+      "seed": 651,
+      "pattern_seed": null,
+      "active_set": false
+    },
+    {
+      "run_id": "827d6fccf04487f6f090d57794ede660",
+      "group": "SGD",
+      "method": "torch_sgd",
+      "model": "torch_mlp",
+      "seed": 657,
+      "pattern_seed": null,
+      "active_set": false
+    },
+    {
+      "run_id": "85aa80b3a73ad81843fbaa4825a91b6c",
+      "group": "SGD",
+      "method": "torch_sgd",
+      "model": "torch_mlp",
+      "seed": 658,
+      "pattern_seed": null,
+      "active_set": false
+    },
+    {
+      "run_id": "930cad81069c76fac8e2ec356c312824",
+      "group": "SGD",
+      "method": "torch_sgd",
+      "model": "torch_mlp",
+      "seed": 653,
+      "pattern_seed": null,
+      "active_set": false
+    },
+    {
+      "run_id": "a2830bdda4c32c39c96f8ddf8e7538ca",
+      "group": "SGD",
+      "method": "torch_sgd",
+      "model": "torch_mlp",
+      "seed": 656,
+      "pattern_seed": null,
+      "active_set": false
+    },
+    {
+      "run_id": "bb9f31cde86dd269d076ca1e2eeefb66",
+      "group": "SGD",
+      "method": "torch_sgd",
+      "model": "torch_mlp",
+      "seed": 659,
+      "pattern_seed": null,
+      "active_set": false
+    },
+    {
+      "run_id": "e40e19215e59c044f0364fdbd95315cb",
+      "group": "Active set",
+      "method": "augmented_lagrangian",
+      "model": "al_mlp",
+      "seed": 778,
+      "pattern_seed": 650,
+      "active_set": true
+    },
+    {
+      "run_id": "f0cc94dc221e58399984d9cb7899fbdd",
+      "group": "SGD",
+      "method": "torch_sgd",
+      "model": "torch_mlp",
+      "seed": 654,
+      "pattern_seed": null,
+      "active_set": false
+    }
+  ],
+  "skipped": [
+    {
+      "run_id": "03ba779c19c4256d200bf8fbf36a43c4",
+      "group": "Random 500",
+      "description": "al_mlp n_samples=500 pattern_seed=654 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=500) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "0533b12860a991f686338d64d1ab88ac",
+      "group": "Random 500",
+      "description": "al_mlp n_samples=500 pattern_seed=652 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=500) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "0e20bad42f71756f94649629f047afab",
+      "group": "Random 1000",
+      "description": "al_mlp n_samples=1000 pattern_seed=657 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=1000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "10d8903b87b12ffbf7c9c811072398fb",
+      "group": "Random 10000",
+      "description": "al_mlp n_samples=10000 pattern_seed=652 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=10000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "11fb7bec1fc381d4e7734d507e196e0b",
+      "group": "Random 1000",
+      "description": "al_mlp n_samples=1000 pattern_seed=656 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=1000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "1da27faeadfbfb4c312a7c581acb65c3",
+      "group": "Random 500",
+      "description": "al_mlp n_samples=500 pattern_seed=657 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=500) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "2108f159276f9d5812e2885ff6f29adf",
+      "group": "Random 10000",
+      "description": "al_mlp n_samples=10000 pattern_seed=653 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=10000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "26d103b0eb1e59aae9ad293b8f48963e",
+      "group": "Active set",
+      "description": "al_mlp n_samples=100 pattern_seed=658 active_set=True exp_seed=778",
+      "reason": "filter_fn: active-set al_mlp pattern_seed=658, upstream keeps only pattern_seed==650"
+    },
+    {
+      "run_id": "28246664551fcc9d4526ea51aba81fe7",
+      "group": "Random 10000",
+      "description": "al_mlp n_samples=10000 pattern_seed=656 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=10000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "2cec53d321566cd73b55ab00896c6964",
+      "group": "Random 10000",
+      "description": "al_mlp n_samples=10000 pattern_seed=657 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=10000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "2dbcf02124ee69f7120e1bb20ef31897",
+      "group": "Random 10000",
+      "description": "al_mlp n_samples=10000 pattern_seed=655 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=10000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "36abb286915e8d3e465c12caa7135938",
+      "group": "Random 1000",
+      "description": "al_mlp n_samples=1000 pattern_seed=658 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=1000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "39acc9ea2f7b68409c95357318505a4a",
+      "group": "Active set",
+      "description": "al_mlp n_samples=100 pattern_seed=654 active_set=True exp_seed=778",
+      "reason": "filter_fn: active-set al_mlp pattern_seed=654, upstream keeps only pattern_seed==650"
+    },
+    {
+      "run_id": "3aa993ea1ca296056c0183b955e16641",
+      "group": "Random 500",
+      "description": "al_mlp n_samples=500 pattern_seed=658 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=500) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "44b883ac527595828a5b1be5a1946afd",
+      "group": "SGD",
+      "description": "torch_sgd seed=655 (torch_mlp p=100)",
+      "reason": "remove=[(('seed'), [655])]: upstream drops this SGD seed"
+    },
+    {
+      "run_id": "4864df959044f51549b071551bcadc0d",
+      "group": "Random 500",
+      "description": "al_mlp n_samples=500 pattern_seed=651 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=500) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "4a5007cf2edbccc0618e70fa0f6c1e42",
+      "group": "Random 10000",
+      "description": "al_mlp n_samples=10000 pattern_seed=650 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=10000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "4cfe6044b515414cfbd1183390ff892c",
+      "group": "Random 1000",
+      "description": "al_mlp n_samples=1000 pattern_seed=659 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=1000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "4d17f576581e03b16341c90a16001ad4",
+      "group": "Random 500",
+      "description": "al_mlp n_samples=500 pattern_seed=650 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=500) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "5ea653a33cc8d3f3f1c6df06f8c5bc08",
+      "group": "Random 10000",
+      "description": "al_mlp n_samples=10000 pattern_seed=651 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=10000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "61598b131648ae33bf71f222005cfce3",
+      "group": "Random 500",
+      "description": "al_mlp n_samples=500 pattern_seed=655 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=500) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "61dd504489cf6e5983fa9f4fb55eec33",
+      "group": "Active set",
+      "description": "al_mlp n_samples=100 pattern_seed=656 active_set=True exp_seed=778",
+      "reason": "filter_fn: active-set al_mlp pattern_seed=656, upstream keeps only pattern_seed==650"
+    },
+    {
+      "run_id": "6228593c6488df41f1918b024e8c596b",
+      "group": "Random 1000",
+      "description": "al_mlp n_samples=1000 pattern_seed=655 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=1000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "659c5fbe8e904d9c035c945a71184e3f",
+      "group": "Random 500",
+      "description": "al_mlp n_samples=500 pattern_seed=653 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=500) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "6885cbb89221547652946c547d23f779",
+      "group": "Random 10000",
+      "description": "al_mlp n_samples=10000 pattern_seed=659 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=10000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "730493614b64630bc5488b3e5e55cfdb",
+      "group": "Random 10000",
+      "description": "al_mlp n_samples=10000 pattern_seed=658 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=10000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "7ac8f26d60eff7fb392bb438400c505f",
+      "group": "Random 10000",
+      "description": "al_mlp n_samples=10000 pattern_seed=654 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=10000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "8c9aa6b51c6a3d95a7f27b0cd53836c5",
+      "group": "Active set",
+      "description": "al_mlp n_samples=100 pattern_seed=655 active_set=True exp_seed=778",
+      "reason": "filter_fn: active-set al_mlp pattern_seed=655, upstream keeps only pattern_seed==650"
+    },
+    {
+      "run_id": "93b11b94a8ccbb76e8ae2b892aaab17a",
+      "group": "Random 1000",
+      "description": "al_mlp n_samples=1000 pattern_seed=651 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=1000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "9d9e061b1015aaa2f7df5ad087391c2d",
+      "group": "Random 1000",
+      "description": "al_mlp n_samples=1000 pattern_seed=652 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=1000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "a23cb271a0e25d3600ca8b8db0b019fd",
+      "group": "Random 500",
+      "description": "al_mlp n_samples=500 pattern_seed=656 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=500) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "b88f94818e31dffcec5273590b00a00d",
+      "group": "Active set",
+      "description": "al_mlp n_samples=100 pattern_seed=657 active_set=True exp_seed=778",
+      "reason": "filter_fn: active-set al_mlp pattern_seed=657, upstream keeps only pattern_seed==650"
+    },
+    {
+      "run_id": "d3927e8d3a6cba7c97e0f4d857395386",
+      "group": "Active set",
+      "description": "al_mlp n_samples=100 pattern_seed=653 active_set=True exp_seed=778",
+      "reason": "filter_fn: active-set al_mlp pattern_seed=653, upstream keeps only pattern_seed==650"
+    },
+    {
+      "run_id": "d7fb7d298047c7408006f82122378f85",
+      "group": "Active set",
+      "description": "al_mlp n_samples=100 pattern_seed=659 active_set=True exp_seed=778",
+      "reason": "filter_fn: active-set al_mlp pattern_seed=659, upstream keeps only pattern_seed==650"
+    },
+    {
+      "run_id": "db4f24bc559452ada9cd0fded4ba2291",
+      "group": "Active set",
+      "description": "al_mlp n_samples=100 pattern_seed=652 active_set=True exp_seed=778",
+      "reason": "filter_fn: active-set al_mlp pattern_seed=652, upstream keeps only pattern_seed==650"
+    },
+    {
+      "run_id": "e3060eb253166d05066435ae287ba80c",
+      "group": "Random 500",
+      "description": "al_mlp n_samples=500 pattern_seed=659 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=500) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "e3a615ea9e7a4f8c5b6d8d552b1c3743",
+      "group": "Random 1000",
+      "description": "al_mlp n_samples=1000 pattern_seed=653 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=1000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "f3ffff1d1796fc0884f9c46c6647ef33",
+      "group": "Random 1000",
+      "description": "al_mlp n_samples=1000 pattern_seed=654 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=1000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "fa1cb3241a54c9227037ae5a9a745633",
+      "group": "Random 1000",
+      "description": "al_mlp n_samples=1000 pattern_seed=650 active_set=False exp_seed=778",
+      "reason": "filter_fn: random-pattern al_mlp (n_samples=1000) does not satisfy n_samples==100 AND active_set AND pattern_seed==650"
+    },
+    {
+      "run_id": "fbc76883431e9a592637a1dd55d62640",
+      "group": "Active set",
+      "description": "al_mlp n_samples=100 pattern_seed=651 active_set=True exp_seed=778",
+      "reason": "filter_fn: active-set al_mlp pattern_seed=651, upstream keeps only pattern_seed==650"
+    }
+  ],
+  "skip_summary": {
+    "random-pattern AL (n_samples 500/1000/10000)": 30,
+    "active-set AL with pattern_seed != 650": 9,
+    "SGD seed 655 removed by upstream": 1,
+    "other": 0
+  },
+  "metrics": [
+    "train_base_objective",
+    "train_grad_norm",
+    "train_nc_accuracy",
+    "test_nc_accuracy"
+  ],
+  "lines_per_column": {
+    "train_base_objective": 10,
+    "train_grad_norm": 10,
+    "train_nc_accuracy": 10,
+    "test_nc_accuracy": 10
+  },
+  "logged_points_per_line": {
+    "train_base_objective": [
+      1500
+    ],
+    "train_grad_norm": [
+      1500
+    ],
+    "train_nc_accuracy": [
+      1500
+    ],
+    "test_nc_accuracy": [
+      1500
+    ]
+  },
+  "outputs": [
+    "reproduction\\artifacts\\figure_6_cpu.pdf",
+    "reproduction\\artifacts\\figure_6_cpu.png"
+  ]
+}

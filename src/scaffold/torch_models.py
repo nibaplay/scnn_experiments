@@ -83,9 +83,20 @@ def get_torch_mlp(
             )
         )
 
+    # Loss convention. The paper's convex/AL objectives use SSE/(2n) and the
+    # L2 regularizer uses lambda/2 * ||w||^2, so half_squared_error is the
+    # default. "squared_error" is kept as an explicit sensitivity arm for E0.
+    loss_name = model_config.get("loss", "half_squared_error")
+    if loss_name == "half_squared_error":
+        loss_fn = half_squared_error
+    elif loss_name == "squared_error":
+        loss_fn = loss_fns.squared_error
+    else:
+        raise ValueError(f"Unknown loss convention: {loss_name}")
+
     # construct sequential container for layers
     model = SequentialWrapper(
-        *torch_layers, loss_fn=half_squared_error, regularizer=regularizer
+        *torch_layers, loss_fn=loss_fn, regularizer=regularizer
     )
 
     return model

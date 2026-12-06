@@ -1,0 +1,1590 @@
+WARNING:e0_loss_pairs_gpt:
+
+====== Running e0_loss_pairs_gpt ======
+
+WARNING:e0_loss_pairs_gpt:Starting experiments.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 1/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.5007462501525879, Train Set squared_error: 0.9981540441513062, Train Set grad_norm: 0.01715697906911373, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.5239999890327454, Test Set squared_error: 1.0003101825714111, Test Set accuracy: 0.4880000054836273, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.5007462501525879, Train Set squared_error: 0.9981540441513062, Train Set grad_norm: 0.01715697906911373, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.5239999890327454, Test Set squared_error: 1.0003101825714111, Test Set accuracy: 0.4880000054836273, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.04783932492136955, Train Set squared_error: 0.08680936694145203, Train Set grad_norm: 0.0003445121110416949, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9399999976158142, Test Set squared_error: 0.2664095163345337, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.021416231989860535, Train Set squared_error: 0.03221728280186653, Train Set grad_norm: 0.00025937697500921786, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.984000027179718, Test Set squared_error: 0.2558557391166687, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+torch_sgd:   1%|          | 11/1000 [00:00<00:09, 104.74it/s]
+
+Train Set objective: 0.015631504356861115, Train Set squared_error: 0.020043611526489258, Train Set grad_norm: 0.00024458597181364894, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9919999837875366, Test Set squared_error: 0.27167922258377075, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|          | 11/1000 [00:00<00:09, 104.74it/s]
+
+Train Set objective: 0.011900526471436024, Train Set squared_error: 0.012377160601317883, Train Set grad_norm: 0.00010739447316154838, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9919999837875366, Test Set squared_error: 0.2737058401107788, Test Set accuracy: 0.9120000004768372, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|          | 11/1000 [00:00<00:09, 104.74it/s]
+torch_sgd:   2%|▎         | 25/1000 [00:00<00:07, 122.11it/s]
+
+Train Set objective: 0.01078851893544197, Train Set squared_error: 0.010148170404136181, Train Set grad_norm: 8.562255970900878e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9919999837875366, Test Set squared_error: 0.2842758297920227, Test Set accuracy: 0.9079999923706055, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   2%|▎         | 25/1000 [00:00<00:07, 122.11it/s]
+
+Train Set objective: 0.010171105153858662, Train Set squared_error: 0.009051080793142319, Train Set grad_norm: 3.112590275122784e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9919999837875366, Test Set squared_error: 0.28769487142562866, Test Set accuracy: 0.9120000004768372, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   2%|▎         | 25/1000 [00:00<00:07, 122.11it/s]
+
+Train Set objective: 0.009766293689608574, Train Set squared_error: 0.008468640968203545, Train Set grad_norm: 1.8105623894371092e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9919999837875366, Test Set squared_error: 0.28562822937965393, Test Set accuracy: 0.9079999923706055, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   2%|▎         | 25/1000 [00:00<00:07, 122.11it/s]
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 127.17it/s]
+
+Train Set objective: 0.009627840481698513, Train Set squared_error: 0.008419287391006947, Train Set grad_norm: 1.9140321455779485e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9919999837875366, Test Set squared_error: 0.28571921586990356, Test Set accuracy: 0.9079999923706055, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 127.17it/s]
+
+Train Set objective: 0.009819242171943188, Train Set squared_error: 0.008944540284574032, Train Set grad_norm: 6.283147376962006e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9919999837875366, Test Set squared_error: 0.2859978675842285, Test Set accuracy: 0.9120000004768372, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 127.17it/s]
+
+Train Set objective: 0.009344317018985748, Train Set squared_error: 0.008053774945437908, Train Set grad_norm: 0.000113717294880189, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2914162874221802, Test Set accuracy: 0.9039999842643738, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 127.17it/s]
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 127.06it/s]
+
+Train Set objective: 0.008488762192428112, Train Set squared_error: 0.00637997267767787, Train Set grad_norm: 8.458912634523585e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.28163760900497437, Test Set accuracy: 0.9039999842643738, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 127.06it/s]
+
+Train Set objective: 0.008700442500412464, Train Set squared_error: 0.006936246994882822, Train Set grad_norm: 0.00010938569903373718, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.28984707593917847, Test Set accuracy: 0.9079999923706055, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 127.06it/s]
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 122.25it/s]
+
+Train Set objective: 0.008191606029868126, Train Set squared_error: 0.005898263305425644, Train Set grad_norm: 8.593417442170903e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2905742824077606, Test Set accuracy: 0.8920000195503235, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 122.25it/s]
+
+Train Set objective: 0.00820100400596857, Train Set squared_error: 0.005971221718937159, Train Set grad_norm: 0.00010309961362509057, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2888634204864502, Test Set accuracy: 0.8960000276565552, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 122.25it/s]
+
+Train Set objective: 0.007814627140760422, Train Set squared_error: 0.005328296683728695, Train Set grad_norm: 5.6265478633577004e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2935992479324341, Test Set accuracy: 0.8920000195503235, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 122.25it/s]
+torch_sgd:   8%|▊         | 79/1000 [00:00<00:07, 125.30it/s]
+
+Train Set objective: 0.007776445709168911, Train Set squared_error: 0.005310746841132641, Train Set grad_norm: 5.976537067908794e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.28536489605903625, Test Set accuracy: 0.9039999842643738, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 79/1000 [00:00<00:07, 125.30it/s]
+
+Train Set objective: 0.007710966281592846, Train Set squared_error: 0.005275772884488106, Train Set grad_norm: 8.109653572319075e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.28928083181381226, Test Set accuracy: 0.8999999761581421, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 79/1000 [00:00<00:07, 125.30it/s]
+
+Train Set objective: 0.0074611143209040165, Train Set squared_error: 0.004898284561932087, Train Set grad_norm: 3.7522466300288215e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.28815415501594543, Test Set accuracy: 0.8960000276565552, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 79/1000 [00:00<00:07, 125.30it/s]
+torch_sgd:   9%|▉         | 92/1000 [00:00<00:07, 122.55it/s]
+
+Train Set objective: 0.007544517517089844, Train Set squared_error: 0.005122351925820112, Train Set grad_norm: 4.703742888523266e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2896265983581543, Test Set accuracy: 0.8960000276565552, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 92/1000 [00:00<00:07, 122.55it/s]
+
+Train Set objective: 0.007887126877903938, Train Set squared_error: 0.005803978536278009, Train Set grad_norm: 0.0001025900783133693, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2930004298686981, Test Set accuracy: 0.8999999761581421, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 92/1000 [00:00<00:07, 122.55it/s]
+
+Train Set objective: 0.006993327289819717, Train Set squared_error: 0.004093731753528118, Train Set grad_norm: 1.2562886695377529e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2899138927459717, Test Set accuracy: 0.8960000276565552, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 92/1000 [00:00<00:07, 122.55it/s]
+torch_sgd:  11%|█         | 106/1000 [00:00<00:07, 124.63it/s]
+
+Train Set objective: 0.006963141728192568, Train Set squared_error: 0.004083304665982723, Train Set grad_norm: 1.4833183286100393e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.289037823677063, Test Set accuracy: 0.8960000276565552, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  11%|█         | 106/1000 [00:00<00:07, 124.63it/s]INFO:e0_loss_pairs_gpt:Termination criterion satisfied at iteration 113/1000. Exiting optimization loop.
+
+torch_sgd:  11%|█▏        | 113/1000 [00:00<00:07, 124.25it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: 0.006944987922906876, Train Set squared_error: 0.004080147948116064, Train Set grad_norm: 9.927822475219727e-07, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.288391649723053, Test Set accuracy: 0.8960000276565552, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 2/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.999823272228241, Train Set squared_error: 0.9981540441513062, Train Set grad_norm: 0.06862758845090866, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.5239999890327454, Test Set squared_error: 1.0003101825714111, Test Set accuracy: 0.4880000054836273, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.999823272228241, Train Set squared_error: 0.9981540441513062, Train Set grad_norm: 0.06862758845090866, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.5239999890327454, Test Set squared_error: 1.0003101825714111, Test Set accuracy: 0.4880000054836273, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]WARNING:e0_loss_pairs_gpt:Method diverged at 3/1000. Exiting optimization loop.
+
+torch_sgd:   0%|          | 3/1000 [00:00<00:08, 124.52it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: 7380.15576171875, Train Set squared_error: 7379.8583984375, Train Set grad_norm: 432770.5, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.07999999821186066, Test Set squared_error: 8038.02685546875, Test Set accuracy: 0.10400000214576721, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 3/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.5205650925636292, Train Set squared_error: 1.0377618074417114, Train Set grad_norm: 0.01774151250720024, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.1120000034570694, Test Set squared_error: 1.0343822240829468, Test Set accuracy: 0.1080000028014183, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.5205650925636292, Train Set squared_error: 1.0377618074417114, Train Set grad_norm: 0.01774151250720024, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.1120000034570694, Test Set squared_error: 1.0343822240829468, Test Set accuracy: 0.1080000028014183, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.04641078785061836, Train Set squared_error: 0.08383630216121674, Train Set grad_norm: 0.00028353402740322053, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9440000057220459, Test Set squared_error: 0.2615402936935425, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.017850687727332115, Train Set squared_error: 0.02469051443040371, Train Set grad_norm: 0.00042562553426250815, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2482372671365738, Test Set accuracy: 0.9120000004768372, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+torch_sgd:   1%|▏         | 14/1000 [00:00<00:07, 139.04it/s]
+
+Train Set objective: 0.010999191552400589, Train Set squared_error: 0.010014787316322327, Train Set grad_norm: 0.0003091879189014435, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25223976373672485, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 14/1000 [00:00<00:07, 139.04it/s]
+
+Train Set objective: 0.00891906674951315, Train Set squared_error: 0.005734196864068508, Train Set grad_norm: 0.0002361558872507885, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25830504298210144, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 14/1000 [00:00<00:07, 139.04it/s]
+
+Train Set objective: 0.007837625220417976, Train Set squared_error: 0.003676311345770955, Train Set grad_norm: 0.0002162061573471874, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25108981132507324, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 14/1000 [00:00<00:07, 139.04it/s]
+torch_sgd:   3%|▎         | 28/1000 [00:00<00:07, 136.54it/s]
+
+Train Set objective: 0.006398775614798069, Train Set squared_error: 0.0010064421221613884, Train Set grad_norm: 3.21108745993115e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.24927295744419098, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 28/1000 [00:00<00:07, 136.54it/s]
+
+Train Set objective: 0.006194029003381729, Train Set squared_error: 0.000827491283416748, Train Set grad_norm: 3.368518446222879e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2529415488243103, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 28/1000 [00:00<00:07, 136.54it/s]
+
+Train Set objective: 0.006075003184378147, Train Set squared_error: 0.0007728360360488296, Train Set grad_norm: 3.680046938825399e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25711238384246826, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 28/1000 [00:00<00:07, 136.54it/s]
+torch_sgd:   4%|▍         | 42/1000 [00:00<00:07, 132.30it/s]
+
+Train Set objective: 0.005929022096097469, Train Set squared_error: 0.0007052845321595669, Train Set grad_norm: 3.2242114684777334e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2498159259557724, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 42/1000 [00:00<00:07, 132.30it/s]
+
+Train Set objective: 0.0058893729001283646, Train Set squared_error: 0.0008329800912179053, Train Set grad_norm: 3.009294596267864e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25472715497016907, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 42/1000 [00:00<00:07, 132.30it/s]
+
+Train Set objective: 0.00631442666053772, Train Set squared_error: 0.0017995652742683887, Train Set grad_norm: 9.564422362018377e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25450798869132996, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 42/1000 [00:00<00:07, 132.30it/s]
+torch_sgd:   6%|▌         | 56/1000 [00:00<00:07, 131.89it/s]
+
+Train Set objective: 0.006684483028948307, Train Set squared_error: 0.0025859996676445007, Train Set grad_norm: 0.0001138107108999975, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25581493973731995, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▌         | 56/1000 [00:00<00:07, 131.89it/s]
+
+Train Set objective: 0.006790035404264927, Train Set squared_error: 0.003023160621523857, Train Set grad_norm: 0.00015229664859361947, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.249552920460701, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▌         | 56/1000 [00:00<00:07, 131.89it/s]
+torch_sgd:   7%|▋         | 70/1000 [00:00<00:07, 130.99it/s]
+
+Train Set objective: 0.006221181247383356, Train Set squared_error: 0.0018582805059850216, Train Set grad_norm: 0.00010252589709125459, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25587159395217896, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   7%|▋         | 70/1000 [00:00<00:07, 130.99it/s]
+
+Train Set objective: 0.0062065282836556435, Train Set squared_error: 0.0019442590419203043, Train Set grad_norm: 9.001210128189996e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25399327278137207, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   7%|▋         | 70/1000 [00:00<00:07, 130.99it/s]
+
+Train Set objective: 0.005953171756118536, Train Set squared_error: 0.0014560099225491285, Train Set grad_norm: 7.845328946132213e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2526266276836395, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   7%|▋         | 70/1000 [00:00<00:07, 130.99it/s]
+torch_sgd:   8%|▊         | 84/1000 [00:00<00:07, 127.09it/s]
+
+Train Set objective: 0.006616892293095589, Train Set squared_error: 0.0029348735697567463, Train Set grad_norm: 0.00019906875968445092, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.24839377403259277, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 84/1000 [00:00<00:07, 127.09it/s]
+
+Train Set objective: 0.006409897468984127, Train Set squared_error: 0.002536552958190441, Train Set grad_norm: 0.00012153721763752401, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26708704233169556, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 84/1000 [00:00<00:07, 127.09it/s]
+
+Train Set objective: 0.007621533237397671, Train Set squared_error: 0.005014184862375259, Train Set grad_norm: 0.00019948612316511571, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25641483068466187, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 84/1000 [00:00<00:07, 127.09it/s]
+torch_sgd:  10%|▉         | 97/1000 [00:00<00:07, 119.82it/s]
+
+Train Set objective: 0.006186231039464474, Train Set squared_error: 0.0021015817765146494, Train Set grad_norm: 6.524987838929519e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.259484201669693, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|▉         | 97/1000 [00:00<00:07, 119.82it/s]
+
+Train Set objective: 0.005165246780961752, Train Set squared_error: 0.00012281310046091676, Train Set grad_norm: 1.4687991551909363e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2577887773513794, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|▉         | 97/1000 [00:00<00:07, 119.82it/s]
+torch_sgd:  11%|█         | 110/1000 [00:00<00:07, 121.85it/s]
+
+Train Set objective: 0.00512246647849679, Train Set squared_error: 9.906914056045935e-05, Train Set grad_norm: 1.2614380011655157e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2573927938938141, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  11%|█         | 110/1000 [00:00<00:07, 121.85it/s]
+
+Train Set objective: 0.005096451845020056, Train Set squared_error: 9.208662959281355e-05, Train Set grad_norm: 1.4829014389761142e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2571218013763428, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  11%|█         | 110/1000 [00:00<00:07, 121.85it/s]
+
+Train Set objective: 0.005071898922324181, Train Set squared_error: 9.667162521509454e-05, Train Set grad_norm: 1.6428871276730206e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25670507550239563, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  11%|█         | 110/1000 [00:00<00:07, 121.85it/s]
+torch_sgd:  12%|█▏        | 124/1000 [00:00<00:07, 124.79it/s]
+
+Train Set objective: 0.005054231733083725, Train Set squared_error: 9.726122516440228e-05, Train Set grad_norm: 2.793894054775592e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2564334273338318, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  12%|█▏        | 124/1000 [00:00<00:07, 124.79it/s]INFO:e0_loss_pairs_gpt:Termination criterion satisfied at iteration 126/1000. Exiting optimization loop.
+
+torch_sgd:  13%|█▎        | 126/1000 [00:00<00:06, 126.71it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: 0.00504108052700758, Train Set squared_error: 8.977614197647199e-05, Train Set grad_norm: 8.620946800874663e-07, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25641658902168274, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 4/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 1.0394459962844849, Train Set squared_error: 1.0377618074417114, Train Set grad_norm: 0.07094968110322952, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.1120000034570694, Test Set squared_error: 1.0343822240829468, Test Set accuracy: 0.1080000028014183, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 1.0394459962844849, Train Set squared_error: 1.0377618074417114, Train Set grad_norm: 0.07094968110322952, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.1120000034570694, Test Set squared_error: 1.0343822240829468, Test Set accuracy: 0.1080000028014183, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: nan, Train Set squared_error: nan, Train Set grad_norm: nan, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.0, Test Set squared_error: nan, Test Set accuracy: 0.0, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]WARNING:e0_loss_pairs_gpt:Method diverged at 5/1000. Exiting optimization loop.
+
+torch_sgd:   0%|          | 5/1000 [00:00<00:08, 121.91it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: nan, Train Set squared_error: nan, Train Set grad_norm: nan, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.0, Test Set squared_error: nan, Test Set accuracy: 0.0, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 5/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.49027225375175476, Train Set squared_error: 0.9771472811698914, Train Set grad_norm: 0.016732417047023773, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.7839999794960022, Test Set squared_error: 0.9803173542022705, Test Set accuracy: 0.7360000014305115, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.49027225375175476, Train Set squared_error: 0.9771472811698914, Train Set grad_norm: 0.016732417047023773, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.7839999794960022, Test Set squared_error: 0.9803173542022705, Test Set accuracy: 0.7360000014305115, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.0463152639567852, Train Set squared_error: 0.08361496031284332, Train Set grad_norm: 0.00020626935292966664, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.2634848654270172, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.03933874890208244, Train Set squared_error: 0.0692632868885994, Train Set grad_norm: 0.00022773869568482041, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.984000027179718, Test Set squared_error: 0.26454442739486694, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 127.61it/s]
+
+Train Set objective: 0.016090495511889458, Train Set squared_error: 0.02110101282596588, Train Set grad_norm: 0.0003851640212815255, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25975435972213745, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 127.61it/s]
+
+Train Set objective: 0.011462708003818989, Train Set squared_error: 0.011238493025302887, Train Set grad_norm: 0.00024895244860090315, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2511255741119385, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 127.61it/s]
+
+Train Set objective: 0.009779920801520348, Train Set squared_error: 0.007906375452876091, Train Set grad_norm: 0.00012184948718640953, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2588973343372345, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 127.61it/s]
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:10, 97.16it/s]
+
+Train Set objective: 0.009255079552531242, Train Set squared_error: 0.0068145073018968105, Train Set grad_norm: 0.00016029032121878117, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2551913261413574, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:10, 97.16it/s]
+
+Train Set objective: 0.007952715270221233, Train Set squared_error: 0.0043005188927054405, Train Set grad_norm: 7.377903966698796e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25693872570991516, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:10, 97.16it/s]
+torch_sgd:   4%|▎         | 37/1000 [00:00<00:09, 98.75it/s]
+
+Train Set objective: 0.007294089067727327, Train Set squared_error: 0.003015294438228011, Train Set grad_norm: 8.020907989703119e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26244720816612244, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▎         | 37/1000 [00:00<00:09, 98.75it/s]
+
+Train Set objective: 0.006822595372796059, Train Set squared_error: 0.002139326883479953, Train Set grad_norm: 6.605767703149468e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2608571946620941, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▎         | 37/1000 [00:00<00:09, 98.75it/s]
+torch_sgd:   5%|▍         | 48/1000 [00:00<00:10, 91.47it/s]
+
+Train Set objective: 0.00654008612036705, Train Set squared_error: 0.0015951258828863502, Train Set grad_norm: 3.582493809517473e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.261747270822525, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▍         | 48/1000 [00:00<00:10, 91.47it/s]
+
+Train Set objective: 0.006845726165920496, Train Set squared_error: 0.0023416224867105484, Train Set grad_norm: 0.00010834496788447723, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2672521471977234, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▍         | 48/1000 [00:00<00:10, 91.47it/s]
+torch_sgd:   6%|▌         | 58/1000 [00:00<00:10, 93.08it/s]
+
+Train Set objective: 0.0070000337436795235, Train Set squared_error: 0.0026769964024424553, Train Set grad_norm: 0.00011488283780636266, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.27298521995544434, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▌         | 58/1000 [00:00<00:10, 93.08it/s]
+
+Train Set objective: 0.008060932159423828, Train Set squared_error: 0.00483323959633708, Train Set grad_norm: 0.0002716356539167464, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.27335381507873535, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▌         | 58/1000 [00:00<00:10, 93.08it/s]
+torch_sgd:   7%|▋         | 70/1000 [00:00<00:09, 98.92it/s]
+
+Train Set objective: 0.006337685510516167, Train Set squared_error: 0.00159951183013618, Train Set grad_norm: 7.02155230101198e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26272445917129517, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   7%|▋         | 70/1000 [00:00<00:09, 98.92it/s]
+
+Train Set objective: 0.006473089102655649, Train Set squared_error: 0.001924311276525259, Train Set grad_norm: 6.702368409605697e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26782605051994324, Test Set accuracy: 0.9359999895095825, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   7%|▋         | 70/1000 [00:00<00:09, 98.92it/s]
+
+Train Set objective: 0.005978891626000404, Train Set squared_error: 0.0010868877870962024, Train Set grad_norm: 4.8079207772389054e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2602124810218811, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   7%|▋         | 70/1000 [00:00<00:09, 98.92it/s]
+torch_sgd:   8%|▊         | 81/1000 [00:00<00:09, 101.99it/s]
+
+Train Set objective: 0.006007949821650982, Train Set squared_error: 0.001212175004184246, Train Set grad_norm: 6.183930236147717e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2632838487625122, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 81/1000 [00:00<00:09, 101.99it/s]
+
+Train Set objective: 0.005947299301624298, Train Set squared_error: 0.001237213145941496, Train Set grad_norm: 5.983432492939755e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26226505637168884, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 81/1000 [00:00<00:09, 101.99it/s]
+torch_sgd:   9%|▉         | 93/1000 [00:00<00:08, 106.40it/s]
+
+Train Set objective: 0.005789145827293396, Train Set squared_error: 0.0009546289220452309, Train Set grad_norm: 5.127835174789652e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2624412775039673, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 93/1000 [00:00<00:08, 106.40it/s]
+
+Train Set objective: 0.007038271054625511, Train Set squared_error: 0.003582729259505868, Train Set grad_norm: 0.00014636936248280108, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26820722222328186, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 93/1000 [00:00<00:08, 106.40it/s]
+
+Train Set objective: 0.005317327566444874, Train Set squared_error: 0.00015713997709099203, Train Set grad_norm: 2.7606176900007995e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26393964886665344, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 93/1000 [00:01<00:08, 106.40it/s]
+torch_sgd:  11%|█         | 106/1000 [00:01<00:07, 112.41it/s]
+
+Train Set objective: 0.005270726978778839, Train Set squared_error: 0.00012109066301491112, Train Set grad_norm: 2.53105235969997e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26241418719291687, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  11%|█         | 106/1000 [00:01<00:07, 112.41it/s]
+
+Train Set objective: 0.005239089950919151, Train Set squared_error: 0.00011110244668088853, Train Set grad_norm: 1.79739686245739e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.262477308511734, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  11%|█         | 106/1000 [00:01<00:07, 112.41it/s]
+torch_sgd:  12%|█▏        | 119/1000 [00:01<00:07, 114.57it/s]
+
+Train Set objective: 0.0052137477323412895, Train Set squared_error: 0.00011378930503269657, Train Set grad_norm: 1.6200078789552208e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26149478554725647, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  12%|█▏        | 119/1000 [00:01<00:07, 114.57it/s]
+
+Train Set objective: 0.005201841238886118, Train Set squared_error: 0.00013390091771725565, Train Set grad_norm: 3.3148394322779495e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26054811477661133, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  12%|█▏        | 119/1000 [00:01<00:07, 114.57it/s]
+
+Train Set objective: 0.005170206539332867, Train Set squared_error: 0.00011890389578184113, Train Set grad_norm: 1.3414426121016731e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2604588270187378, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  12%|█▏        | 119/1000 [00:01<00:07, 114.57it/s]
+torch_sgd:  13%|█▎        | 131/1000 [00:01<00:07, 115.82it/s]
+
+Train Set objective: 0.0051530227065086365, Train Set squared_error: 0.0001237237302120775, Train Set grad_norm: 1.9830297333101043e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26012763381004333, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  13%|█▎        | 131/1000 [00:01<00:07, 115.82it/s]
+
+Train Set objective: 0.005140029825270176, Train Set squared_error: 0.0001283800374949351, Train Set grad_norm: 2.236039790659561e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26031553745269775, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  13%|█▎        | 131/1000 [00:01<00:07, 115.82it/s]
+torch_sgd:  14%|█▍        | 144/1000 [00:01<00:07, 117.33it/s]
+
+Train Set objective: 0.005135196261107922, Train Set squared_error: 0.00014839907817076892, Train Set grad_norm: 4.7635749069740996e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25986015796661377, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  14%|█▍        | 144/1000 [00:01<00:07, 117.33it/s]
+
+Train Set objective: 0.00511177210137248, Train Set squared_error: 0.0001363743213005364, Train Set grad_norm: 2.867596322175814e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2593170702457428, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  14%|█▍        | 144/1000 [00:01<00:07, 117.33it/s]
+
+Train Set objective: 0.005101548507809639, Train Set squared_error: 0.0001421322231180966, Train Set grad_norm: 3.7884692574152723e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26017874479293823, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  14%|█▍        | 144/1000 [00:01<00:07, 117.33it/s]
+torch_sgd:  16%|█▌        | 157/1000 [00:01<00:06, 121.00it/s]
+
+Train Set objective: 0.005086744204163551, Train Set squared_error: 0.00014379322237800807, Train Set grad_norm: 3.1196943837130675e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.261115700006485, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  16%|█▌        | 157/1000 [00:01<00:06, 121.00it/s]
+
+Train Set objective: 0.005070312414318323, Train Set squared_error: 0.0001350499369436875, Train Set grad_norm: 1.8896236042564851e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25998520851135254, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  16%|█▌        | 157/1000 [00:01<00:06, 121.00it/s]
+torch_sgd:  17%|█▋        | 170/1000 [00:01<00:06, 123.01it/s]
+
+Train Set objective: 0.005066360346972942, Train Set squared_error: 0.0001312804815825075, Train Set grad_norm: 3.3385304050170816e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25998276472091675, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  17%|█▋        | 170/1000 [00:01<00:06, 123.01it/s]
+
+Train Set objective: 0.005047942511737347, Train Set squared_error: 0.00013468341785483062, Train Set grad_norm: 2.361360884606256e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25957468152046204, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  17%|█▋        | 170/1000 [00:01<00:06, 123.01it/s]
+
+Train Set objective: 0.00504782609641552, Train Set squared_error: 0.00015573548444081098, Train Set grad_norm: 4.797494511876721e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25961917638778687, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  17%|█▋        | 170/1000 [00:01<00:06, 123.01it/s]
+torch_sgd:  18%|█▊        | 183/1000 [00:01<00:06, 124.77it/s]
+
+Train Set objective: 0.005028474610298872, Train Set squared_error: 0.00013456985470838845, Train Set grad_norm: 2.6337204417359317e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.260037362575531, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  18%|█▊        | 183/1000 [00:01<00:06, 124.77it/s]
+
+Train Set objective: 0.00502298679202795, Train Set squared_error: 0.00014473151532001793, Train Set grad_norm: 2.7919029434997356e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26008936762809753, Test Set accuracy: 0.9359999895095825, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  18%|█▊        | 183/1000 [00:01<00:06, 124.77it/s]
+
+Train Set objective: 0.005012921057641506, Train Set squared_error: 0.00013146523269824684, Train Set grad_norm: 3.198779268132057e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2597922086715698, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  18%|█▊        | 183/1000 [00:01<00:06, 124.77it/s]
+torch_sgd:  20%|█▉        | 196/1000 [00:01<00:06, 126.14it/s]
+
+Train Set objective: 0.005003740079700947, Train Set squared_error: 0.0001379238092340529, Train Set grad_norm: 3.4643348953977693e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26023346185684204, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 2.5, num_backtracks: 0,
+
+torch_sgd:  20%|█▉        | 196/1000 [00:01<00:06, 126.14it/s]INFO:e0_loss_pairs_gpt:Termination criterion satisfied at iteration 201/1000. Exiting optimization loop.
+
+torch_sgd:  20%|██        | 201/1000 [00:01<00:07, 113.12it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: 0.004985685460269451, Train Set squared_error: 0.00010677705722628161, Train Set grad_norm: 5.885144673811737e-07, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2603468596935272, Test Set accuracy: 0.9359999895095825, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 2.5, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 6/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.9788458943367004, Train Set squared_error: 0.9771472811698914, Train Set grad_norm: 0.0669376328587532, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.7839999794960022, Test Set squared_error: 0.9803173542022705, Test Set accuracy: 0.7360000014305115, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.9788458943367004, Train Set squared_error: 0.9771472811698914, Train Set grad_norm: 0.0669376328587532, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.7839999794960022, Test Set squared_error: 0.9803173542022705, Test Set accuracy: 0.7360000014305115, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]WARNING:e0_loss_pairs_gpt:Method diverged at 4/1000. Exiting optimization loop.
+
+torch_sgd:   0%|          | 4/1000 [00:00<00:07, 134.91it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: nan, Train Set squared_error: nan, Train Set grad_norm: nan, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.0, Test Set squared_error: nan, Test Set accuracy: 0.0, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 7/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.512255072593689, Train Set squared_error: 1.0211567878723145, Train Set grad_norm: 0.016810355708003044, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.2280000001192093, Test Set squared_error: 1.0187569856643677, Test Set accuracy: 0.2680000066757202, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.512255072593689, Train Set squared_error: 1.0211567878723145, Train Set grad_norm: 0.016810355708003044, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.2280000001192093, Test Set squared_error: 1.0187569856643677, Test Set accuracy: 0.2680000066757202, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.047340232878923416, Train Set squared_error: 0.08571108430624008, Train Set grad_norm: 0.00028266297886148095, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.26640447974205017, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.04214050993323326, Train Set squared_error: 0.07490766048431396, Train Set grad_norm: 0.00016266356396954507, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.2626713812351227, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 124.83it/s]
+
+Train Set objective: 0.04036685451865196, Train Set squared_error: 0.0712970569729805, Train Set grad_norm: 0.00010539371578488499, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9520000219345093, Test Set squared_error: 0.2687263786792755, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 124.83it/s]
+
+Train Set objective: 0.020866474136710167, Train Set squared_error: 0.031538475304841995, Train Set grad_norm: 0.00020643515745177865, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2536720931529999, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 124.83it/s]
+
+Train Set objective: 0.011233212426304817, Train Set squared_error: 0.01114006619900465, Train Set grad_norm: 0.00026819470804184675, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25243380665779114, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 124.83it/s]
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 126.53it/s]
+
+Train Set objective: 0.00853909831494093, Train Set squared_error: 0.005395401269197464, Train Set grad_norm: 0.00015267630806192756, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2613603174686432, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 126.53it/s]
+
+Train Set objective: 0.008157968521118164, Train Set squared_error: 0.004804979078471661, Train Set grad_norm: 0.00017053821648005396, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.24456001818180084, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 126.53it/s]
+torch_sgd:   4%|▍         | 40/1000 [00:00<00:07, 129.26it/s]
+
+Train Set objective: 0.006825821474194527, Train Set squared_error: 0.002168170874938369, Train Set grad_norm: 9.24586784094572e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25294309854507446, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 40/1000 [00:00<00:07, 129.26it/s]
+
+Train Set objective: 0.006192055996507406, Train Set squared_error: 0.0010422716150060296, Train Set grad_norm: 3.94264206988737e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.24890850484371185, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 40/1000 [00:00<00:07, 129.26it/s]
+
+Train Set objective: 0.005971964448690414, Train Set squared_error: 0.0008232397958636284, Train Set grad_norm: 3.009040119650308e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25561198592185974, Test Set accuracy: 0.9120000004768372, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 40/1000 [00:00<00:07, 129.26it/s]
+torch_sgd:   5%|▌         | 53/1000 [00:00<00:07, 127.83it/s]
+
+Train Set objective: 0.005891674663871527, Train Set squared_error: 0.0008135170792229474, Train Set grad_norm: 3.34294127242174e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2496485561132431, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 53/1000 [00:00<00:07, 127.83it/s]
+
+Train Set objective: 0.006326875649392605, Train Set squared_error: 0.0018192989518865943, Train Set grad_norm: 0.00010969267168547958, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2503661513328552, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 53/1000 [00:00<00:07, 127.83it/s]
+
+Train Set objective: 0.006397305056452751, Train Set squared_error: 0.002080166945233941, Train Set grad_norm: 9.530675743008032e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.24961340427398682, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 53/1000 [00:00<00:07, 127.83it/s]
+torch_sgd:   7%|▋         | 67/1000 [00:00<00:07, 128.17it/s]
+
+Train Set objective: 0.006154332309961319, Train Set squared_error: 0.001740193460136652, Train Set grad_norm: 9.176651656161994e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25195518136024475, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   7%|▋         | 67/1000 [00:00<00:07, 128.17it/s]
+
+Train Set objective: 0.005615705624222755, Train Set squared_error: 0.0007270416826941073, Train Set grad_norm: 3.525726788211614e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25083601474761963, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   7%|▋         | 67/1000 [00:00<00:07, 128.17it/s]
+torch_sgd:   8%|▊         | 80/1000 [00:00<00:07, 128.17it/s]
+
+Train Set objective: 0.005627202335745096, Train Set squared_error: 0.0008221889729611576, Train Set grad_norm: 3.72484719264321e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25331422686576843, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 80/1000 [00:00<00:07, 128.17it/s]
+
+Train Set objective: 0.006057623773813248, Train Set squared_error: 0.0017922383267432451, Train Set grad_norm: 9.7448835731484e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25267526507377625, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 80/1000 [00:00<00:07, 128.17it/s]
+
+Train Set objective: 0.006528066471219063, Train Set squared_error: 0.002821951173245907, Train Set grad_norm: 0.00011578345583984628, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2563278079032898, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 80/1000 [00:00<00:07, 128.17it/s]
+torch_sgd:   9%|▉         | 93/1000 [00:00<00:07, 128.52it/s]
+
+Train Set objective: 0.006808631122112274, Train Set squared_error: 0.003309595165774226, Train Set grad_norm: 0.00022520760830957443, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2649766802787781, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 93/1000 [00:00<00:07, 128.52it/s]
+
+Train Set objective: 0.00760225672274828, Train Set squared_error: 0.005056723486632109, Train Set grad_norm: 0.00029128685127943754, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2609011232852936, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 93/1000 [00:00<00:07, 128.52it/s]
+
+Train Set objective: 0.005120744928717613, Train Set squared_error: 0.00012753343617077917, Train Set grad_norm: 1.990365262827254e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2509799301624298, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 93/1000 [00:00<00:07, 128.52it/s]
+torch_sgd:  11%|█         | 106/1000 [00:00<00:07, 119.45it/s]
+
+Train Set objective: 0.0050828359089791775, Train Set squared_error: 9.843616862781346e-05, Train Set grad_norm: 1.8568096038507065e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.24989019334316254, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  11%|█         | 106/1000 [00:00<00:07, 119.45it/s]INFO:e0_loss_pairs_gpt:Termination criterion satisfied at iteration 111/1000. Exiting optimization loop.
+
+torch_sgd:  11%|█         | 111/1000 [00:00<00:07, 123.80it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: 0.005072909407317638, Train Set squared_error: 9.281707025365904e-05, Train Set grad_norm: 9.380896131006011e-07, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.24974454939365387, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 8/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 1.0228334665298462, Train Set squared_error: 1.0211567878723145, Train Set grad_norm: 0.06723183393478394, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.2280000001192093, Test Set squared_error: 1.0187569856643677, Test Set accuracy: 0.2680000066757202, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 1.0228334665298462, Train Set squared_error: 1.0211567878723145, Train Set grad_norm: 0.06723183393478394, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.2280000001192093, Test Set squared_error: 1.0187569856643677, Test Set accuracy: 0.2680000066757202, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: nan, Train Set squared_error: nan, Train Set grad_norm: nan, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.0, Test Set squared_error: nan, Test Set accuracy: 0.0, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]WARNING:e0_loss_pairs_gpt:Method diverged at 5/1000. Exiting optimization loop.
+
+torch_sgd:   0%|          | 5/1000 [00:00<00:07, 127.37it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: nan, Train Set squared_error: nan, Train Set grad_norm: nan, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.0, Test Set squared_error: nan, Test Set accuracy: 0.0, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 9/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.5006499290466309, Train Set squared_error: 0.9979251027107239, Train Set grad_norm: 0.016172442585229874, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.5519999861717224, Test Set squared_error: 1.000147819519043, Test Set accuracy: 0.5400000214576721, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.5006499290466309, Train Set squared_error: 0.9979251027107239, Train Set grad_norm: 0.016172442585229874, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.5519999861717224, Test Set squared_error: 1.000147819519043, Test Set accuracy: 0.5400000214576721, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.047730304300785065, Train Set squared_error: 0.08665849268436432, Train Set grad_norm: 0.00032112826011143625, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.25150927901268005, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.04173292592167854, Train Set squared_error: 0.07420643419027328, Train Set grad_norm: 0.00012302480172365904, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.2586236298084259, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 128.33it/s]
+
+Train Set objective: 0.04012442007660866, Train Set squared_error: 0.07096421718597412, Train Set grad_norm: 8.224851626437157e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.2605936527252197, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 128.33it/s]
+
+Train Set objective: 0.039728280156850815, Train Set squared_error: 0.0702882930636406, Train Set grad_norm: 6.859474524389952e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.26237523555755615, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 128.33it/s]
+
+Train Set objective: 0.039323270320892334, Train Set squared_error: 0.06959063559770584, Train Set grad_norm: 4.873131911153905e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.26023250818252563, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 128.33it/s]
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 124.20it/s]
+
+Train Set objective: 0.038976117968559265, Train Set squared_error: 0.06903421133756638, Train Set grad_norm: 4.309305950300768e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.26246094703674316, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 124.20it/s]
+
+Train Set objective: 0.039067380130290985, Train Set squared_error: 0.06935663521289825, Train Set grad_norm: 7.538896898040548e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9359999895095825, Test Set squared_error: 0.2642388939857483, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 124.20it/s]
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:08, 113.98it/s]
+
+Train Set objective: 0.038884494453668594, Train Set squared_error: 0.06909970194101334, Train Set grad_norm: 5.029231033404358e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9399999976158142, Test Set squared_error: 0.26663678884506226, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:08, 113.98it/s]
+
+Train Set objective: 0.038834091275930405, Train Set squared_error: 0.06911510229110718, Train Set grad_norm: 7.850248948670924e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9520000219345093, Test Set squared_error: 0.26404693722724915, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:08, 113.98it/s]
+
+Train Set objective: 0.01832510530948639, Train Set squared_error: 0.0269314032047987, Train Set grad_norm: 0.0003477239515632391, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.26554280519485474, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:08, 113.98it/s]
+torch_sgd:   5%|▌         | 51/1000 [00:00<00:08, 107.79it/s]
+
+Train Set objective: 0.010436898097395897, Train Set squared_error: 0.01022446621209383, Train Set grad_norm: 0.00027483224403113127, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2580462098121643, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 51/1000 [00:00<00:08, 107.79it/s]
+
+Train Set objective: 0.0076627228409051895, Train Set squared_error: 0.004375882912427187, Train Set grad_norm: 0.00012325453280936927, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2506566345691681, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 51/1000 [00:00<00:08, 107.79it/s]
+torch_sgd:   6%|▋         | 63/1000 [00:00<00:08, 109.39it/s]
+
+Train Set objective: 0.007597663439810276, Train Set squared_error: 0.004162612836807966, Train Set grad_norm: 0.00016503299411851913, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26710060238838196, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 63/1000 [00:00<00:08, 109.39it/s]
+
+Train Set objective: 0.006798060145229101, Train Set squared_error: 0.002612398937344551, Train Set grad_norm: 0.00011921946133952588, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2600255012512207, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 63/1000 [00:00<00:08, 109.39it/s]
+torch_sgd:   8%|▊         | 75/1000 [00:00<00:08, 110.56it/s]
+
+Train Set objective: 0.005855068564414978, Train Set squared_error: 0.0008814347675070167, Train Set grad_norm: 3.025934347533621e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26132717728614807, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 75/1000 [00:00<00:08, 110.56it/s]
+
+Train Set objective: 0.0065470910631120205, Train Set squared_error: 0.002313607605174184, Train Set grad_norm: 0.0001661935239098966, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2675955593585968, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 75/1000 [00:00<00:08, 110.56it/s]
+
+Train Set objective: 0.00613444484770298, Train Set squared_error: 0.0017515234649181366, Train Set grad_norm: 9.711924940347672e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25564315915107727, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 75/1000 [00:00<00:08, 110.56it/s]
+torch_sgd:   9%|▊         | 87/1000 [00:00<00:08, 111.20it/s]
+
+Train Set objective: 0.005960927810519934, Train Set squared_error: 0.0014645125484094024, Train Set grad_norm: 6.915089034009725e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2613324820995331, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   9%|▊         | 87/1000 [00:00<00:08, 111.20it/s]
+
+Train Set objective: 0.005674806423485279, Train Set squared_error: 0.0009929792722687125, Train Set grad_norm: 4.282827285351232e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2604455351829529, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   9%|▊         | 87/1000 [00:00<00:08, 111.20it/s]
+torch_sgd:  10%|▉         | 99/1000 [00:00<00:08, 109.10it/s]
+
+Train Set objective: 0.005709711462259293, Train Set squared_error: 0.0011737234890460968, Train Set grad_norm: 7.515832839999348e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2538139224052429, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|▉         | 99/1000 [00:00<00:08, 109.10it/s]
+
+Train Set objective: 0.005148733500391245, Train Set squared_error: 0.00010686142923077568, Train Set grad_norm: 1.3992112144478597e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25642845034599304, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|▉         | 99/1000 [00:00<00:08, 109.10it/s]
+
+Train Set objective: 0.005119115114212036, Train Set squared_error: 0.00010139980440726504, Train Set grad_norm: 1.550400384076056e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25559622049331665, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|▉         | 99/1000 [00:00<00:08, 109.10it/s]
+torch_sgd:  11%|█         | 112/1000 [00:00<00:07, 112.49it/s]
+
+Train Set objective: 0.005092814564704895, Train Set squared_error: 0.00010495020251255482, Train Set grad_norm: 1.4368694110089564e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25526031851768494, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  11%|█         | 112/1000 [00:01<00:07, 112.49it/s]
+
+Train Set objective: 0.00507323257625103, Train Set squared_error: 0.00011848118447232991, Train Set grad_norm: 2.1994840153638506e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25422772765159607, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  11%|█         | 112/1000 [00:01<00:07, 112.49it/s]
+torch_sgd:  12%|█▎        | 125/1000 [00:01<00:07, 116.55it/s]
+
+Train Set objective: 0.0050476714968681335, Train Set squared_error: 0.00010579858644632623, Train Set grad_norm: 1.303417434428411e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2546972632408142, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  12%|█▎        | 125/1000 [00:01<00:07, 116.55it/s]
+
+Train Set objective: 0.005036048591136932, Train Set squared_error: 0.0001225554005941376, Train Set grad_norm: 3.2809728054417064e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25462478399276733, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  12%|█▎        | 125/1000 [00:01<00:07, 116.55it/s]
+
+Train Set objective: 0.005022517405450344, Train Set squared_error: 0.00013427725934889168, Train Set grad_norm: 3.251606358389836e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25518789887428284, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  12%|█▎        | 125/1000 [00:01<00:07, 116.55it/s]
+torch_sgd:  14%|█▎        | 137/1000 [00:01<00:07, 117.18it/s]
+
+Train Set objective: 0.004996392410248518, Train Set squared_error: 0.00012494302063714713, Train Set grad_norm: 2.1154382920940407e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2541181445121765, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  14%|█▎        | 137/1000 [00:01<00:07, 117.18it/s]
+
+Train Set objective: 0.0049872309900820255, Train Set squared_error: 0.00013016337470617145, Train Set grad_norm: 3.287545951025095e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2539058327674866, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  14%|█▎        | 137/1000 [00:01<00:07, 117.18it/s]
+torch_sgd:  15%|█▌        | 150/1000 [00:01<00:07, 120.48it/s]
+
+Train Set objective: 0.00496919360011816, Train Set squared_error: 0.00012081828026566654, Train Set grad_norm: 2.205756118200952e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2537347376346588, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  15%|█▌        | 150/1000 [00:01<00:07, 120.48it/s]
+
+Train Set objective: 0.004973896779119968, Train Set squared_error: 0.00015524568152613938, Train Set grad_norm: 5.818634235765785e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2544291317462921, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  15%|█▌        | 150/1000 [00:01<00:07, 120.48it/s]
+
+Train Set objective: 0.004944693762809038, Train Set squared_error: 0.00012438751582521945, Train Set grad_norm: 2.697064701351337e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2540273070335388, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  15%|█▌        | 150/1000 [00:01<00:07, 120.48it/s]
+torch_sgd:  16%|█▋        | 163/1000 [00:01<00:07, 119.02it/s]
+
+Train Set objective: 0.004938817583024502, Train Set squared_error: 0.00013509504788089544, Train Set grad_norm: 3.540238822097308e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2542218863964081, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  16%|█▋        | 163/1000 [00:01<00:07, 119.02it/s]
+
+Train Set objective: 0.004924492444843054, Train Set squared_error: 0.00013429232058115304, Train Set grad_norm: 3.2336254207621096e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2533532679080963, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  16%|█▋        | 163/1000 [00:01<00:07, 119.02it/s]
+
+Train Set objective: 0.004914767574518919, Train Set squared_error: 0.00013415755529422313, Train Set grad_norm: 4.1273133319919e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2525941729545593, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  16%|█▋        | 163/1000 [00:01<00:07, 119.02it/s]
+torch_sgd:  18%|█▊        | 176/1000 [00:01<00:06, 121.48it/s]
+
+Train Set objective: 0.00490277074277401, Train Set squared_error: 0.0001357333967462182, Train Set grad_norm: 3.0735627660760656e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2532666325569153, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  18%|█▊        | 176/1000 [00:01<00:06, 121.48it/s]
+
+Train Set objective: 0.004896944388747215, Train Set squared_error: 0.00013172051694709808, Train Set grad_norm: 2.7437347398517886e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2529871463775635, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  18%|█▊        | 176/1000 [00:01<00:06, 121.48it/s]
+torch_sgd:  19%|█▉        | 189/1000 [00:01<00:06, 122.74it/s]
+
+Train Set objective: 0.00488984165713191, Train Set squared_error: 0.00013314717216417193, Train Set grad_norm: 3.094548446824774e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2524184584617615, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  19%|█▉        | 189/1000 [00:01<00:06, 122.74it/s]
+
+Train Set objective: 0.004890838637948036, Train Set squared_error: 0.00014832727902103215, Train Set grad_norm: 4.441116743691964e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2532857358455658, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  19%|█▉        | 189/1000 [00:01<00:06, 122.74it/s]
+
+Train Set objective: 0.0048684896901249886, Train Set squared_error: 0.00012665036774706095, Train Set grad_norm: 2.3761162992741447e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2526201605796814, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 2.5, num_backtracks: 0,
+
+torch_sgd:  19%|█▉        | 189/1000 [00:01<00:06, 122.74it/s]
+torch_sgd:  20%|██        | 202/1000 [00:01<00:06, 122.72it/s]INFO:e0_loss_pairs_gpt:Termination criterion satisfied at iteration 202/1000. Exiting optimization loop.
+
+torch_sgd:  20%|██        | 202/1000 [00:01<00:06, 116.97it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: 0.004850597120821476, Train Set squared_error: 9.68908061622642e-05, Train Set grad_norm: 5.685488417839224e-07, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25274500250816345, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 2.5, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 10/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.9996125102043152, Train Set squared_error: 0.9979251027107239, Train Set grad_norm: 0.0646895095705986, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.5519999861717224, Test Set squared_error: 1.000147819519043, Test Set accuracy: 0.5400000214576721, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.9996125102043152, Train Set squared_error: 0.9979251027107239, Train Set grad_norm: 0.0646895095705986, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.5519999861717224, Test Set squared_error: 1.000147819519043, Test Set accuracy: 0.5400000214576721, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: nan, Train Set squared_error: nan, Train Set grad_norm: nan, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.0, Test Set squared_error: nan, Test Set accuracy: 0.0, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]WARNING:e0_loss_pairs_gpt:Method diverged at 5/1000. Exiting optimization loop.
+
+torch_sgd:   0%|          | 5/1000 [00:00<00:07, 129.01it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: nan, Train Set squared_error: nan, Train Set grad_norm: nan, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.0, Test Set squared_error: nan, Test Set accuracy: 0.0, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 11/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.5132184028625488, Train Set squared_error: 1.0230802297592163, Train Set grad_norm: 0.016914987936615944, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.1720000058412552, Test Set squared_error: 1.0196095705032349, Test Set accuracy: 0.21199999749660492, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.5132184028625488, Train Set squared_error: 1.0230802297592163, Train Set grad_norm: 0.016914987936615944, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.1720000058412552, Test Set squared_error: 1.0196095705032349, Test Set accuracy: 0.21199999749660492, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.04419608786702156, Train Set squared_error: 0.0793328732252121, Train Set grad_norm: 0.00022169826843310148, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9520000219345093, Test Set squared_error: 0.24869196116924286, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.016825180500745773, Train Set squared_error: 0.022593997418880463, Train Set grad_norm: 0.00035263257450424135, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.247734934091568, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 126.27it/s]
+
+Train Set objective: 0.011939387768507004, Train Set squared_error: 0.012140155769884586, Train Set grad_norm: 0.0003478438302408904, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.24089376628398895, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 126.27it/s]
+
+Train Set objective: 0.008686891756951809, Train Set squared_error: 0.005471129436045885, Train Set grad_norm: 0.000253706966759637, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25612789392471313, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 126.27it/s]
+
+Train Set objective: 0.007238523103296757, Train Set squared_error: 0.002640604507178068, Train Set grad_norm: 0.00010505625687073916, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25285768508911133, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 126.27it/s]
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 123.60it/s]
+
+Train Set objective: 0.006557496730238199, Train Set squared_error: 0.0014370239805430174, Train Set grad_norm: 5.8908142818836495e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2505679726600647, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 123.60it/s]
+
+Train Set objective: 0.006340300664305687, Train Set squared_error: 0.0011488416930660605, Train Set grad_norm: 5.5831216741353273e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26101142168045044, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 123.60it/s]
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 123.79it/s]
+
+Train Set objective: 0.006368676200509071, Train Set squared_error: 0.0014635694678872824, Train Set grad_norm: 5.6046257668640465e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26094770431518555, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 123.79it/s]
+
+Train Set objective: 0.006357821170240641, Train Set squared_error: 0.0016293158987537026, Train Set grad_norm: 7.236681994982064e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25852668285369873, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 123.79it/s]
+
+Train Set objective: 0.0070634339936077595, Train Set squared_error: 0.0031366085167974234, Train Set grad_norm: 0.00013781903544440866, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25651347637176514, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 123.79it/s]
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 122.41it/s]
+
+Train Set objective: 0.005980576388537884, Train Set squared_error: 0.0011503647547215223, Train Set grad_norm: 5.996629988658242e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2595623731613159, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 122.41it/s]
+
+Train Set objective: 0.0062082260847091675, Train Set squared_error: 0.0016603975091129541, Train Set grad_norm: 0.0001035667082760483, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2606808841228485, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 122.41it/s]
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 124.08it/s]
+
+Train Set objective: 0.00600598705932498, Train Set squared_error: 0.001378683722577989, Train Set grad_norm: 7.560991798527539e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2525995671749115, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 124.08it/s]
+
+Train Set objective: 0.006874619983136654, Train Set squared_error: 0.003207024885341525, Train Set grad_norm: 0.00015568560047540814, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2574935555458069, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 124.08it/s]
+
+Train Set objective: 0.01352706365287304, Train Set squared_error: 0.016663450747728348, Train Set grad_norm: 0.0009811569470912218, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2510455846786499, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 124.08it/s]
+torch_sgd:   8%|▊         | 78/1000 [00:00<00:07, 125.99it/s]
+
+Train Set objective: 0.006490105763077736, Train Set squared_error: 0.0024102951865643263, Train Set grad_norm: 0.00011760424240492284, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2598132789134979, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 78/1000 [00:00<00:07, 125.99it/s]
+
+Train Set objective: 0.00585161941125989, Train Set squared_error: 0.0012515827547758818, Train Set grad_norm: 5.446213253890164e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2576373517513275, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 78/1000 [00:00<00:07, 125.99it/s]
+
+Train Set objective: 0.005592541769146919, Train Set squared_error: 0.0008097559912130237, Train Set grad_norm: 4.6727094741072506e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2598934769630432, Test Set accuracy: 0.9120000004768372, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 78/1000 [00:00<00:07, 125.99it/s]
+torch_sgd:   9%|▉         | 91/1000 [00:00<00:07, 126.62it/s]
+
+Train Set objective: 0.005680270027369261, Train Set squared_error: 0.0011011384194716811, Train Set grad_norm: 5.3445270168595016e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2552289664745331, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 91/1000 [00:00<00:07, 126.62it/s]
+
+Train Set objective: 0.006395501084625721, Train Set squared_error: 0.0026111463084816933, Train Set grad_norm: 0.00010221470438409597, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.256052702665329, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 91/1000 [00:00<00:07, 126.62it/s]
+torch_sgd:  10%|█         | 104/1000 [00:00<00:07, 124.51it/s]
+
+Train Set objective: 0.0051523358561098576, Train Set squared_error: 0.00015250465366989374, Train Set grad_norm: 3.6393898881215136e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2554008960723877, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|█         | 104/1000 [00:00<00:07, 124.51it/s]
+
+Train Set objective: 0.005105526186525822, Train Set squared_error: 0.00011681959585985169, Train Set grad_norm: 2.888896233343985e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2565793991088867, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|█         | 104/1000 [00:00<00:07, 124.51it/s]
+
+Train Set objective: 0.005070434417575598, Train Set squared_error: 9.30151654756628e-05, Train Set grad_norm: 1.5732331348772277e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25568798184394836, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|█         | 104/1000 [00:00<00:07, 124.51it/s]
+torch_sgd:  12%|█▏        | 117/1000 [00:00<00:07, 123.85it/s]
+
+Train Set objective: 0.005042765289545059, Train Set squared_error: 9.089695231523365e-05, Train Set grad_norm: 1.0089180477734772e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.25514325499534607, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  12%|█▏        | 117/1000 [00:00<00:07, 123.85it/s]INFO:e0_loss_pairs_gpt:Termination criterion satisfied at iteration 121/1000. Exiting optimization loop.
+
+torch_sgd:  12%|█▏        | 121/1000 [00:00<00:07, 123.80it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: 0.005038091912865639, Train Set squared_error: 9.470163058722392e-05, Train Set grad_norm: 8.500212516082684e-07, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2549733519554138, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 12/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 1.0247585773468018, Train Set squared_error: 1.0230802297592163, Train Set grad_norm: 0.06764958798885345, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.1720000058412552, Test Set squared_error: 1.0196095705032349, Test Set accuracy: 0.21199999749660492, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 1.0247585773468018, Train Set squared_error: 1.0230802297592163, Train Set grad_norm: 0.06764958798885345, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.1720000058412552, Test Set squared_error: 1.0196095705032349, Test Set accuracy: 0.21199999749660492, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: nan, Train Set squared_error: nan, Train Set grad_norm: nan, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.0, Test Set squared_error: nan, Test Set accuracy: 0.0, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]WARNING:e0_loss_pairs_gpt:Method diverged at 5/1000. Exiting optimization loop.
+
+torch_sgd:   0%|          | 5/1000 [00:00<00:07, 127.71it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: nan, Train Set squared_error: nan, Train Set grad_norm: nan, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.0, Test Set squared_error: nan, Test Set accuracy: 0.0, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 13/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.4924464523792267, Train Set squared_error: 0.981525182723999, Train Set grad_norm: 0.016066262498497963, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.7519999742507935, Test Set squared_error: 0.980569064617157, Test Set accuracy: 0.7519999742507935, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.4924464523792267, Train Set squared_error: 0.981525182723999, Train Set grad_norm: 0.016066262498497963, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.7519999742507935, Test Set squared_error: 0.980569064617157, Test Set accuracy: 0.7519999742507935, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.04438203573226929, Train Set squared_error: 0.07963043451309204, Train Set grad_norm: 0.0003351904742885381, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9679999947547913, Test Set squared_error: 0.2621195614337921, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.018925804644823074, Train Set squared_error: 0.026661882176995277, Train Set grad_norm: 0.0005848552100360394, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2654588520526886, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 125.54it/s]
+
+Train Set objective: 0.010695047676563263, Train Set squared_error: 0.009687083773314953, Train Set grad_norm: 0.0001230511988978833, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2606496810913086, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 125.54it/s]
+
+Train Set objective: 0.009926959872245789, Train Set squared_error: 0.008082407526671886, Train Set grad_norm: 0.0001387189404340461, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2573692202568054, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 125.54it/s]
+
+Train Set objective: 0.008667354471981525, Train Set squared_error: 0.005670389160513878, Train Set grad_norm: 6.885267794132233e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25597134232521057, Test Set accuracy: 0.9359999895095825, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 125.54it/s]
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 125.99it/s]
+
+Train Set objective: 0.00835542380809784, Train Set squared_error: 0.005292053800076246, Train Set grad_norm: 3.736485814442858e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2519339919090271, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 125.99it/s]
+
+Train Set objective: 0.00830454844981432, Train Set squared_error: 0.005338017828762531, Train Set grad_norm: 7.826406363165006e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.26084092259407043, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 125.99it/s]
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:08, 116.92it/s]
+
+Train Set objective: 0.007861609570682049, Train Set squared_error: 0.004718285985291004, Train Set grad_norm: 2.7875421437784098e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25339972972869873, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:08, 116.92it/s]
+
+Train Set objective: 0.008003823459148407, Train Set squared_error: 0.005179617553949356, Train Set grad_norm: 3.248853317927569e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2560226321220398, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:08, 116.92it/s]
+
+Train Set objective: 0.00794445164501667, Train Set squared_error: 0.005172337871044874, Train Set grad_norm: 7.402644405374303e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2557690441608429, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:08, 116.92it/s]
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 120.95it/s]
+
+Train Set objective: 0.007900023832917213, Train Set squared_error: 0.005197589751332998, Train Set grad_norm: 6.274355837376788e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25646135210990906, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 120.95it/s]
+
+Train Set objective: 0.007790982723236084, Train Set squared_error: 0.005166881252080202, Train Set grad_norm: 5.5784643336664885e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25511083006858826, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 120.95it/s]
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 122.32it/s]
+
+Train Set objective: 0.007935783825814724, Train Set squared_error: 0.005504727363586426, Train Set grad_norm: 6.567953823832795e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2568269670009613, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 122.32it/s]
+
+Train Set objective: 0.007912915199995041, Train Set squared_error: 0.005564412102103233, Train Set grad_norm: 7.03016048646532e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25724315643310547, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 122.32it/s]
+
+Train Set objective: 0.007657779846340418, Train Set squared_error: 0.005144056398421526, Train Set grad_norm: 5.186394992051646e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25125381350517273, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 122.32it/s]
+torch_sgd:   8%|▊         | 79/1000 [00:00<00:07, 125.52it/s]
+
+Train Set objective: 0.008479560725390911, Train Set squared_error: 0.0068807038478553295, Train Set grad_norm: 0.00016232897178269923, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25480881333351135, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 79/1000 [00:00<00:07, 125.52it/s]
+
+Train Set objective: 0.007592098321765661, Train Set squared_error: 0.00508921267464757, Train Set grad_norm: 4.98461231472902e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2557174563407898, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 79/1000 [00:00<00:07, 125.52it/s]
+
+Train Set objective: 0.007578974589705467, Train Set squared_error: 0.005143723916262388, Train Set grad_norm: 4.799174712388776e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25437307357788086, Test Set accuracy: 0.9359999895095825, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 79/1000 [00:00<00:07, 125.52it/s]
+torch_sgd:   9%|▉         | 92/1000 [00:00<00:07, 126.24it/s]
+
+Train Set objective: 0.007890261709690094, Train Set squared_error: 0.005833601579070091, Train Set grad_norm: 0.00011238163278903812, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.24952007830142975, Test Set accuracy: 0.9440000057220459, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 92/1000 [00:00<00:07, 126.24it/s]
+
+Train Set objective: 0.007841390557587147, Train Set squared_error: 0.00577483931556344, Train Set grad_norm: 6.670524453511462e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25931239128112793, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 92/1000 [00:00<00:07, 126.24it/s]
+torch_sgd:  10%|█         | 105/1000 [00:00<00:07, 121.02it/s]
+
+Train Set objective: 0.0069833192974328995, Train Set squared_error: 0.004117100965231657, Train Set grad_norm: 3.3224941944354214e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25326380133628845, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|█         | 105/1000 [00:00<00:07, 121.02it/s]
+
+Train Set objective: 0.006952554918825626, Train Set squared_error: 0.004095919895917177, Train Set grad_norm: 2.779254373308504e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2526223063468933, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|█         | 105/1000 [00:00<00:07, 121.02it/s]INFO:e0_loss_pairs_gpt:Termination criterion satisfied at iteration 114/1000. Exiting optimization loop.
+
+torch_sgd:  11%|█▏        | 114/1000 [00:00<00:07, 120.21it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: 0.006926557049155235, Train Set squared_error: 0.00408618338406086, Train Set grad_norm: 9.867065955404541e-07, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2517862915992737, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 14/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.9832090139389038, Train Set squared_error: 0.981525182723999, Train Set grad_norm: 0.06427131593227386, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.7519999742507935, Test Set squared_error: 0.980569064617157, Test Set accuracy: 0.7519999742507935, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.9832090139389038, Train Set squared_error: 0.981525182723999, Train Set grad_norm: 0.06427131593227386, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.7519999742507935, Test Set squared_error: 0.980569064617157, Test Set accuracy: 0.7519999742507935, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: inf, Train Set squared_error: inf, Train Set grad_norm: inf, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.5199999809265137, Test Set squared_error: inf, Test Set accuracy: 0.5440000295639038, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]WARNING:e0_loss_pairs_gpt:Method diverged at 5/1000. Exiting optimization loop.
+
+torch_sgd:   0%|          | 5/1000 [00:00<00:10, 98.75it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: inf, Train Set squared_error: inf, Train Set grad_norm: inf, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.5199999809265137, Test Set squared_error: inf, Test Set accuracy: 0.5440000295639038, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 15/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.5029477477073669, Train Set squared_error: 1.0024688243865967, Train Set grad_norm: 0.017178896814584732, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.47600001096725464, Test Set squared_error: 1.002440094947815, Test Set accuracy: 0.4440000057220459, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.5029477477073669, Train Set squared_error: 1.0024688243865967, Train Set grad_norm: 0.017178896814584732, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.47600001096725464, Test Set squared_error: 1.002440094947815, Test Set accuracy: 0.4440000057220459, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.0494784377515316, Train Set squared_error: 0.09023386240005493, Train Set grad_norm: 0.0006183467339724302, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.2611338496208191, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.042619600892066956, Train Set squared_error: 0.07600907236337662, Train Set grad_norm: 0.00020986769231967628, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.2519420087337494, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 126.96it/s]
+
+Train Set objective: 0.04026844725012779, Train Set squared_error: 0.07119615375995636, Train Set grad_norm: 0.00010960572399199009, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.2541322410106659, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 126.96it/s]
+
+Train Set objective: 0.039699703454971313, Train Set squared_error: 0.0701100081205368, Train Set grad_norm: 7.150149758672342e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9359999895095825, Test Set squared_error: 0.2566637694835663, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 126.96it/s]
+
+Train Set objective: 0.03890516981482506, Train Set squared_error: 0.06863215565681458, Train Set grad_norm: 6.0845988627988845e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9520000219345093, Test Set squared_error: 0.2579859495162964, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 126.96it/s]
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 125.78it/s]
+
+Train Set objective: 0.015951240435242653, Train Set squared_error: 0.02143700048327446, Train Set grad_norm: 0.0001757904828991741, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9919999837875366, Test Set squared_error: 0.2530190348625183, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 125.78it/s]
+
+Train Set objective: 0.010963823646306992, Train Set squared_error: 0.010843335650861263, Train Set grad_norm: 0.0001744801556924358, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2582256495952606, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 125.78it/s]
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 127.11it/s]
+
+Train Set objective: 0.009660090319812298, Train Set squared_error: 0.008087318390607834, Train Set grad_norm: 0.00014958047540858388, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25168105959892273, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 127.11it/s]
+
+Train Set objective: 0.008369049057364464, Train Set squared_error: 0.005634210538119078, Train Set grad_norm: 4.9840113206300884e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25039562582969666, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 127.11it/s]
+
+Train Set objective: 0.007941212505102158, Train Set squared_error: 0.004860697314143181, Train Set grad_norm: 3.023503813892603e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2493826150894165, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 127.11it/s]
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 126.53it/s]
+
+Train Set objective: 0.007849417626857758, Train Set squared_error: 0.00490460405126214, Train Set grad_norm: 3.480676969047636e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2451527863740921, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 126.53it/s]
+
+Train Set objective: 0.00794505700469017, Train Set squared_error: 0.005172232165932655, Train Set grad_norm: 5.564973980654031e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2514847218990326, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 126.53it/s]
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 122.08it/s]
+
+Train Set objective: 0.007648230530321598, Train Set squared_error: 0.004709160421043634, Train Set grad_norm: 2.5343771994812414e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.24933134019374847, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 122.08it/s]
+
+Train Set objective: 0.00748398108407855, Train Set squared_error: 0.0045691304840147495, Train Set grad_norm: 2.19705470954068e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.24754953384399414, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 122.08it/s]
+
+Train Set objective: 0.007334170397371054, Train Set squared_error: 0.004406815394759178, Train Set grad_norm: 1.498755591455847e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2492678463459015, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 122.08it/s]
+torch_sgd:   8%|▊         | 78/1000 [00:00<00:07, 123.50it/s]
+
+Train Set objective: 0.007389570586383343, Train Set squared_error: 0.004608697257936001, Train Set grad_norm: 2.5461295081186108e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.24742089211940765, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 78/1000 [00:00<00:07, 123.50it/s]
+
+Train Set objective: 0.007489410694688559, Train Set squared_error: 0.004862814676016569, Train Set grad_norm: 4.1709783545229584e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25035756826400757, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 78/1000 [00:00<00:07, 123.50it/s]
+
+Train Set objective: 0.0077968258410692215, Train Set squared_error: 0.005571936722844839, Train Set grad_norm: 7.19691815902479e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25035813450813293, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 78/1000 [00:00<00:07, 123.50it/s]
+torch_sgd:   9%|▉         | 91/1000 [00:00<00:07, 122.66it/s]
+
+Train Set objective: 0.007877686992287636, Train Set squared_error: 0.005817938130348921, Train Set grad_norm: 9.853681694949046e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25754454731941223, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 91/1000 [00:00<00:07, 122.66it/s]
+
+Train Set objective: 0.01013205386698246, Train Set squared_error: 0.010319081135094166, Train Set grad_norm: 0.0003836462274193764, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.24690653383731842, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 91/1000 [00:00<00:07, 122.66it/s]
+torch_sgd:  10%|█         | 104/1000 [00:00<00:07, 122.69it/s]
+
+Train Set objective: 0.007041165605187416, Train Set squared_error: 0.004133245442062616, Train Set grad_norm: 2.5095330329349963e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2503364384174347, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|█         | 104/1000 [00:00<00:07, 122.69it/s]
+
+Train Set objective: 0.006991442758589983, Train Set squared_error: 0.004084503743797541, Train Set grad_norm: 1.5745632708785706e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2513037323951721, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|█         | 104/1000 [00:00<00:07, 122.69it/s]INFO:e0_loss_pairs_gpt:Termination criterion satisfied at iteration 111/1000. Exiting optimization loop.
+
+torch_sgd:  11%|█         | 111/1000 [00:00<00:07, 123.37it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: 0.006981058046221733, Train Set squared_error: 0.004081056918948889, Train Set grad_norm: 8.797987334219215e-07, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.25043830275535583, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 16/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 1.0041821002960205, Train Set squared_error: 1.0024688243865967, Train Set grad_norm: 0.06871349364519119, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.47600001096725464, Test Set squared_error: 1.002440094947815, Test Set accuracy: 0.4440000057220459, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 1.0041821002960205, Train Set squared_error: 1.0024688243865967, Train Set grad_norm: 0.06871349364519119, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.47600001096725464, Test Set squared_error: 1.002440094947815, Test Set accuracy: 0.4440000057220459, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]WARNING:e0_loss_pairs_gpt:Method diverged at 2/1000. Exiting optimization loop.
+
+torch_sgd:   0%|          | 2/1000 [00:00<00:06, 150.04it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: 1.191400219690926e+17, Train Set squared_error: 1.191400219690926e+17, Train Set grad_norm: 6.003699462322399e+25, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.06400000303983688, Test Set squared_error: 1.02553734445269e+17, Test Set accuracy: 0.06800000369548798, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 17/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.49986889958381653, Train Set squared_error: 0.9963088035583496, Train Set grad_norm: 0.016518350690603256, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.5559999942779541, Test Set squared_error: 0.9950059652328491, Test Set accuracy: 0.5759999752044678, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.49986889958381653, Train Set squared_error: 0.9963088035583496, Train Set grad_norm: 0.016518350690603256, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.5559999942779541, Test Set squared_error: 0.9950059652328491, Test Set accuracy: 0.5759999752044678, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.046963587403297424, Train Set squared_error: 0.08483971655368805, Train Set grad_norm: 0.00031099296757020056, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.25978416204452515, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.04196157306432724, Train Set squared_error: 0.07450921088457108, Train Set grad_norm: 0.00014579907292500138, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9559999704360962, Test Set squared_error: 0.253262460231781, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+torch_sgd:   1%|          | 12/1000 [00:00<00:08, 115.01it/s]
+
+Train Set objective: 0.020523857325315475, Train Set squared_error: 0.03036568872630596, Train Set grad_norm: 0.0003181812644470483, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9919999837875366, Test Set squared_error: 0.24856489896774292, Test Set accuracy: 0.9279999732971191, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|          | 12/1000 [00:00<00:08, 115.01it/s]
+
+Train Set objective: 0.013339652679860592, Train Set squared_error: 0.015247732400894165, Train Set grad_norm: 0.00029607530450448394, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2506371736526489, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|          | 12/1000 [00:00<00:08, 115.01it/s]
+torch_sgd:   2%|▎         | 25/1000 [00:00<00:08, 117.30it/s]
+
+Train Set objective: 0.009676408022642136, Train Set squared_error: 0.007687271106988192, Train Set grad_norm: 8.133139635901898e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2545287013053894, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   2%|▎         | 25/1000 [00:00<00:08, 117.30it/s]
+
+Train Set objective: 0.009091999381780624, Train Set squared_error: 0.006464030127972364, Train Set grad_norm: 8.864248229656368e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.26962143182754517, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   2%|▎         | 25/1000 [00:00<00:08, 117.30it/s]
+
+Train Set objective: 0.008440373465418816, Train Set squared_error: 0.005349591840058565, Train Set grad_norm: 4.989443186786957e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.26614829897880554, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   2%|▎         | 25/1000 [00:00<00:08, 117.30it/s]
+torch_sgd:   4%|▍         | 38/1000 [00:00<00:08, 120.01it/s]
+
+Train Set objective: 0.00811717752367258, Train Set squared_error: 0.004897661507129669, Train Set grad_norm: 3.4986940590897575e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2657235860824585, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 38/1000 [00:00<00:08, 120.01it/s]
+
+Train Set objective: 0.008229340426623821, Train Set squared_error: 0.005334608722478151, Train Set grad_norm: 7.331633241847157e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2685285210609436, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 38/1000 [00:00<00:08, 120.01it/s]
+
+Train Set objective: 0.007788870483636856, Train Set squared_error: 0.004628448747098446, Train Set grad_norm: 2.1732030290877447e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2664973735809326, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 38/1000 [00:00<00:08, 120.01it/s]
+torch_sgd:   5%|▌         | 51/1000 [00:00<00:07, 120.32it/s]
+
+Train Set objective: 0.0077280448749661446, Train Set squared_error: 0.004718327429145575, Train Set grad_norm: 2.8055150323780254e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.26658979058265686, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 51/1000 [00:00<00:07, 120.32it/s]
+
+Train Set objective: 0.008317556232213974, Train Set squared_error: 0.005927884951233864, Train Set grad_norm: 0.00013060674245934933, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2697064280509949, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 51/1000 [00:00<00:07, 120.32it/s]
+torch_sgd:   6%|▋         | 64/1000 [00:00<00:08, 114.27it/s]
+
+Train Set objective: 0.007804617285728455, Train Set squared_error: 0.005062045529484749, Train Set grad_norm: 4.8411882744403556e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2687821686267853, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 64/1000 [00:00<00:08, 114.27it/s]
+
+Train Set objective: 0.007927431724965572, Train Set squared_error: 0.005403225775808096, Train Set grad_norm: 7.172043842729181e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2684327960014343, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 64/1000 [00:00<00:08, 114.27it/s]
+
+Train Set objective: 0.007704343646764755, Train Set squared_error: 0.005069797392934561, Train Set grad_norm: 5.108101322548464e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2645576298236847, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 64/1000 [00:00<00:08, 114.27it/s]
+torch_sgd:   8%|▊         | 76/1000 [00:00<00:08, 113.58it/s]
+
+Train Set objective: 0.007826508954167366, Train Set squared_error: 0.0054118758998811245, Train Set grad_norm: 6.40060388832353e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.26768916845321655, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 76/1000 [00:00<00:08, 113.58it/s]
+
+Train Set objective: 0.00799177773296833, Train Set squared_error: 0.005801032297313213, Train Set grad_norm: 9.067918290384114e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2672055959701538, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 76/1000 [00:00<00:08, 113.58it/s]
+torch_sgd:   9%|▉         | 88/1000 [00:00<00:07, 114.62it/s]
+
+Train Set objective: 0.008387194015085697, Train Set squared_error: 0.00658445106819272, Train Set grad_norm: 0.00015510049706790596, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.27029919624328613, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 88/1000 [00:00<00:07, 114.62it/s]
+
+Train Set objective: 0.007555224001407623, Train Set squared_error: 0.005033107940107584, Train Set grad_norm: 3.373188155819662e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.26529809832572937, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 88/1000 [00:00<00:07, 114.62it/s]
+torch_sgd:  10%|█         | 100/1000 [00:00<00:07, 115.38it/s]
+
+Train Set objective: 0.00743208359926939, Train Set squared_error: 0.004871766548603773, Train Set grad_norm: 2.8952519642189145e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.26840466260910034, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|█         | 100/1000 [00:00<00:07, 115.38it/s]
+
+Train Set objective: 0.007021232973784208, Train Set squared_error: 0.004086424130946398, Train Set grad_norm: 1.2380251064314507e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.2685531675815582, Test Set accuracy: 0.9079999923706055, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|█         | 100/1000 [00:00<00:07, 115.38it/s]
+
+Train Set objective: 0.0069957878440618515, Train Set squared_error: 0.004094860982149839, Train Set grad_norm: 2.827166554197902e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.266853928565979, Test Set accuracy: 0.9079999923706055, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|█         | 100/1000 [00:00<00:07, 115.38it/s]INFO:e0_loss_pairs_gpt:Termination criterion satisfied at iteration 112/1000. Exiting optimization loop.
+
+torch_sgd:  11%|█         | 112/1000 [00:00<00:07, 116.69it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: 0.006974436342716217, Train Set squared_error: 0.004077337682247162, Train Set grad_norm: 8.064419034781167e-07, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9959999918937683, Test Set squared_error: 0.26720306277275085, Test Set accuracy: 0.9079999923706055, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 18/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.9980233311653137, Train Set squared_error: 0.9963088035583496, Train Set grad_norm: 0.06607379764318466, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.5559999942779541, Test Set squared_error: 0.9950059652328491, Test Set accuracy: 0.5759999752044678, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.9980233311653137, Train Set squared_error: 0.9963088035583496, Train Set grad_norm: 0.06607379764318466, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.5559999942779541, Test Set squared_error: 0.9950059652328491, Test Set accuracy: 0.5759999752044678, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.18286611139774323, Train Set squared_error: 0.17549759149551392, Train Set grad_norm: 0.04050483554601669, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.3965805768966675, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]WARNING:e0_loss_pairs_gpt:Method diverged at 7/1000. Exiting optimization loop.
+
+torch_sgd:   1%|          | 7/1000 [00:00<00:09, 105.10it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: nan, Train Set squared_error: nan, Train Set grad_norm: nan, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.0, Test Set squared_error: nan, Test Set accuracy: 0.0, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 19/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.496366411447525, Train Set squared_error: 0.9893773794174194, Train Set grad_norm: 0.016044072806835175, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.6480000019073486, Test Set squared_error: 0.9927218556404114, Test Set accuracy: 0.6119999885559082, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.496366411447525, Train Set squared_error: 0.9893773794174194, Train Set grad_norm: 0.016044072806835175, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.6480000019073486, Test Set squared_error: 0.9927218556404114, Test Set accuracy: 0.6119999885559082, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.048590660095214844, Train Set squared_error: 0.08833034336566925, Train Set grad_norm: 0.00039203555206768215, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 0.2602892518043518, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.03963628038764, Train Set squared_error: 0.06992735713720322, Train Set grad_norm: 0.00013586920977104455, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9800000190734863, Test Set squared_error: 0.25838664174079895, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 128.84it/s]
+
+Train Set objective: 0.016309376806020737, Train Set squared_error: 0.02112235315144062, Train Set grad_norm: 0.0007667172467336059, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2805413603782654, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 128.84it/s]
+
+Train Set objective: 0.00907822884619236, Train Set squared_error: 0.006281317677348852, Train Set grad_norm: 0.00013027191744185984, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26628074049949646, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 128.84it/s]
+
+Train Set objective: 0.00792776606976986, Train Set squared_error: 0.003911841660737991, Train Set grad_norm: 0.00015542033361271024, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2730713188648224, Test Set accuracy: 0.9120000004768372, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   1%|▏         | 13/1000 [00:00<00:07, 128.84it/s]
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 127.44it/s]
+
+Train Set objective: 0.006846951320767403, Train Set squared_error: 0.0018846463644877076, Train Set grad_norm: 7.381830073427409e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26757290959358215, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 127.44it/s]
+
+Train Set objective: 0.006499435752630234, Train Set squared_error: 0.0013426176737993956, Train Set grad_norm: 7.124918920453638e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2647877335548401, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   3%|▎         | 26/1000 [00:00<00:07, 127.44it/s]
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 126.31it/s]
+
+Train Set objective: 0.00622874079272151, Train Set squared_error: 0.0009882099693641067, Train Set grad_norm: 4.9786747695179656e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26762354373931885, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 126.31it/s]
+
+Train Set objective: 0.00601958017796278, Train Set squared_error: 0.0008222530595958233, Train Set grad_norm: 3.1948402465786785e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2690619230270386, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 126.31it/s]
+
+Train Set objective: 0.00597371906042099, Train Set squared_error: 0.000908579328097403, Train Set grad_norm: 4.3646014091791585e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2649936378002167, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   4%|▍         | 39/1000 [00:00<00:07, 126.31it/s]
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 121.93it/s]
+
+Train Set objective: 0.0061205667443573475, Train Set squared_error: 0.001348537509329617, Train Set grad_norm: 4.592232653521933e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26935523748397827, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 121.93it/s]
+
+Train Set objective: 0.006448926404118538, Train Set squared_error: 0.002164834411814809, Train Set grad_norm: 0.00010122066305484623, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26947468519210815, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   5%|▌         | 52/1000 [00:00<00:07, 121.93it/s]
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 120.14it/s]
+
+Train Set objective: 0.006703222170472145, Train Set squared_error: 0.0027802828699350357, Train Set grad_norm: 0.00013308896450325847, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26932966709136963, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 120.14it/s]
+
+Train Set objective: 0.006625751033425331, Train Set squared_error: 0.0027505503967404366, Train Set grad_norm: 0.000141433542012237, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2671080231666565, Test Set accuracy: 0.9160000085830688, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 120.14it/s]
+
+Train Set objective: 0.005940860603004694, Train Set squared_error: 0.0014800350181758404, Train Set grad_norm: 8.011841418920085e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2646925151348114, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   6%|▋         | 65/1000 [00:00<00:07, 120.14it/s]
+torch_sgd:   8%|▊         | 78/1000 [00:00<00:08, 113.12it/s]
+
+Train Set objective: 0.006545692682266235, Train Set squared_error: 0.0026646777987480164, Train Set grad_norm: 0.00010971831216011196, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2682769000530243, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 78/1000 [00:00<00:08, 113.12it/s]
+
+Train Set objective: 0.00629607355222106, Train Set squared_error: 0.00221346621401608, Train Set grad_norm: 9.16368662728928e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.27049148082733154, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 78/1000 [00:00<00:08, 113.12it/s]
+
+Train Set objective: 0.0062649184837937355, Train Set squared_error: 0.002158260904252529, Train Set grad_norm: 0.00010228426253888756, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26714926958084106, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   8%|▊         | 78/1000 [00:00<00:08, 113.12it/s]
+torch_sgd:   9%|▉         | 91/1000 [00:00<00:07, 116.34it/s]
+
+Train Set objective: 0.007811754010617733, Train Set squared_error: 0.00534453708678484, Train Set grad_norm: 0.00031189899891614914, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2769010066986084, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 91/1000 [00:00<00:07, 116.34it/s]
+
+Train Set objective: 0.006036676466464996, Train Set squared_error: 0.0017940517282113433, Train Set grad_norm: 7.857031596358865e-05, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2677791118621826, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:   9%|▉         | 91/1000 [00:00<00:07, 116.34it/s]
+torch_sgd:  10%|█         | 104/1000 [00:00<00:07, 119.54it/s]
+
+Train Set objective: 0.005157900508493185, Train Set squared_error: 0.00011819144856417552, Train Set grad_norm: 2.3976433567440836e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2655460238456726, Test Set accuracy: 0.9200000166893005, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|█         | 104/1000 [00:00<00:07, 119.54it/s]
+
+Train Set objective: 0.005116309970617294, Train Set squared_error: 0.00010094149183714762, Train Set grad_norm: 1.268690311917453e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26516374945640564, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|█         | 104/1000 [00:00<00:07, 119.54it/s]
+
+Train Set objective: 0.0050887749530375, Train Set squared_error: 9.641420183470473e-05, Train Set grad_norm: 1.5807320323801832e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2647849917411804, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  10%|█         | 104/1000 [00:00<00:07, 119.54it/s]
+torch_sgd:  12%|█▏        | 117/1000 [00:00<00:07, 121.21it/s]
+
+Train Set objective: 0.0050728353671729565, Train Set squared_error: 0.00011712954437825829, Train Set grad_norm: 2.938604438895709e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2654423713684082, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  12%|█▏        | 117/1000 [00:00<00:07, 121.21it/s]
+
+Train Set objective: 0.005048646591603756, Train Set squared_error: 0.00010371812095399946, Train Set grad_norm: 2.5319707219750853e-06, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.2645043730735779, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  12%|█▏        | 117/1000 [00:01<00:07, 121.21it/s]
+torch_sgd:  13%|█▎        | 130/1000 [00:01<00:07, 122.13it/s]
+
+Train Set objective: 0.005020849406719208, Train Set squared_error: 9.54882925725542e-05, Train Set grad_norm: 9.958861255654483e-07, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26489707827568054, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+
+torch_sgd:  13%|█▎        | 130/1000 [00:01<00:07, 122.13it/s]INFO:e0_loss_pairs_gpt:Termination criterion satisfied at iteration 130/1000. Exiting optimization loop.
+
+torch_sgd:  13%|█▎        | 130/1000 [00:01<00:07, 120.81it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: 0.005020849406719208, Train Set squared_error: 9.54882925725542e-05, Train Set grad_norm: 9.958861255654483e-07, Train Set constraint_gaps: 0.0, Train Set accuracy: 1.0, Test Set squared_error: 0.26489707827568054, Test Set accuracy: 0.9240000247955322, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 5.0, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Running Experiment: 20/20.
+INFO:e0_loss_pairs_gpt:Method: torch_sgd
+INFO:e0_loss_pairs_gpt:Running.
+INFO:e0_loss_pairs_gpt:Loading dataset synthetic_classification.
+INFO:e0_loss_pairs_gpt:Constructing model torch_mlp.
+INFO:e0_loss_pairs_gpt:Initializing model at: zero.
+INFO:e0_loss_pairs_gpt:Preparing optimizer torch_sgd.
+INFO:e0_loss_pairs_gpt:Optimizing model.
+INFO:e0_loss_pairs_gpt:Pre-Optimization Metrics: Train Set objective: 0.9910550713539124, Train Set squared_error: 0.9893773794174194, Train Set grad_norm: 0.06417945772409439, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.6480000019073486, Test Set squared_error: 0.9927218556404114, Test Set accuracy: 0.6119999885559082, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]
+
+Train Set objective: 0.9910550713539124, Train Set squared_error: 0.9893773794174194, Train Set grad_norm: 0.06417945772409439, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.6480000019073486, Test Set squared_error: 0.9927218556404114, Test Set accuracy: 0.6119999885559082, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+
+torch_sgd:   0%|          | 0/1000 [00:00<?, ?it/s]WARNING:e0_loss_pairs_gpt:Method diverged at 4/1000. Exiting optimization loop.
+
+torch_sgd:   0%|          | 4/1000 [00:00<00:07, 135.38it/s]
+INFO:e0_loss_pairs_gpt:Post-Optimization Metrics: Train Set objective: 3.031573803701371e+17, Train Set squared_error: 3.031573803701371e+17, Train Set grad_norm: 8.792932943627226e+25, Train Set constraint_gaps: 0.0, Train Set accuracy: 0.9319999814033508, Test Set squared_error: 3.1424111041314816e+17, Test Set accuracy: 0.9319999814033508, group_sparsity: 0.0, active_neurons: 1, sp_success: True, step_size: 10, num_backtracks: 0,
+INFO:e0_loss_pairs_gpt:Complete.
+INFO:e0_loss_pairs_gpt:Saving results.
+WARNING:e0_loss_pairs_gpt:Experiments complete.
